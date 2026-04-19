@@ -1,0 +1,1520 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Clinical Reference — Dr. Amr</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;600&display=swap');
+:root{--bg:#070b14;--sf:#0d1424;--cd:#111827;--bd:#1a2540;--b2:#243050;--ac:#2563eb;--ag:rgba(37,99,235,.15);--gn:#059669;--gg:rgba(5,150,105,.12);--am:#d97706;--ag2:rgba(217,119,6,.12);--rd:#dc2626;--rg:rgba(220,38,38,.12);--pu:#7c3aed;--pg:rgba(124,58,237,.12);--tx:#e2e8f0;--t2:#94a3b8;--t3:#64748b;--mn:'IBM Plex Mono',monospace}
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{background:var(--bg);color:var(--tx);font-family:'IBM Plex Sans Arabic',sans-serif;min-height:100vh}
+.hdr{background:var(--sf);border-bottom:1px solid var(--bd);padding:12px 16px;position:sticky;top:0;z-index:100;display:flex;align-items:center;gap:10px}
+.logo{width:34px;height:34px;background:var(--ac);border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:1rem;flex-shrink:0}
+.ttl{font-size:.95rem;font-weight:700}.sub{font-size:.65rem;color:var(--t3)}
+.srch{margin:10px 16px;position:relative}
+.srch input{width:100%;background:var(--sf);border:1px solid var(--b2);border-radius:10px;padding:9px 14px 9px 36px;color:var(--tx);font-family:'IBM Plex Sans Arabic',sans-serif;font-size:.8rem;outline:none}
+.srch input::placeholder{color:var(--t3)}
+.si{position:absolute;left:12px;top:50%;transform:translateY(-50%);color:var(--t3);font-size:.85rem}
+.cats{display:flex;gap:5px;padding:0 16px 10px;overflow-x:auto;scrollbar-width:none}
+.cats::-webkit-scrollbar{display:none}
+.ct{padding:4px 12px;border-radius:20px;border:1px solid var(--b2);background:var(--sf);color:var(--t3);font-size:.68rem;font-family:'IBM Plex Sans Arabic',sans-serif;cursor:pointer;white-space:nowrap;transition:all .2s}
+.ct.on{background:var(--ac);border-color:var(--ac);color:#fff;font-weight:700}
+.lst{padding:0 16px}
+.cc{background:var(--cd);border:1px solid var(--bd);border-radius:12px;margin-bottom:9px;overflow:hidden}
+.cc.urg{border-right:3px solid var(--rd)}.cc.mod{border-right:3px solid var(--am)}.cc.rtn{border-right:3px solid var(--gn)}.cc.hide{display:none}
+.ch{padding:12px 14px;display:flex;align-items:center;gap:10px;cursor:pointer;user-select:none}
+.ci{width:34px;height:34px;border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:1rem;flex-shrink:0}
+.cn{font-size:.85rem;font-weight:700}.tgs{display:flex;gap:3px;margin-top:3px;flex-wrap:wrap}
+.tg{padding:2px 6px;border-radius:3px;font-size:.58rem;font-weight:700}
+.tr{background:var(--rg);color:#f87171}.ta{background:var(--ag2);color:#fbbf24}.tg2{background:var(--gg);color:#34d399}.tb{background:var(--ag);color:#60a5fa}
+.chv{color:var(--t3);font-size:.75rem;transition:transform .25s;margin-right:auto;flex-shrink:0}
+.cc.open .chv{transform:rotate(180deg)}
+.cb{display:none;border-top:1px solid var(--bd);padding:14px}.cc.open .cb{display:block}
+.sec{margin-bottom:13px}
+.sl{font-size:.6rem;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--t3);margin-bottom:6px;padding-bottom:4px;border-bottom:1px solid var(--bd);display:flex;align-items:center;gap:5px}
+.sl span{font-size:.75rem}
+.sl.sn{color:#fb923c;border-color:rgba(251,146,60,.3)}
+.sl.ad{color:#c4b5fd;border-color:rgba(196,181,253,.3)}
+.sl.rx{color:#34d399;border-color:rgba(52,211,153,.3)}
+.sl.dn{color:#f87171;border-color:rgba(248,113,113,.3)}
+.al{border-radius:7px;padding:9px 11px;margin-bottom:8px;font-size:.76rem;line-height:1.5}
+.ar{background:var(--rg);border:1px solid rgba(220,38,38,.25);color:#fca5a5}
+.aa{background:var(--ag2);border:1px solid rgba(217,119,6,.25);color:#fcd34d}
+.ab{background:var(--ag);border:1px solid rgba(37,99,235,.25);color:#93c5fd}
+.ag3{background:var(--gg);border:1px solid rgba(5,150,105,.25);color:#6ee7b7}
+.al strong{display:block;font-size:.62rem;letter-spacing:.5px;margin-bottom:2px;font-weight:700}
+ul.cl{list-style:none}
+ul.cl li{font-size:.77rem;padding:2px 0 2px 0;padding-right:14px;position:relative;line-height:1.5;color:#cbd5e1}
+ul.cl li::before{content:'›';position:absolute;right:0;color:var(--ac);font-weight:700}
+ul.st{counter-reset:s;list-style:none}
+ul.st li{counter-increment:s;font-size:.77rem;padding:4px 0 4px 0;padding-right:24px;position:relative;line-height:1.5;color:#cbd5e1;border-bottom:1px solid var(--bd)}
+ul.st li:last-child{border-bottom:none}
+ul.st li::before{content:counter(s);position:absolute;right:0;background:var(--ac);color:#fff;width:17px;height:17px;border-radius:50%;font-size:.58rem;display:flex;align-items:center;justify-content:center;font-weight:700;top:5px}
+.db{background:rgba(37,99,235,.06);border:1px solid rgba(37,99,235,.18);border-radius:7px;padding:9px 11px;margin-bottom:6px}
+.dn2{font-family:var(--mn);font-size:.77rem;color:#93c5fd;font-weight:600;margin-bottom:2px}
+.dd{font-size:.72rem;color:var(--t2);line-height:1.5}
+.rxb{background:rgba(52,211,153,.06);border:1px solid rgba(52,211,153,.2);border-radius:7px;padding:9px 11px;margin-bottom:6px}
+.rxn{font-family:var(--mn);font-size:.77rem;color:#34d399;font-weight:600;margin-bottom:2px}
+.dob{background:rgba(248,113,113,.06);border:1px solid rgba(248,113,113,.2);border-radius:7px;padding:9px 11px;margin-bottom:6px}
+.don{font-size:.77rem;color:#f87171;font-weight:700;margin-bottom:2px}
+.snb{background:rgba(251,146,60,.06);border:1px solid rgba(251,146,60,.2);border-radius:7px;padding:9px 11px;margin-bottom:6px}
+.snn{font-size:.77rem;color:#fb923c;font-weight:700;margin-bottom:2px}
+.adb{background:rgba(124,58,237,.06);border:1px solid rgba(124,58,237,.2);border-radius:7px;padding:9px 11px;margin-bottom:6px}
+.adn{font-size:.77rem;color:#c4b5fd;font-weight:600;margin-bottom:2px}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.mc{background:rgba(255,255,255,.02);border:1px solid var(--bd);border-radius:7px;padding:8px}
+.ml{font-size:.58rem;color:var(--t3);margin-bottom:2px;font-weight:700;text-transform:uppercase;letter-spacing:.5px}
+.mv{font-size:.72rem;color:var(--tx);line-height:1.4}
+.hr2{color:#f87171;font-weight:600}.hg{color:#34d399;font-weight:600}.ha{color:#fbbf24;font-weight:600}.hb{color:#60a5fa;font-weight:600}
+footer{text-align:center;padding:16px;color:var(--t3);font-size:.62rem;border-top:1px solid var(--bd);margin-top:10px}
+</style>
+</head>
+<body>
+<div class="hdr">
+  <div class="logo">⚕</div>
+  <div><div class="ttl">Clinical Reference</div><div class="sub">طوارئ الباطنة · Dr. Amr Makhlouf</div></div>
+</div>
+<div class="srch"><span class="si">🔍</span><input type="text" placeholder="ابحث عن condition..." oninput="doSearch(this.value)"></div>
+<div class="cats">
+  <button class="ct on" onclick="doCat('all',this)">الكل</button>
+  <button class="ct" onclick="doCat('cardiac',this)">Cardiac</button>
+  <button class="ct" onclick="doCat('resp',this)">Respiratory</button>
+  <button class="ct" onclick="doCat('gi',this)">GI</button>
+  <button class="ct" onclick="doCat('neuro',this)">Neuro</button>
+  <button class="ct" onclick="doCat('meta',this)">Metabolic</button>
+  <button class="ct" onclick="doCat('emerg',this)">Emergency</button>
+  <button class="ct" onclick="doCat('infect',this)">Infectious</button>
+  <button class="ct" onclick="doCat('msc',this)">Misc</button>
+</div>
+<div class="lst">
+<div class="cc urg" data-cat="cardiac" data-n="acute coronary syndrome">
+<div class="ch" onclick="tog(this)"><div class="ci" style="background:var(--rg)">❤️</div><div><div class="cn">Acute Coronary Syndrome</div><div class="tgs"><span class="tg tr">URGENT</span><span class="tg tb">Cardiac</span></div></div><div class="chv">▼</div></div>
+<div class="cb"><div class="al ar"><strong>⚠️ TIME = MUSCLE</strong>ECG في أول 10 دقايق · STEMI → كارديولوجي فوراً · Door-to-balloon &lt; 90 دقيقة</div>
+<div class="sec"><div class="sl "><span>📋</span>Focused History</div><ul class="cl"><li><span class="hb">الألم:</span> ضغط/ثقل في الصدر · إشعاع لإيد شمال/فك/كتف · &gt; 20 دقيقة</li><li><span class="hb">مصاحب:</span> عرق بارد، زهق، SOB، قيء</li><li><span class="hb">Risk factors:</span> HTN، DM، Smoking، Family history، Dyslipidemia</li><li><span class="hr2">DM وكبار السن: ممكن Silent MI — فقط SOB أو Fatigue</span></li></ul></div>
+<div class="sec"><div class="sl "><span>🔬</span>Investigations</div><ul class="cl"><li>ECG فوري: ST elevation/depression، LBBB جديد = STEMI equivalent</li><li>Troponin I/T + CK-MB — كرر بعد 3h لو سلبي</li><li>CBC + BMP + Coagulation + CXR</li></ul></div>
+<div class="sec"><div class="sl "><span>💊</span>Treatment</div><div class="db"><div class="dn2">Aspirin (Aspocid، Closprin) 300mg PO — مضغ فوراً</div><div class="dd">بعدين 75mg OD مدى الحياة</div></div>
+<div class="db"><div class="dn2">Ticagrelor (Brilique) 180mg PO أو Clopidogrel (Plavix، Clopin) 600mg</div><div class="dd">Ticagrelor أفضل في STEMI — ESC 2023</div></div>
+<div class="db"><div class="dn2">Nitroglycerine (Angised، Nitrostat) SL 0.4mg كل 5 دقايق × 3</div><div class="dd">لو BP &gt; 90/60 · <span class="hr2">ممنوع في Inferior MI + RV involvement</span></div></div>
+<div class="db"><div class="dn2">Enoxaparin (Clexane) 1mg/kg SC كل 12h</div><div class="dd">أو UFH 60 IU/kg IV bolus ثم infusion</div></div>
+<div class="db"><div class="dn2">O2 — فقط لو SpO2 &lt; 90%</div><div class="dd">O2 Routine ضار في STEMI — ESC 2023</div></div>
+</div>
+<div class="sec"><div class="sl sn"><span>📞</span>When to Call Senior</div><div class="snb"><div class="snn">ST Elevation في أي Lead → كارديولوجي فوراً</div></div>
+<div class="snb"><div class="snn">Hypotension + Chest Pain = Cardiogenic Shock</div><div class=dd>يحتاج Dobutamine (Dobutrex) IV</div></div>
+<div class="snb"><div class="snn">New Murmur بعد MI → Mechanical Complication</div></div>
+<div class="snb"><div class="snn">Recurrent Pain بعد Treatment → Reinfarction</div></div>
+</div>
+<div class="sec"><div class="sl ad"><span>🏥</span>Admission Criteria</div><div class="adb"><div class="adn">كل حالات ACS — بدون استثناء</div></div>
+<div class="adb"><div class="adn">STEMI → CCU/Cath lab فوراً · NSTEMI → CCU minimum 24h</div></div>
+</div>
+<div class="sec"><div class="sl rx"><span>📝</span>Outpatient Prescription (Discharge)</div><div class="rxb"><div class="rxn">Aspirin (Aspocid) 75mg OD</div></div>
+<div class="rxb"><div class="rxn">Ticagrelor (Brilique) 90mg BD أو Clopidogrel (Plavix) 75mg OD × 12 شهر</div></div>
+<div class="rxb"><div class="rxn">Atorvastatin (Lipitor، Atorvast) 40-80mg OD ليلاً</div></div>
+<div class="rxb"><div class="rxn">Ramipril (Tritace، Ramipres) 2.5-5mg OD + Metoprolol (Corvitol) 25-50mg BD</div></div>
+</div>
+<div class="sec"><div class="sl dn"><span>⚠️</span>Don't Do</div><div class="dob"><div class="don">❌ Nitrates في Inferior MI + RV Infarct</div><div class=dd>BP هينهار — RV يعتمد على Preload</div></div>
+<div class="dob"><div class="don">❌ O2 Routine في STEMI</div><div class=dd>Hyperoxia يزود Infarct size</div></div>
+<div class="dob"><div class="don">❌ تأخير ECG أو كارديولوجي</div><div class=dd>كل دقيقة = 2 مليون خلية عضلية ميتة</div></div>
+</div>
+</div></div>
+<div class="cc urg" data-cat="cardiac" data-n="acute pulmonary edema">
+<div class="ch" onclick="tog(this)"><div class="ci" style="background:var(--ag)">🫁</div><div><div class="cn">Acute Pulmonary Edema</div><div class="tgs"><span class="tg tr">URGENT</span><span class="tg tb">Cardiac</span></div></div><div class="chv">▼</div></div>
+<div class="cb"><div class="al ar"><strong>⚠️ Immediate</strong>Sit up + O2 + Furosemide IV — الثلاثة فوراً</div>
+<div class="sec"><div class="sl "><span>📋</span>Focused History</div><ul class="cl"><li><span class="hb">Orthopnea:</span> كام مخدة؟ · PND: بيصحى من نومه مختنق؟</li><li><span class="hb">Trigger:</span> ACS، AF جديد، Missed meds، Infection، زيادة ملح</li><li><span class="hb">Urine output قل؟ Leg swelling؟</span></li></ul></div>
+<div class="sec"><div class="sl "><span>🔬</span>Investigations</div><ul class="cl"><li>CXR: Cardiomegaly + Bat wings + Kerley B + Pleural effusion</li><li>ECG: AF؟ ACS؟ · BNP/NT-proBNP مرتفع</li><li>Troponin + Creatinine + Electrolytes</li></ul></div>
+<div class="sec"><div class="sl "><span>💊</span>Treatment</div><div class="db"><div class="dn2">Sitting upright + Legs dangling</div><div class="dd">بيخفف Preload فوراً — أهم من أي دواء</div></div>
+<div class="db"><div class="dn2">Furosemide (Lasix، Diurin) 40-80mg IV فوراً</div><div class="dd">لو بياخد PO → الجرعة IV = جرعته PO · Target: 0.5-1ml/kg/hr urine</div></div>
+<div class="db"><div class="dn2">Nitroglycerine (Nitrostat، Angised) SL 0.4mg أو IV infusion</div><div class="dd">لو BP &gt; 100 · يخفف Preload وAfterload</div></div>
+<div class="db"><div class="dn2">O2 High flow — Target SpO2 &gt; 94%</div><div class="dd">مش بيرد → CPAP/BiPAP</div></div>
+</div>
+<div class="sec"><div class="sl sn"><span>📞</span>When to Call Senior</div><div class="snb"><div class="snn">BP &lt; 90 + Pulmonary Edema = Cardiogenic Shock</div><div class=dd>Dobutamine (Dobutrex) IV — مش Furosemide لوحده</div></div>
+<div class="snb"><div class="snn">SpO2 &lt; 90% مش بيرد على O2</div><div class=dd>يحتاج CPAP/BiPAP أو Intubation</div></div>
+<div class="snb"><div class="snn">Deterioration سريع أو Arrhythmia → CCU</div></div>
+</div>
+<div class="sec"><div class="sl ad"><span>🏥</span>Admission Criteria</div><div class="adb"><div class="adn">كل حالات Acute Pulmonary Edema — بدون استثناء</div></div>
+<div class="adb"><div class="adn">Cardiogenic Shock → CCU</div></div>
+</div>
+<div class="sec"><div class="sl rx"><span>📝</span>Outpatient Prescription (Discharge)</div><div class="rxb"><div class="rxn">Furosemide (Lasix) 40mg OD صباحاً</div></div>
+<div class="rxb"><div class="rxn">Ramipril (Tritace) 2.5-5mg OD + Bisoprolol (Concor) 2.5-5mg OD</div></div>
+<div class="rxb"><div class="rxn">Spironolactone (Aldactone) 25mg OD لو EF &lt; 35%</div></div>
+</div>
+<div class="sec"><div class="sl dn"><span>⚠️</span>Don't Do</div><div class="dob"><div class="don">❌ Furosemide لوحده في Cardiogenic Shock</div><div class=dd>Hypotension + Pulmonary Edema → Inotropes أولاً</div></div>
+<div class="dob"><div class="don">❌ NSAIDs في Heart Failure</div><div class=dd>بتزود Fluid retention وتعمل Decompensation</div></div>
+</div>
+</div></div>
+<div class="cc urg" data-cat="resp" data-n="pulmonary embolism">
+<div class="ch" onclick="tog(this)"><div class="ci" style="background:var(--rg)">🩸</div><div><div class="cn">Pulmonary Embolism</div><div class="tgs"><span class="tg tr">URGENT</span><span class="tg tb">Respiratory</span></div></div><div class="chv">▼</div></div>
+<div class="cb"><div class="al ar"><strong>⚠️ Classic Triad في 20% بس!</strong>PE ممكن يجي بأي شكل — High index of suspicion</div>
+<div class="sec"><div class="sl "><span>📋</span>Focused History</div><ul class="cl"><li><span class="hb">Risk factors:</span> Surgery حديثة، Immobility، Malignancy، OCP، Pregnancy، DVT قبل كده</li><li>SOB مفاجئ ± Pleuritic chest pain ± Hemoptysis</li><li><span class="hb">Leg swelling/pain؟</span> → DVT في 50% من PE · Syncope؟ → Massive PE</li></ul></div>
+<div class="sec"><div class="sl "><span>🔬</span>Investigations</div><ul class="cl"><li>Wells Score أولاً → لو Low + D-dimer سلبي = يستبعد · لو High → CTPA مباشرة</li><li>CTPA: Gold standard · ECG: Sinus tachycardia أشيع · S1Q3T3 نادر</li><li>ABG: Hypoxia + Hypocapnia · Echo: RV strain في Massive</li></ul></div>
+<div class="sec"><div class="sl "><span>💊</span>Treatment</div><div class="db"><div class="dn2">Enoxaparin (Clexane) 1mg/kg SC كل 12h</div><div class="dd">ابدأ لو Clinical suspicion عالي قبل Imaging</div></div>
+<div class="db"><div class="dn2">Rivaroxaban (Xarelto) 15mg BD × 21 يوم → 20mg OD</div><div class="dd">DOAC الأسهل — ESC 2019</div></div>
+<div class="al ar"><strong>Massive PE + Hemodynamic Instability</strong>Alteplase (Actilyse) 100mg IV over 2h — ناد Senior فوراً</div>
+</div>
+<div class="sec"><div class="sl sn"><span>📞</span>When to Call Senior</div><div class="snb"><div class="snn">Hypotension أو Shock = Massive PE</div><div class=dd>Thrombolysis يحتاج Senior</div></div>
+<div class="snb"><div class="snn">Contraindication للـ Anticoagulation</div></div>
+<div class="snb"><div class="snn">SpO2 &lt; 90% مش بيرد</div></div>
+</div>
+<div class="sec"><div class="sl ad"><span>🏥</span>Admission Criteria</div><div class="adb"><div class="adn">Massive PE / Hemodynamic Instability → ICU</div></div>
+<div class="adb"><div class="adn">Submassive + RV strain → Ward</div></div>
+<div class="adb"><div class="adn">Low risk (PESI low) → Outpatient DOAC بعد موافقة Senior</div></div>
+</div>
+<div class="sec"><div class="sl rx"><span>📝</span>Outpatient Prescription</div><div class="rxb"><div class="rxn">Rivaroxaban (Xarelto) 15mg BD مع الأكل × 21 يوم</div></div>
+<div class="rxb"><div class="rxn">بعدين Rivaroxaban (Xarelto) 20mg OD × 3-6 شهور</div></div>
+<div class="rxb"><div class="rxn">Compression stockings Class II لو DVT مصاحب</div></div>
+</div>
+<div class="sec"><div class="sl dn"><span>⚠️</span>Don't Do</div><div class="dob"><div class="don">❌ تأخير Anticoagulation لحد ما CT يجي</div><div class=dd>لو Clinical suspicion عالي → Clexane فوراً</div></div>
+<div class="dob"><div class="don">❌ Nitrates في Massive PE + Hypotension</div><div class=dd>RV failure يعتمد على Preload</div></div>
+</div>
+</div></div>
+<div class="cc mod" data-cat="cardiac" data-n="hypertensive emergency">
+<div class="ch" onclick="tog(this)"><div class="ci" style="background:var(--ag2)">📊</div><div><div class="cn">Hypertensive Emergency</div><div class="tgs"><span class="tg ta">EVALUATE</span><span class="tg tb">Cardiac</span></div></div><div class="chv">▼</div></div>
+<div class="cb"><div class="al aa"><strong>Emergency vs Urgency</strong>Emergency = BP عالي + End organ damage · Urgency = BP عالي بس مفيش damage</div>
+<div class="sec"><div class="sl "><span>📋</span>Focused History</div><ul class="cl"><li><span class="hb">Neuro:</span> صداع شديد، confusion، visual changes → Encephalopathy/Stroke</li><li><span class="hb">Chest pain tearing للضهر + BP الإيدين مختلف</span> → Dissection!</li><li><span class="hb">SOB</span> → Pulmonary edema · <span class="hb">Urine قل</span> → Nephropathy</li><li><span class="hb">Cocaine؟ Clonidine withdrawal؟ حمل؟</span> → Eclampsia</li></ul></div>
+<div class="sec"><div class="sl "><span>🔬</span>Investigations</div><ul class="cl"><li>ECG + CXR + Creatinine + Urinalysis (Protein، Casts)</li><li>CT Brain لو Neuro symptoms · Troponin لو Chest pain</li></ul></div>
+<div class="sec"><div class="sl "><span>💊</span>Treatment</div><div class="db"><div class="dn2">Urgency → Captopril (Capoten) 25mg SL/PO</div><div class="dd">أو Amlodipine (Norvasc، Amlodin) 5-10mg PO</div></div>
+<div class="db"><div class="dn2">Emergency → Labetalol (Trandate) 20mg IV كل 10 دقايق</div><div class="dd">أو Nicardipine 5mg/hr IV · Target: 25% تخفيض MAP في أول ساعة</div></div>
+<div class="db"><div class="dn2">Eclampsia → MgSO4 4g IV loading + Hydralazine أو Labetalol</div></div>
+</div>
+<div class="sec"><div class="sl sn"><span>📞</span>When to Call Senior</div><div class="snb"><div class="snn">Hypertensive Encephalopathy أو Stroke</div></div>
+<div class="snb"><div class="snn">Suspected Aortic Dissection → Surgery فوراً</div></div>
+<div class="snb"><div class="snn">Eclampsia → OB/Gyn + MgSO4</div></div>
+</div>
+<div class="sec"><div class="sl ad"><span>🏥</span>Admission Criteria</div><div class="adb"><div class="adn">Hypertensive Emergency (أي End organ damage) → ICU/HDU</div></div>
+<div class="adb"><div class="adn">Urgency بدون Damage → Outpatient ممكن لو Reliable</div></div>
+</div>
+<div class="sec"><div class="sl rx"><span>📝</span>Outpatient Prescription</div><div class="rxb"><div class="rxn">Amlodipine (Norvasc) 5mg OD ← زيد لـ 10mg لو مش كافي</div></div>
+<div class="rxb"><div class="rxn">Ramipril (Tritace) 5mg OD — راقب Creatinine + K+ بعد أسبوعين</div></div>
+<div class="rxb"><div class="rxn">Follow up BP بعد أسبوع</div></div>
+</div>
+<div class="sec"><div class="sl dn"><span>⚠️</span>Don't Do</div><div class="dob"><div class="don">❌ تنزيل BP بسرعة لـ Normal في Urgency</div><div class=dd>Watershed infarction — 25% تخفيض فقط في أول ساعة</div></div>
+<div class="dob"><div class="don">❌ Nitrates في Aortic Dissection</div><div class=dd>Beta-blocker أولاً لتقليل HR ثم BP</div></div>
+</div>
+</div></div>
+<div class="cc urg" data-cat="cardiac" data-n="atrial fibrillation (af)">
+<div class="ch" onclick="tog(this)"><div class="ci" style="background:var(--rg)">💓</div><div><div class="cn">Atrial Fibrillation (AF)</div><div class="tgs"><span class="tg tr">URGENT</span><span class="tg tb">Cardiac</span></div></div><div class="chv">▼</div></div>
+<div class="cb"><div class="al ar"><strong>⚠️ Unstable AF</strong>HR عالية + Hypotension/Pulmonary Edema/Chest Pain → DC Cardioversion فوراً</div>
+<div class="sec"><div class="sl "><span>📋</span>Focused History</div><ul class="cl"><li><span class="hb">Onset:</span> &lt; 48h → يمكن Cardioversion · &gt; 48h → Anticoagulate أولاً 3 أسابيع</li><li><span class="hb">Symptoms:</span> Palpitations، SOB، Chest pain، Dizziness، Syncope</li><li><span class="hb">Triggers:</span> Thyrotoxicosis، Infection، Alcohol، ACS، PE، Hypokalemia</li><li><span class="hb">CHA2DS2-VASc score:</span> لتحديد Anticoagulation</li></ul></div>
+<div class="sec"><div class="sl "><span>🔬</span>Investigations</div><ul class="cl"><li>ECG: Irregularly irregular + No P waves</li><li>TFTs + Electrolytes + Troponin + CXR + Echo</li></ul></div>
+<div class="sec"><div class="sl "><span>💊</span>Treatment</div><div class="db"><div class="dn2">Rate Control → Bisoprolol (Concor) 2.5-5mg PO</div><div class="dd">أو Digoxin (Lanoxin) 0.25mg IV/PO لو Hypotension أو HF · Target HR &lt; 110</div></div>
+<div class="db"><div class="dn2">Anticoagulation: Apixaban (Eliquis) 5mg BD</div><div class="dd">أو Rivaroxaban (Xarelto) 20mg OD مع العشا · لو CHA2DS2-VASc ≥ 2</div></div>
+<div class="db"><div class="dn2">Unstable → DC Cardioversion 200J Biphasic</div><div class="dd">فوراً — يحتاج Sedation + Anaesthesia</div></div>
+</div>
+<div class="sec"><div class="sl sn"><span>📞</span>When to Call Senior</div><div class="snb"><div class="snn">AF + Hemodynamic Instability → DC Cardioversion يحتاج Senior</div></div>
+<div class="snb"><div class="snn">WPW Pattern في ECG + AF</div><div class=dd>AV nodal blockers ممنوعة تماماً → VF</div></div>
+<div class="snb"><div class="snn">AF + ACS مشتبه</div></div>
+</div>
+<div class="sec"><div class="sl ad"><span>🏥</span>Admission Criteria</div><div class="adb"><div class="adn">AF Unstable أو Rate مش متحكم فيه</div></div>
+<div class="adb"><div class="adn">New AF + Cause خطيرة (ACS، PE، Sepsis)</div></div>
+<div class="adb"><div class="adn">Chronic well-controlled AF → Outpatient</div></div>
+</div>
+<div class="sec"><div class="sl rx"><span>📝</span>Outpatient Prescription</div><div class="rxb"><div class="rxn">Bisoprolol (Concor) 2.5-5mg OD (Rate control)</div></div>
+<div class="rxb"><div class="rxn">Apixaban (Eliquis) 5mg BD أو Rivaroxaban (Xarelto) 20mg OD مع العشا</div></div>
+<div class="rxb"><div class="rxn">Treat underlying cause (Thyroid، HTN، Electrolytes)</div></div>
+</div>
+<div class="sec"><div class="sl dn"><span>⚠️</span>Don't Do</div><div class="dob"><div class="don">❌ AV nodal blockers في WPW + AF</div><div class=dd>Adenosine، Digoxin، Verapamil → Ventricular Fibrillation</div></div>
+<div class="dob"><div class="don">❌ Cardioversion في AF &gt; 48h بدون Anticoagulation</div><div class=dd>خطر Stroke من Atrial Thrombus</div></div>
+</div>
+</div></div>
+<div class="cc mod" data-cat="cardiac" data-n="deep vein thrombosis (dvt)">
+<div class="ch" onclick="tog(this)"><div class="ci" style="background:var(--ag2)">🦵</div><div><div class="cn">Deep Vein Thrombosis (DVT)</div><div class="tgs"><span class="tg ta">EVALUATE</span><span class="tg tb">Cardiac</span></div></div><div class="chv">▼</div></div>
+<div class="cb"><div class="sec"><div class="sl "><span>📋</span>Focused History</div><ul class="cl"><li>Unilateral leg swelling + Pain + Warmth + Erythema</li><li><span class="hb">Risk factors:</span> Surgery، Immobility، Malignancy، OCP، Pregnancy، Previous DVT</li><li><span class="hb">Wells Score &gt; 2</span> → Probable → Doppler Ultrasound مباشرة</li><li><span class="hb">SOB مصاحب؟</span> → PE مشتبه</li></ul></div>
+<div class="sec"><div class="sl "><span>🔬</span>Investigations</div><ul class="cl"><li>Wells Score أولاً: Low → D-dimer · لو سلبي يستبعد · High → Doppler فوراً</li><li>Doppler Ultrasound: Gold standard</li></ul></div>
+<div class="sec"><div class="sl "><span>💊</span>Treatment</div><div class="db"><div class="dn2">Rivaroxaban (Xarelto) 15mg BD × 21 يوم → 20mg OD</div><div class="dd">مع الأكل — First line DOAC · ESC 2019</div></div>
+<div class="db"><div class="dn2">Duration: 3 شهور Provoked · 6+ شهور Unprovoked</div></div>
+</div>
+<div class="sec"><div class="sl sn"><span>📞</span>When to Call Senior</div><div class="snb"><div class="snn">DVT + SOB/Chest pain → PE مشتبه</div></div>
+<div class="snb"><div class="snn">Phlegmasia cerulea dolens (Cyanotic limb) → Vascular Surgery فوراً</div></div>
+<div class="snb"><div class="snn">Contraindication للـ Anticoagulation</div></div>
+</div>
+<div class="sec"><div class="sl ad"><span>🏥</span>Admission Criteria</div><div class="adb"><div class="adn">DVT isolated بدون PE → Outpatient DOAC في معظم الحالات</div></div>
+<div class="adb"><div class="adn">DVT + PE أو Phlegmasia أو Contraindication → Admit</div></div>
+</div>
+<div class="sec"><div class="sl rx"><span>📝</span>Outpatient Prescription</div><div class="rxb"><div class="rxn">Rivaroxaban (Xarelto) 15mg BD مع الأكل × 21 يوم</div></div>
+<div class="rxb"><div class="rxn">بعدين Rivaroxaban (Xarelto) 20mg OD × 3-6 شهور</div></div>
+<div class="rxb"><div class="rxn">Compression stockings Class II</div></div>
+</div>
+<div class="sec"><div class="sl dn"><span>⚠️</span>Don't Do</div><div class="dob"><div class="don">❌ Aspirin كبديل عن Anticoagulation في DVT</div><div class=dd>غير كافي تماماً لعلاج DVT</div></div>
+</div>
+</div></div>
+<div class="cc urg" data-cat="meta" data-n="hyperkalemia">
+<div class="ch" onclick="tog(this)"><div class="ci" style="background:var(--rg)">⚡</div><div><div class="cn">Hyperkalemia</div><div class="tgs"><span class="tg tr">URGENT</span><span class="tg tg2">Metabolic</span></div></div><div class="chv">▼</div></div>
+<div class="cb"><div class="al ar"><strong>⚠️ ECG فوراً</strong>K+ &gt; 6.5 أو ECG changes = Cardiac Emergency</div>
+<div class="sec"><div class="sl "><span>📋</span>Focused History</div><ul class="cl"><li><span class="hb">Causes:</span> AKI/CKD، ACEi/ARB/Spironolactone، Massive transfusion، Acidosis، Addison's</li><li><span class="hb">ECG بالترتيب:</span> Peaked T → Wide QRS → Sine wave → VF</li><li>غالباً Asymptomatic حتى Cardiac arrest — راقب ECG</li></ul></div>
+<div class="sec"><div class="sl "><span>💊</span>Treatment بالترتيب</div><ul class="st"><li><span class="hb">Cardioprotection:</span> Calcium Gluconate 10% 10ml IV over 10 min — لا يخفض K+</li><li><span class="hb">Shift داخل الخلايا:</span> Insulin Actrapid 10u IV + Dextrose 50% (Glucovita) 50ml</li><li><span class="hb">Shift داخل الخلايا:</span> Salbutamol (Ventolin) Nebulizer 10-20mg</li><li><span class="hb">Eliminate K+:</span> Kayexalate (Sodium Polystyrene) 15g PO/Enema</li><li><span class="hb">Refractory:</span> Dialysis</li></ul></div>
+<div class="sec"><div class="sl sn"><span>📞</span>When to Call Senior</div><div class="snb"><div class="snn">K+ &gt; 6.5 أو أي ECG changes → ICU/Nephrology فوراً</div></div>
+<div class="snb"><div class="snn">مش بيرد على علاج → Dialysis</div></div>
+</div>
+<div class="sec"><div class="sl ad"><span>🏥</span>Admission Criteria</div><div class="adb"><div class="adn">K+ &gt; 6.0 أو K+ &gt; 5.5 + ECG changes → Admit فوراً</div></div>
+</div>
+<div class="sec"><div class="sl rx"><span>📝</span>Outpatient Prescription</div><div class="rxb"><div class="rxn">وقف K-sparing drugs (ACEi، ARB، Spironolactone)</div></div>
+<div class="rxb"><div class="rxn">Low potassium diet</div></div>
+<div class="rxb"><div class="rxn">Kayexalate 15g BD PO لو Chronic mild</div></div>
+</div>
+<div class="sec"><div class="sl dn"><span>⚠️</span>Don't Do</div><div class="dob"><div class="don">❌ تبدأ بـ Kayexalate بدون Calcium Gluconate</div><div class=dd>Calcium هو الـ Cardioprotection الفوري — الأولوية الأولى</div></div>
+<div class="dob"><div class="don">❌ Calcium Chloride IV Peripheral</div><div class=dd>Necrosis في الوريد — Calcium Gluconate دائماً</div></div>
+</div>
+</div></div>
+<div class="cc urg" data-cat="emerg" data-n="anaphylaxis">
+<div class="ch" onclick="tog(this)"><div class="ci" style="background:var(--rg)">⚡</div><div><div class="cn">Anaphylaxis</div><div class="tgs"><span class="tg tr">LIFE-THREATENING</span><span class="tg tb">Emergency</span></div></div><div class="chv">▼</div></div>
+<div class="cb"><div class="al ar"><strong>⚠️ Epinephrine أول حاجة — مش Antihistamine</strong>Adrenaline 0.5mg IM فخدة خارجية — فوراً بدون تأخير</div>
+<div class="sec"><div class="sl "><span>📋</span>Focused History</div><ul class="cl"><li>Trigger: أكل، دواء، لسعة · Onset خلال دقايق</li><li>Triad: Rash + SOB + Hypotension</li><li>Angioedema: تورم لسان/حلق → Airway threatened</li><li>Beta-blockers؟ → يعقد العلاج → يحتاج Glucagon</li></ul></div>
+<div class="sec"><div class="sl "><span>💊</span>Treatment بالترتيب</div><ul class="st"><li>Epinephrine (Adrenaline) 0.5mg IM — فخدة خارجية · كرر كل 5-15 دقيقة</li><li>Position: مستلقي + ساقين فوق لو Hypotension · جالس لو SOB</li><li>O2 High flow 10-15 L/min</li><li>IV Normal Saline 500-1000ml لو Hypotension</li><li>Chlorphenamine (Piriton) 10mg IV/IM</li><li>Hydrocortisone (Solu-Cortef) 200mg IV</li><li>Salbutamol (Ventolin) Nebulizer لو Bronchospasm مستمر</li></ul></div>
+<div class="sec"><div class="sl sn"><span>📞</span>When to Call Senior</div><div class="snb"><div class="snn">مش بيرد على Epinephrine × 2</div></div>
+<div class="snb"><div class="snn">Stridor + Angioedema → Airway threatened → Intubation</div></div>
+<div class="snb"><div class="snn">Beta-blocker → Glucagon (Glucagen) 1-2mg IV</div></div>
+</div>
+<div class="sec"><div class="sl ad"><span>🏥</span>Admission Criteria</div><div class="adb"><div class="adn">كل حالات Anaphylaxis — Observation minimum 6-24h</div></div>
+<div class="adb"><div class="adn">Biphasic reaction ممكن بعد 8-72h</div></div>
+</div>
+<div class="sec"><div class="sl rx"><span>📝</span>Outpatient Prescription</div><div class="rxb"><div class="rxn">Epipen (Epinephrine Auto-injector) 0.3mg — علّمه كيف يستخدمه</div></div>
+<div class="rxb"><div class="rxn">Cetirizine (Zyrtec) 10mg OD × 3-5 أيام</div></div>
+<div class="rxb"><div class="rxn">Prednisolone (Deltacortril) 40mg OD × 3 أيام</div></div>
+</div>
+<div class="sec"><div class="sl dn"><span>⚠️</span>Don't Do</div><div class="dob"><div class="don">❌ Antihistamine كـ First line في Anaphylaxis</div><div class=dd>Antihistamine للـ Urticaria — مش للـ Anaphylaxis</div></div>
+<div class="dob"><div class="don">❌ Epinephrine IV في Anaphylaxis (غير Cardiac arrest)</div><div class=dd>IM أسلم وأكثر فاعلية — IV بتعمل Arrhythmia</div></div>
+</div>
+</div></div>
+<div class="cc urg" data-cat="infect" data-n="sepsis / septic shock">
+<div class="ch" onclick="tog(this)"><div class="ci" style="background:var(--rg)">🦠</div><div><div class="cn">Sepsis / Septic Shock</div><div class="tgs"><span class="tg tr">URGENT</span><span class="tg tb">Infectious</span></div></div><div class="chv">▼</div></div>
+<div class="cb"><div class="al ar"><strong>⚠️ Septic Shock</strong>Hypotension + Lactate &gt; 2 + يحتاج Vasopressors → ICU فوراً</div>
+<div class="sec"><div class="sl "><span>📋</span>Focused History</div><ul class="cl"><li>Source: UTI، Pneumonia، Abdominal، Wound، Diabetic foot، Catheter</li><li>qSOFA: RR &gt; 22 + Altered mentation + SBP &lt; 100 → 2 من 3 = High risk</li><li>Immunocompromised: DM، Steroids، Chemotherapy</li></ul></div>
+<div class="sec"><div class="sl "><span>💊</span>Hour-1 Bundle — Surviving Sepsis 2021</div><ul class="st"><li>Blood cultures × 2 قبل Antibiotics — في ثواني مش دقايق</li><li>Broad-spectrum Antibiotics IV فوراً — كل ساعة تأخير تزود Mortality 7%</li><li>Lactate — &gt; 2 Sepsis · &gt; 4 Septic Shock</li><li>IV Crystalloid (Normal Saline / Ringer's) 30ml/kg لو Hypotension</li><li>Vasopressors لو مش بيرد: Norepinephrine (Levophed) 0.1-0.3mcg/kg/min</li></ul><div class="db"><div class="dn2">Antibiotics حسب Source</div><div class="dd">Unknown: Meropenem (Meronem) 1g TDS · Urinary: Ceftriaxone (Rocephin) 2g · Abdominal: Meropenem + Metronidazole (Flagyl)</div></div>
+</div>
+<div class="sec"><div class="sl sn"><span>📞</span>When to Call Senior</div><div class="snb"><div class="snn">Septic Shock (Hypotension بعد 2L fluids) → ICU</div></div>
+<div class="snb"><div class="snn">Lactate &gt; 4 أو مش بيتحسن</div></div>
+<div class="snb"><div class="snn">Unknown Source + Deteriorating</div></div>
+</div>
+<div class="sec"><div class="sl ad"><span>🏥</span>Admission Criteria</div><div class="adb"><div class="adn">كل حالات Sepsis — بدون استثناء · Septic Shock → ICU</div></div>
+</div>
+<div class="sec"><div class="sl rx"><span>📝</span>Outpatient Prescription</div><div class="rxb"><div class="rxn">لا يوجد — كل حالات Sepsis تُدخل</div></div>
+</div>
+<div class="sec"><div class="sl dn"><span>⚠️</span>Don't Do</div><div class="dob"><div class="don">❌ Antibiotics قبل Blood cultures</div><div class=dd>خد الـ Blood cultures في ثواني — بعدين ابدأ Antibiotics فوراً</div></div>
+<div class="dob"><div class="don">❌ تأخير Antibiotics لأي سبب</div><div class=dd>كل ساعة تأخير تزود الوفاة 7%</div></div>
+</div>
+</div></div>
+<div class="cc urg" data-cat="resp" data-n="acute asthma">
+<div class="ch" onclick="tog(this)"><div class="ci" style="background:var(--ag)">💨</div><div><div class="cn">Acute Asthma</div><div class="tgs"><span class="tg tr">URGENT</span><span class="tg tb">Respiratory</span></div></div><div class="chv">▼</div></div>
+<div class="cb"><div class="al ar"><strong>⚠️ Life-threatening Signs</strong>Silent chest · Can't speak · Cyanosis · SpO2 &lt; 92% → Senior فوراً</div>
+<div class="sec"><div class="sl "><span>📋</span>Focused History</div><ul class="cl"><li>Severity: يقدر يتكلم جملة كاملة؟ · Trigger: Infection، Allergen، Aspirin</li><li>ICU/Intubation قبل كده؟ → High risk · استخدم Inhaler بكمية كتير؟</li></ul></div>
+<div class="sec"><div class="sl "><span>💊</span>Treatment</div><div class="db"><div class="dn2">Salbutamol (Ventolin، Sultanol) Nebulizer 2.5-5mg كل 20 دقيقة × 3</div><div class="dd">Severe: Continuous nebulization</div></div>
+<div class="db"><div class="dn2">Ipratropium (Atrovent) 0.5mg Nebulizer مع كل Salbutamol في أول 3 جرعات</div></div>
+<div class="db"><div class="dn2">Prednisolone (Deltacortril) 40-50mg PO أو Hydrocortisone (Solu-Cortef) 100mg IV</div><div class="dd">× 5 أيام — مش محتاج Taper</div></div>
+<div class="db"><div class="dn2">MgSO4 2g IV over 20 min — لو Severe مش بيرد</div><div class="dd">GINA 2024</div></div>
+<div class="db"><div class="dn2">O2 — Target SpO2 94-98%</div></div>
+</div>
+<div class="sec"><div class="sl sn"><span>📞</span>When to Call Senior</div><div class="snb"><div class="snn">Silent chest أو SpO2 &lt; 92% مش بيرد</div></div>
+<div class="snb"><div class="snn">PCO2 عالي في ABG → Exhaustion → Pre-intubation</div></div>
+<div class="snb"><div class="snn">Previous ICU admission للـ Asthma</div></div>
+</div>
+<div class="sec"><div class="sl ad"><span>🏥</span>Admission Criteria</div><div class="adb"><div class="adn">SpO2 &lt; 94% بعد أول ساعة علاج · Peak flow &lt; 75%</div></div>
+<div class="adb"><div class="adn">Discharge: SpO2 &gt; 94% + Peak flow &gt; 75% + يمشي بدون SOB</div></div>
+</div>
+<div class="sec"><div class="sl rx"><span>📝</span>Outpatient Prescription</div><div class="rxb"><div class="rxn">Salbutamol (Ventolin) Inhaler 100mcg — 2 puffs PRN</div></div>
+<div class="rxb"><div class="rxn">Budesonide/Formoterol (Symbicort) 160/4.5mcg — 1 puff BD</div></div>
+<div class="rxb"><div class="rxn">Prednisolone (Deltacortril) 40mg OD × 5 أيام (Complete the course)</div></div>
+</div>
+<div class="sec"><div class="sl dn"><span>⚠️</span>Don't Do</div><div class="dob"><div class="don">❌ Sedatives أو Opioids في Acute Asthma</div><div class=dd>بيضعف Respiratory Drive</div></div>
+<div class="dob"><div class="don">❌ O2 Target 100%</div><div class=dd>Target 94-98% فقط</div></div>
+</div>
+</div></div>
+<div class="cc urg" data-cat="resp" data-n="tension pneumothorax">
+<div class="ch" onclick="tog(this)"><div class="ci" style="background:var(--rg)">🫧</div><div><div class="cn">Tension Pneumothorax</div><div class="tgs"><span class="tg tr">LIFE-THREATENING</span><span class="tg tb">Respiratory</span></div></div><div class="chv">▼</div></div>
+<div class="cb"><div class="al ar"><strong>⚠️ Clinical Diagnosis — علاج فوراً بدون CXR</strong></div>
+<div class="sec"><div class="sl "><span>📋</span>Clinical Picture</div><ul class="cl"><li>Absent breath sounds جانب واحد + Hypotension + Tachycardia + Raised JVP</li><li>Tracheal deviation للجانب المعاكس (Late sign)</li><li>History: Trauma، Mechanical ventilation، COPD، Tall thin young male</li></ul></div>
+<div class="sec"><div class="sl "><span>💊</span>Treatment</div><ul class="st"><li>Needle Decompression: 2nd ICS، Midclavicular line، الجانب المصاب — فوراً</li><li>Chest Tube (ICD): 4th/5th ICS، Anterior axillary line — Definitive</li><li>O2 High flow + IV access</li></ul></div>
+<div class="sec"><div class="sl sn"><span>📞</span>When to Call Senior</div><div class="snb"><div class="snn">بعد Needle Decompression مباشرة → Chest tube يحتاج Senior</div></div>
+<div class="snb"><div class="snn">Bilateral Pneumothorax</div></div>
+</div>
+<div class="sec"><div class="sl ad"><span>🏥</span>Admission Criteria</div><div class="adb"><div class="adn">كل حالات Tension Pneumothorax → Admit دائماً</div></div>
+</div>
+<div class="sec"><div class="sl rx"><span>📝</span>Outpatient Prescription</div><div class="rxb"><div class="rxn">لا يوجد — يُدخل دائماً</div></div>
+</div>
+<div class="sec"><div class="sl dn"><span>⚠️</span>Don't Do</div><div class="dob"><div class="don">❌ تنتظر CXR في Tension Pneumothorax</div><div class=dd>Clinical diagnosis — كل دقيقة تأخير = Cardiac arrest قريب</div></div>
+</div>
+</div></div>
+<div class="cc urg" data-cat="resp" data-n="acute copd exacerbation">
+<div class="ch" onclick="tog(this)"><div class="ci" style="background:var(--ag)">🌬️</div><div><div class="cn">Acute COPD Exacerbation</div><div class="tgs"><span class="tg tr">URGENT</span><span class="tg tb">Respiratory</span></div></div><div class="chv">▼</div></div>
+<div class="cb"><div class="al ar"><strong>⚠️ O2 بحذر في COPD</strong>Target SpO2 88-92% فقط — O2 زيادة → Hypercapnic Respiratory Failure</div>
+<div class="sec"><div class="sl "><span>📋</span>Focused History</div><ul class="cl"><li>Baseline SpO2؟ · Intubation/NIV قبل كده؟ · كام تنويم في السنة؟</li><li>Trigger: Infection أشيع · Sputum لونه تغير → Antibiotics indicated</li><li>Confusion/Drowsiness؟ → Hypercapnia → ABG فوري</li></ul></div>
+<div class="sec"><div class="sl "><span>💊</span>Treatment</div><div class="db"><div class="dn2">O2 Controlled 24-28% Venturi Mask — Target 88-92%</div></div>
+<div class="db"><div class="dn2">Salbutamol (Ventolin) + Ipratropium (Atrovent) Nebulizer كل 4-6h</div></div>
+<div class="db"><div class="dn2">Prednisolone (Deltacortril) 30-40mg PO × 5 أيام</div></div>
+<div class="db"><div class="dn2">Amoxicillin-Clavulanate (Augmentin) 625mg TDS × 5-7 أيام</div><div class="dd">لو Sputum purulent أو Fever · أو Doxycycline (Vibramycin) 100mg BD</div></div>
+</div>
+<div class="sec"><div class="sl sn"><span>📞</span>When to Call Senior</div><div class="snb"><div class="snn">pH &lt; 7.35 في ABG → NIV (BiPAP) يحتاج Senior</div></div>
+<div class="snb"><div class="snn">Drowsiness أو Confusion = CO2 Narcosis</div></div>
+<div class="snb"><div class="snn">Failure NIV → Intubation decision</div></div>
+</div>
+<div class="sec"><div class="sl ad"><span>🏥</span>Admission Criteria</div><div class="adb"><div class="adn">SpO2 &lt; baseline أو &lt; 88% بعد Bronchodilators</div></div>
+<div class="adb"><div class="adn">Acidosis في ABG أو Confusion · Mild → Outpatient ممكن</div></div>
+</div>
+<div class="sec"><div class="sl rx"><span>📝</span>Outpatient Prescription</div><div class="rxb"><div class="rxn">Prednisolone (Deltacortril) 30mg OD × 5 أيام</div></div>
+<div class="rxb"><div class="rxn">Augmentin 625mg TDS × 5 أيام لو Purulent sputum</div></div>
+<div class="rxb"><div class="rxn">Salbutamol (Ventolin) Inhaler PRN + Tiotropium (Spiriva) OD</div></div>
+</div>
+<div class="sec"><div class="sl dn"><span>⚠️</span>Don't Do</div><div class="dob"><div class="don">❌ O2 High flow في COPD</div><div class=dd>بتزيل Hypoxic drive → Hypoventilation → CO2 retention → Coma</div></div>
+</div>
+</div></div>
+<div class="cc urg" data-cat="neuro" data-n="meningitis / encephalitis">
+<div class="ch" onclick="tog(this)"><div class="ci" style="background:var(--rg)">🧠</div><div><div class="cn">Meningitis / Encephalitis</div><div class="tgs"><span class="tg tr">LIFE-THREATENING</span><span class="tg tb">Neuro</span></div></div><div class="chv">▼</div></div>
+<div class="cb"><div class="al ar"><strong>⚠️ ابدأ Antibiotics قبل LP لو تأخير &gt; 30 دقيقة</strong></div>
+<div class="sec"><div class="sl "><span>📋</span>Focused History</div><ul class="cl"><li><span class="hb">Classic triad:</span> Fever + Neck stiffness + Photophobia</li><li><span class="hb">Petechial rash؟</span> → Meningococcal Septicemia — أسرع مرض يقتل</li><li>Kernig's + Brudzinski's signs</li><li><span class="hb">Encephalitis:</span> Confusion + Personality change + Seizures → HSV أشيع</li></ul></div>
+<div class="sec"><div class="sl "><span>🔬</span>Investigations</div><ul class="cl"><li>CT Brain قبل LP لو Focal signs أو Papilledema أو Immunocompromised</li><li>LP: Opening pressure، WBCs، Protein، Glucose، Culture</li><li>Blood cultures × 2 قبل Antibiotics · PCR HSV لو Encephalitis</li></ul></div>
+<div class="sec"><div class="sl "><span>💊</span>Treatment</div><div class="db"><div class="dn2">Ceftriaxone (Rocephin) 2g IV كل 12h — فوراً</div><div class="dd">مش تتأخر لحد ما CT أو LP يجي لو Classic presentation</div></div>
+<div class="db"><div class="dn2">Dexamethasone (Decadron) 0.15mg/kg IV كل 6h × 4 أيام</div><div class="dd">قبل أو مع أول جرعة — يقلل Hearing loss</div></div>
+<div class="db"><div class="dn2">Acyclovir (Zovirax) 10mg/kg IV كل 8h</div><div class="dd">لو Encephalitis مشتبه — ابدأ Empirically</div></div>
+<div class="db"><div class="dn2">Amoxicillin (Amoxil) 2g IV كل 4h</div><div class="dd">أضفه لو Listeria مشتبه (Elderly، Immunocompromised، حمل)</div></div>
+</div>
+<div class="sec"><div class="sl sn"><span>📞</span>When to Call Senior</div><div class="snb"><div class="snn">كل حالات Meningitis/Encephalitis من أول لحظة</div></div>
+<div class="snb"><div class="snn">Petechial rash → Meningococcal → Penicillin G IV فوراً</div></div>
+<div class="snb"><div class="snn">GCS ينزل → ICU</div></div>
+</div>
+<div class="sec"><div class="sl ad"><span>🏥</span>Admission Criteria</div><div class="adb"><div class="adn">كل حالات Meningitis — ICU لو GCS &lt; 13</div></div>
+</div>
+<div class="sec"><div class="sl rx"><span>📝</span>Outpatient Prescription</div><div class="rxb"><div class="rxn">لا يوجد — يُدخل دائماً</div></div>
+</div>
+<div class="sec"><div class="sl dn"><span>⚠️</span>Don't Do</div><div class="dob"><div class="don">❌ تأخير Antibiotics لحد ما CT أو LP يجي</div><div class=dd>لو Classic presentation → Ceftriaxone فوراً</div></div>
+<div class="dob"><div class="don">❌ LP في Meningitis بدون CT لو Focal signs</div><div class=dd>خطر Transtentorial herniation</div></div>
+</div>
+</div></div>
+<div class="cc urg" data-cat="neuro" data-n="stroke / cva">
+<div class="ch" onclick="tog(this)"><div class="ci" style="background:var(--rg)">🧠</div><div><div class="cn">Stroke / CVA</div><div class="tgs"><span class="tg tr">URGENT</span><span class="tg tb">Neuro</span></div></div><div class="chv">▼</div></div>
+<div class="cb"><div class="al ar"><strong>⚠️ TIME IS BRAIN — FAST</strong>Face · Arm · Speech · Time → CT Brain فوراً · Window tPA &lt; 4.5h</div>
+<div class="sec"><div class="sl "><span>📋</span>Focused History</div><ul class="cl"><li>Onset exact time — Thrombolysis window &lt; 4.5h من Onset</li><li>Hemorrhagic: "Worst headache ever" + Vomiting + Rapid deterioration</li><li>Contraindications لـ tPA: Surgery حديثة، Bleeding، Anticoagulants، BP &gt; 185/110</li></ul></div>
+<div class="sec"><div class="sl "><span>🔬</span>Investigations</div><ul class="cl"><li>CT Brain بدون Contrast: يستبعد Hemorrhage قبل tPA</li><li>Blood glucose فوري — Hypoglycemia يقلد Stroke!</li><li>ECG: AF؟ · CBC + Coagulation + BMP</li></ul></div>
+<div class="sec"><div class="sl "><span>💊</span>Treatment</div><div class="db"><div class="dn2">Ischemic + &lt; 4.5h → tPA Alteplase (Actilyse) 0.9mg/kg IV (Max 90mg)</div><div class="dd">10% bolus ثم باقي over 60 min · ناد Neurology</div></div>
+<div class="db"><div class="dn2">Aspirin (Aspocid) 300mg — لو مش Candidate لـ tPA</div><div class="dd">ممنوع في Hemorrhagic Stroke</div></div>
+<div class="al aa"><strong>لا تنزل BP في Ischemic Stroke</strong>إلا لو &gt; 220/120 أو لو هتعطي tPA (Target &lt; 185/110)</div>
+</div>
+<div class="sec"><div class="sl sn"><span>📞</span>When to Call Senior</div><div class="snb"><div class="snn">كل حالات Stroke من أول لحظة — Neurology فوراً</div></div>
+<div class="snb"><div class="snn">tPA Decision يحتاج Senior دائماً</div></div>
+</div>
+<div class="sec"><div class="sl ad"><span>🏥</span>Admission Criteria</div><div class="adb"><div class="adn">كل حالات Stroke → Stroke Unit · TIA → Admit للـ Workup</div></div>
+</div>
+<div class="sec"><div class="sl rx"><span>📝</span>Outpatient Prescription (Secondary Prevention)</div><div class="rxb"><div class="rxn">Aspirin (Aspocid) 75mg + Clopidogrel (Plavix) 75mg × 21 يوم</div></div>
+<div class="rxb"><div class="rxn">Atorvastatin (Lipitor) 40-80mg OD ليلاً</div></div>
+<div class="rxb"><div class="rxn">Antihypertensive لو HTN · Anticoagulation لو AF</div></div>
+</div>
+<div class="sec"><div class="sl dn"><span>⚠️</span>Don't Do</div><div class="dob"><div class="don">❌ تنزيل BP في Ischemic Stroke</div><div class=dd>Penumbra بتعتمد على BP — التنزيل يوسّع الـ Infarct</div></div>
+<div class="dob"><div class="don">❌ Aspirin في Hemorrhagic Stroke</div><div class=dd>CT Brain أولاً دائماً</div></div>
+</div>
+</div></div>
+<div class="cc urg" data-cat="neuro" data-n="acute seizure / status epilepticus">
+<div class="ch" onclick="tog(this)"><div class="ci" style="background:var(--rg)">⚡</div><div><div class="cn">Acute Seizure / Status Epilepticus</div><div class="tgs"><span class="tg tr">URGENT</span><span class="tg tb">Neuro</span></div></div><div class="chv">▼</div></div>
+<div class="cb"><div class="al ar"><strong>⚠️ Status Epilepticus</strong>Seizure &gt; 5 دقايق → Emergency · &gt; 30 دقيقة → Brain damage</div>
+<div class="sec"><div class="sl "><span>📋</span>Focused History</div><ul class="cl"><li>تاريخ Epilepsy؟ وقف أدوية؟ · Fever → Meningitis</li><li>Tongue bite؟ Incontinence؟ → True seizure · Blood glucose فوري</li><li>Focal onset → Brain lesion → CT فوري</li></ul></div>
+<div class="sec"><div class="sl "><span>💊</span>Treatment بالترتيب</div><ul class="st"><li>Lateral position + Airway + O2 + IV access</li><li>Blood glucose فوري → Dextrose 50% (Glucovita) 50ml IV لو Hypoglycemia</li><li>Lorazepam (Ativan) 4mg IV أو Diazepam (Valium، Stesolid) 10mg IV/PR</li><li>مستمر 5 دقايق → Lorazepam ثاني أو Diazepam</li><li>مستمر 10 دقايق → Levetiracetam (Keppra) 60mg/kg IV أو Phenytoin (Epanutin) 20mg/kg IV</li><li>Refractory → ICU + Propofol/Thiopentone</li></ul></div>
+<div class="sec"><div class="sl sn"><span>📞</span>When to Call Senior</div><div class="snb"><div class="snn">Status Epilepticus (مستمر &gt; 5 دقايق)</div></div>
+<div class="snb"><div class="snn">First seizure ever → Full workup</div></div>
+<div class="snb"><div class="snn">Focal signs بعد الـ Seizure → CT فوري</div></div>
+</div>
+<div class="sec"><div class="sl ad"><span>🏥</span>Admission Criteria</div><div class="adb"><div class="adn">First seizure → Admit للـ Workup · Status Epilepticus → ICU</div></div>
+<div class="adb"><div class="adn">Known Epileptic + Single + Back to baseline → Outpatient ممكن</div></div>
+</div>
+<div class="sec"><div class="sl rx"><span>📝</span>Outpatient Prescription</div><div class="rxb"><div class="rxn">Levetiracetam (Keppra) 500mg BD (ابدأ أو زيد)</div></div>
+<div class="rxb"><div class="rxn">أو Valproate (Depakine) 200-500mg BD (مش في الحمل)</div></div>
+<div class="rxb"><div class="rxn">Neurology follow up خلال أسبوع</div></div>
+</div>
+<div class="sec"><div class="sl dn"><span>⚠️</span>Don't Do</div><div class="dob"><div class="don">❌ تحاول تفتح فمه أو تحط حاجة فيه</div><div class=dd>مش هيبلع لسانه — إنت اللي هتتأذى</div></div>
+<div class="dob"><div class="don">❌ تقيّد المريض بقوة أثناء الـ Seizure</div><div class=dd>Lateral position وبس — التقييد بيعمل Fractures</div></div>
+</div>
+</div></div>
+<div class="cc urg" data-cat="neuro" data-n="coma / altered consciousness">
+<div class="ch" onclick="tog(this)"><div class="ci" style="background:var(--rg)">😴</div><div><div class="cn">Coma / Altered Consciousness</div><div class="tgs"><span class="tg tr">URGENT</span><span class="tg tb">Neuro</span></div></div><div class="chv">▼</div></div>
+<div class="cb"><div class="al ar"><strong>⚠️ DONT — أول 4 حاجات فوراً</strong>Dextrose + O2 + Naloxone + Thiamine</div>
+<div class="sec"><div class="sl "><span>📋</span>Causes — AEIOU TIPS</div><div class="g2"><div class="mc"><div class="ml">Metabolic</div><div class="mv" style="font-size:.7rem">Hypoglycemia، Hyponatremia، Uremia، Hepatic</div></div><div class="mc"><div class="ml">Structural</div><div class="mv" style="font-size:.7rem">Stroke، Hemorrhage، Meningitis، Tumor</div></div><div class="mc"><div class="ml">Toxic</div><div class="mv" style="font-size:.7rem">Drugs، Alcohol، CO، Organophosphate</div></div><div class="mc"><div class="ml">Epilepsy</div><div class="mv" style="font-size:.7rem">Post-ictal — يصحى تدريجياً</div></div></div></div>
+<div class="sec"><div class="sl "><span>💊</span>Management</div><ul class="st"><li>Airway: Lateral position · GCS &lt; 8 → Senior للـ Intubation</li><li>Blood glucose فوري → Dextrose 50% (Glucovita) 50ml IV لو Hypoglycemia</li><li>Thiamine (Neurobion) 100mg IV قبل Dextrose لو مشتبه Wernicke</li><li>Naloxone (Narcan) 0.4mg IV لو مشتبه Opioids</li><li>O2 + IV access + Vitals + Pupils</li><li>CT Brain + Metabolic workup</li></ul></div>
+<div class="sec"><div class="sl sn"><span>📞</span>When to Call Senior</div><div class="snb"><div class="snn">كل حالات Coma — فوراً · GCS &lt; 8 → Airway decision</div></div>
+</div>
+<div class="sec"><div class="sl ad"><span>🏥</span>Admission Criteria</div><div class="adb"><div class="adn">كل حالات Coma — بدون استثناء</div></div>
+</div>
+<div class="sec"><div class="sl rx"><span>📝</span>Outpatient Prescription</div><div class="rxb"><div class="rxn">لا يوجد — يُدخل دائماً</div></div>
+</div>
+<div class="sec"><div class="sl dn"><span>⚠️</span>Don't Do</div><div class="dob"><div class="don">❌ Dextrose قبل Thiamine في المدمن أو سوء التغذية</div><div class=dd>بتعمل Wernicke Encephalopathy (Confusion + Ophthalmoplegia + Ataxia)</div></div>
+</div>
+</div></div>
+<div class="cc mod" data-cat="neuro" data-n="psychogenic / fabricated coma">
+<div class="ch" onclick="tog(this)"><div class="ci" style="background:var(--ag2)">🎭</div><div><div class="cn">Psychogenic / Fabricated Coma</div><div class="tgs"><span class="tg ta">EVALUATE</span><span class="tg tb">Neuro</span></div></div><div class="chv">▼</div></div>
+<div class="cb"><div class="al aa"><strong>Diagnosis of Exclusion</strong>استبعد كل الأسباب العضوية أولاً</div>
+<div class="sec"><div class="sl "><span>📋</span>Clues للـ Psychogenic</div><ul class="cl"><li>Eyelid resistance عند فتح العيون (Normal coma: لا resistance)</li><li>Eyes تتحرك للأرض عند تقليب المريض (Protective reflex)</li><li>Normal cold caloric test مع Nystagmus</li><li>Pupils normal reactive · No pathological reflexes</li><li>Young female + Emotional trigger + Witnesses</li></ul></div>
+<div class="sec"><div class="sl "><span>💊</span>Management</div><ul class="cl"><li>Treat organically حتى يثبت Psychogenic</li><li>Avoid confrontation — مش "بتمثل"</li><li>Quiet environment + Calm voice · Psychiatry referral</li></ul></div>
+<div class="sec"><div class="sl sn"><span>📞</span>When to Call Senior</div><div class="snb"><div class="snn">مش متأكد → Treat as Organic دائماً</div></div>
+<div class="snb"><div class="snn">Psychiatry consult مطلوب</div></div>
+</div>
+<div class="sec"><div class="sl ad"><span>🏥</span>Admission Criteria</div><div class="adb"><div class="adn">Admit حتى يُثبت التشخيص رسمياً</div></div>
+</div>
+<div class="sec"><div class="sl rx"><span>📝</span>Outpatient Prescription</div><div class="rxb"><div class="rxn">Psychiatry follow up</div></div>
+</div>
+<div class="sec"><div class="sl dn"><span>⚠️</span>Don't Do</div><div class="dob"><div class="don">❌ Confrontation أو إخبار المريض "بتمثل"</div><div class=dd>بيزود الـ Symptoms ويدمر العلاقة العلاجية</div></div>
+</div>
+</div></div>
+<div class="cc urg" data-cat="meta" data-n="dka — diabetic ketoacidosis">
+<div class="ch" onclick="tog(this)"><div class="ci" style="background:var(--gg)">🔬</div><div><div class="cn">DKA — Diabetic Ketoacidosis</div><div class="tgs"><span class="tg tr">URGENT</span><span class="tg tg2">Metabolic</span></div></div><div class="chv">▼</div></div>
+<div class="cb"><div class="al ar"><strong>Triad</strong>Glucose &gt; 250 + Ketones + pH &lt; 7.3 / HCO3 &lt; 18</div>
+<div class="sec"><div class="sl "><span>📋</span>Focused History</div><ul class="cl"><li>Polyuria، Polydipsia، Vomiting، ألم بطن، Kussmaul breathing، Fruity breath</li><li>Precipitant: Infection (أشيع)، Missed insulin، ACS، Pancreatitis</li><li>SGLT2i؟ → Euglycemic DKA (Glucose طبيعي!)</li></ul></div>
+<div class="sec"><div class="sl "><span>💊</span>Treatment — الترتيب مهم جداً</div><ul class="st"><li><span class="hb">IV Fluids أولاً:</span> Normal Saline 0.9% — 1L/h × 1h · 500ml/h × 2h · 250ml/h</li><li><span class="hb">Check K+ قبل Insulin لازم</span></li><li><span class="hb">K+ 3.5-5.5</span> → أضف KCl 40mEq/L في الـ fluid</li><li><span class="hb">Insulin:</span> Regular (Actrapid) 0.1u/kg/hr IV — بس لو K+ &gt; 3.5</li><li><span class="hb">Glucose 250</span> → غير لـ Dextrose-Saline مع استمرار Insulin</li><li><span class="hb">Resolution:</span> pH &gt; 7.3 + HCO3 &gt; 18 + Ketones سلبي</li></ul><div class="al ar"><strong>K+ &lt; 3.5 → أعطي K+ أولاً وقف Insulin فوراً</strong></div>
+</div>
+<div class="sec"><div class="sl sn"><span>📞</span>When to Call Senior</div><div class="snb"><div class="snn">GCS ينزل أثناء العلاج → Cerebral Edema → Mannitol 1g/kg IV فوراً</div></div>
+<div class="snb"><div class="snn">K+ &lt; 2.5 أو ECG changes</div></div>
+<div class="snb"><div class="snn">مش بيرد على علاج بعد 4h</div></div>
+</div>
+<div class="sec"><div class="sl ad"><span>🏥</span>Admission Criteria</div><div class="adb"><div class="adn">كل حالات DKA — بدون استثناء · Severe → ICU</div></div>
+</div>
+<div class="sec"><div class="sl rx"><span>📝</span>Outpatient Prescription</div><div class="rxb"><div class="rxn">لا يوجد — يُدخل دائماً</div></div>
+</div>
+<div class="sec"><div class="sl dn"><span>⚠️</span>Don't Do</div><div class="dob"><div class="don">❌ Insulin قبل ما تعرف K+</div><div class=dd>Insulin بتحرك K+ داخل الخلايا → Cardiac arrest من Hypokalemia</div></div>
+<div class="dob"><div class="don">❌ توقف Insulin لما Glucose ينزل 250</div><div class=dd>غير الـ fluid لـ Dextrose-Saline واستمر على Insulin حتى تتحل الـ Ketosis</div></div>
+<div class="dob"><div class="don">❌ Bicarbonate Routine في DKA</div><div class=dd>فقط لو pH &lt; 6.9</div></div>
+</div>
+</div></div>
+<div class="cc urg" data-cat="meta" data-n="hypoglycemic coma">
+<div class="ch" onclick="tog(this)"><div class="ci" style="background:var(--ag2)">⚡</div><div><div class="cn">Hypoglycemic Coma</div><div class="tgs"><span class="tg tr">URGENT</span><span class="tg tg2">Metabolic</span></div></div><div class="chv">▼</div></div>
+<div class="cb"><div class="al ar"><strong>⚠️ أول حاجة لأي LOC</strong>Blood glucose فوري — Dextrose 50% بيصحّى قدامك</div>
+<div class="sec"><div class="sl "><span>📋</span>Focused History</div><ul class="cl"><li>DM + Insulin/Sulfonylurea · أكل؟ · جرعة زيادة؟ · Alcohol؟</li><li>Adrenergic: Sweating، Tremor، Palpitations · Neuroglycopenic: Confusion، Seizure، Coma</li></ul></div>
+<div class="sec"><div class="sl "><span>💊</span>Treatment</div><div class="db"><div class="dn2">واعي → 15-20g Glucose PO: 150ml juice أو 3-4 Glucose tablets</div><div class="dd">أعد القياس بعد 15 دقيقة</div></div>
+<div class="db"><div class="dn2">مش واعي → Dextrose 50% (Glucovita) 50ml IV فوراً</div><div class="dd">أو Glucagon (Glucagen) 1mg IM/SC لو مفيش IV access</div></div>
+<div class="db"><div class="dn2">بعد التعافي: أكل وجبة فيها Starch فوراً</div></div>
+</div>
+<div class="sec"><div class="sl sn"><span>📞</span>When to Call Senior</div><div class="snb"><div class="snn">مش صاحي بعد Dextrose × 2</div></div>
+<div class="snb"><div class="snn">Sulfonylurea-induced → Admission مطلوب</div><div class=dd>Effect طويل — ممكن يرجع بعد ساعات</div></div>
+</div>
+<div class="sec"><div class="sl ad"><span>🏥</span>Admission Criteria</div><div class="adb"><div class="adn">Sulfonylurea أو Long-acting Insulin → Admit 24h monitoring</div></div>
+<div class="adb"><div class="adn">Insulin-induced + صحى كويس + Meal → Outpatient ممكن</div></div>
+</div>
+<div class="sec"><div class="sl rx"><span>📝</span>Outpatient Prescription</div><div class="rxb"><div class="rxn">راجع جرعة Insulin أو OHD مع الطبيب</div></div>
+<div class="rxb"><div class="rxn">Glucagon (Glucagen) pen للأهل + تعليم الاستخدام</div></div>
+</div>
+<div class="sec"><div class="sl dn"><span>⚠️</span>Don't Do</div><div class="dob"><div class="don">❌ Dextrose قبل Thiamine في المدمن</div><div class=dd>Wernicke Encephalopathy</div></div>
+<div class="dob"><div class="don">❌ تحط حاجة في فم المريض فاقد الوعي</div><div class=dd>Aspiration — IV Dextrose أو IM Glucagon</div></div>
+</div>
+</div></div>
+<div class="cc urg" data-cat="meta" data-n="hhs — hyperosmolar hyperglycaemic state">
+<div class="ch" onclick="tog(this)"><div class="ci" style="background:var(--gg)">🩺</div><div><div class="cn">HHS — Hyperosmolar Hyperglycaemic State</div><div class="tgs"><span class="tg tr">URGENT</span><span class="tg tg2">Metabolic</span></div></div><div class="chv">▼</div></div>
+<div class="cb"><div class="al aa"><strong>فرق عن DKA</strong>Glucose &gt; 600 · Osmolality &gt; 320 · NO Ketosis · Type 2 · كبار السن · Gradual onset</div>
+<div class="sec"><div class="sl "><span>📋</span>Focused History</div><ul class="cl"><li>Profound dehydration + Confusion + Weakness — تدريجي أيام/أسابيع</li><li>Trigger: Infection، ACS، Diuretics، Steroids</li></ul></div>
+<div class="sec"><div class="sl "><span>💊</span>Treatment</div><div class="db"><div class="dn2">Normal Saline 0.9% — 1L/h أول ساعة ثم أبطأ بكثير</div><div class="dd">Slower من DKA — خطر Cerebral Edema لو سريع</div></div>
+<div class="db"><div class="dn2">Insulin — بعد Fluids · جرعة أقل من DKA (0.05u/kg/hr)</div></div>
+<div class="db"><div class="dn2">Enoxaparin (Clexane) 40mg SC OD — DVT Prophylaxis</div><div class="dd">خطر DVT/PE عالي جداً في HHS</div></div>
+</div>
+<div class="sec"><div class="sl sn"><span>📞</span>When to Call Senior</div><div class="snb"><div class="snn">كل حالات HHS → Senior + ICU من أول لحظة</div></div>
+</div>
+<div class="sec"><div class="sl ad"><span>🏥</span>Admission Criteria</div><div class="adb"><div class="adn">كل الحالات → ICU</div></div>
+</div>
+<div class="sec"><div class="sl rx"><span>📝</span>Outpatient Prescription</div><div class="rxb"><div class="rxn">لا يوجد — يُدخل دائماً</div></div>
+</div>
+<div class="sec"><div class="sl dn"><span>⚠️</span>Don't Do</div><div class="dob"><div class="don">❌ تنزيل Osmolality بسرعة</div><div class=dd>Cerebral Edema — Target تخفيض 3-8 mOsm/kg/hr فقط</div></div>
+</div>
+</div></div>
+<div class="cc urg" data-cat="meta" data-n="acute kidney injury (aki)">
+<div class="ch" onclick="tog(this)"><div class="ci" style="background:var(--ag2)">🫘</div><div><div class="cn">Acute Kidney Injury (AKI)</div><div class="tgs"><span class="tg tr">URGENT</span><span class="tg tg2">Metabolic</span></div></div><div class="chv">▼</div></div>
+<div class="cb"><div class="al ar"><strong>⚠️ Complications الخطيرة</strong>Hyperkalemia → Cardiac arrest · Pulmonary Edema · Severe Acidosis</div>
+<div class="sec"><div class="sl "><span>📋</span>Pre / Intra / Post Renal</div><ul class="cl"><li><span class="hb">Pre-renal (أشيع):</span> Vomiting، Diarrhea، Bleeding، Diuretics excess → Fluids</li><li><span class="hb">Intrinsic:</span> NSAIDs، Aminoglycosides، Contrast، Sepsis</li><li><span class="hb">Post-renal:</span> Bladder distension → Catheterize فوراً</li></ul></div>
+<div class="sec"><div class="sl "><span>💊</span>Treatment</div><ul class="st"><li>وقف كل Nephrotoxic drugs (NSAIDs، ACEi، ARBs، Gentamicin) فوراً</li><li>Catheter لو Post-renal مشتبه</li><li>IV Fluids لو Pre-renal: Normal Saline 500ml challenge</li><li>Treat Hyperkalemia لو K+ &gt; 6</li><li>Monitor Urine output hourly + K+ + Creatinine كل 12h</li></ul></div>
+<div class="sec"><div class="sl sn"><span>📞</span>When to Call Senior</div><div class="snb"><div class="snn">K+ &gt; 6.5 أو ECG changes → Nephrology فوراً</div></div>
+<div class="snb"><div class="snn">Anuria &gt; 6h مش بيرد على Fluids → Dialysis decision</div></div>
+<div class="snb"><div class="snn">Severe Metabolic Acidosis (pH &lt; 7.1)</div></div>
+</div>
+<div class="sec"><div class="sl ad"><span>🏥</span>Admission Criteria</div><div class="adb"><div class="adn">كل AKI — بدون استثناء</div></div>
+</div>
+<div class="sec"><div class="sl rx"><span>📝</span>Outpatient Prescription</div><div class="rxb"><div class="rxn">لا يوجد لو Severe · وقف كل Nephrotoxic drugs</div></div>
+<div class="rxb"><div class="rxn">Nephrology follow up خلال أسبوع</div></div>
+</div>
+<div class="sec"><div class="sl dn"><span>⚠️</span>Don't Do</div><div class="dob"><div class="don">❌ NSAIDs في AKI أو CKD</div><div class=dd>بيقللوا Renal blood flow ويزودوا الـ AKI</div></div>
+<div class="dob"><div class="don">❌ ACEi/ARB في AKI Acute phase</div><div class=dd>وقّفهم حتى يتحسن الـ Creatinine</div></div>
+</div>
+</div></div>
+<div class="cc mod" data-cat="meta" data-n="tetany / hypocalcemia">
+<div class="ch" onclick="tog(this)"><div class="ci" style="background:var(--ag2)">💉</div><div><div class="cn">Tetany / Hypocalcemia</div><div class="tgs"><span class="tg ta">MODERATE</span><span class="tg tg2">Metabolic</span></div></div><div class="chv">▼</div></div>
+<div class="cb"><div class="sec"><div class="sl "><span>📋</span>Focused History</div><ul class="cl"><li>Tingling في الإيدين والوجه + Carpopedal spasm + Muscle cramps</li><li>Thyroid/Parathyroid surgery؟ · Hyperventilation؟ · Vitamin D deficiency؟</li><li>Chvostek's + Trousseau's signs</li></ul></div>
+<div class="sec"><div class="sl "><span>💊</span>Treatment</div><div class="db"><div class="dn2">Severe → Calcium Gluconate 10% 10ml IV over 10 min</div><div class="dd">Monitoring ECG · مش Calcium Chloride محيطي</div></div>
+<div class="db"><div class="dn2">Mild/Chronic → Calcium Carbonate (Caltrate، Calcitab) 1-2g PO TDS + Calcitriol (Rocaltrol) 0.25-0.5mcg OD</div></div>
+<div class="db"><div class="dn2">Hyperventilation → Rebreather bag فوراً</div></div>
+</div>
+<div class="sec"><div class="sl sn"><span>📞</span>When to Call Senior</div><div class="snb"><div class="snn">Seizures أو Cardiac arrhythmia من Hypocalcemia</div></div>
+</div>
+<div class="sec"><div class="sl ad"><span>🏥</span>Admission Criteria</div><div class="adb"><div class="adn">Ca &lt; 1.9 أو Symptomatic مع Seizures/Arrhythmia → Admit</div></div>
+<div class="adb"><div class="adn">Mild + No symptoms → Outpatient Oral Calcium</div></div>
+</div>
+<div class="sec"><div class="sl rx"><span>📝</span>Outpatient Prescription</div><div class="rxb"><div class="rxn">Calcium Carbonate (Caltrate) 1g TDS مع الأكل</div></div>
+<div class="rxb"><div class="rxn">Calcitriol (Rocaltrol) 0.25mcg OD</div></div>
+<div class="rxb"><div class="rxn">Vitamin D3 (Devitol) 2000 IU OD</div></div>
+</div>
+<div class="sec"><div class="sl dn"><span>⚠️</span>Don't Do</div><div class="dob"><div class="don">❌ Calcium Chloride IV Peripheral</div><div class=dd>Necrosis في الوريد — Calcium Gluconate دائماً</div></div>
+</div>
+</div></div>
+<div class="cc mod" data-cat="meta" data-n="thyrotoxicosis / hyperthyroidism">
+<div class="ch" onclick="tog(this)"><div class="ci" style="background:var(--ag2)">🦋</div><div><div class="cn">Thyrotoxicosis / Hyperthyroidism</div><div class="tgs"><span class="tg ta">EVALUATE</span><span class="tg tg2">Metabolic</span></div></div><div class="chv">▼</div></div>
+<div class="cb"><div class="al ar"><strong>⚠️ Thyroid Storm</strong>High fever + Tachycardia + Confusion + Hyperthyroid → ICU فوراً</div>
+<div class="sec"><div class="sl "><span>📋</span>Focused History</div><ul class="cl"><li>Weight loss + Heat intolerance + Sweating + Tremor + Palpitations + AF</li><li>Graves: Exophthalmos + Goiter + Pretibial myxedema</li><li>Storm Triggers: Surgery، Infection، Iodine contrast</li></ul></div>
+<div class="sec"><div class="sl "><span>💊</span>Treatment</div><div class="db"><div class="dn2">Carbimazole (Neo-Mercazole) 10-30mg TDS — Block synthesis</div><div class="dd">Agranulocytosis نادر — راقب CBC</div></div>
+<div class="db"><div class="dn2">Propranolol (Inderal) 40-80mg TDS — للـ Symptoms</div><div class="dd">Tachycardia، Tremor، Anxiety</div></div>
+</div>
+<div class="sec"><div class="sl sn"><span>📞</span>When to Call Senior</div><div class="snb"><div class="snn">Thyroid Storm → ICU + Endocrinology فوراً</div></div>
+<div class="snb"><div class="snn">AF من Thyrotoxicosis</div></div>
+</div>
+<div class="sec"><div class="sl ad"><span>🏥</span>Admission Criteria</div><div class="adb"><div class="adn">Thyroid Storm → ICU · Uncomplicated → Outpatient</div></div>
+</div>
+<div class="sec"><div class="sl rx"><span>📝</span>Outpatient Prescription</div><div class="rxb"><div class="rxn">Carbimazole (Neo-Mercazole) 20mg TDS → ينزل تدريجياً</div></div>
+<div class="rxb"><div class="rxn">Propranolol (Inderal) 40mg TDS للـ Symptoms</div></div>
+<div class="rxb"><div class="rxn">Endocrinology follow up خلال أسبوعين</div></div>
+</div>
+<div class="sec"><div class="sl dn"><span>⚠️</span>Don't Do</div><div class="dob"><div class="don">❌ Carbimazole في الـ First Trimester</div><div class=dd>Aplasia cutis — استخدم PTU بدلاً</div></div>
+</div>
+</div></div>
+<div class="cc rtn" data-cat="meta" data-n="hypothyroidism">
+<div class="ch" onclick="tog(this)"><div class="ci" style="background:var(--gg)">🌡️</div><div><div class="cn">Hypothyroidism</div><div class="tgs"><span class="tg tg2">ROUTINE</span><span class="tg tg2">Metabolic</span></div></div><div class="chv">▼</div></div>
+<div class="cb"><div class="sec"><div class="sl "><span>📋</span>Focused History</div><ul class="cl"><li>Fatigue + Weight gain + Cold intolerance + Constipation + Dry skin + Hair loss + Bradycardia</li><li>Myxedema Coma: Hypothermia + Coma + Severe → Emergency ICU</li></ul></div>
+<div class="sec"><div class="sl "><span>💊</span>Treatment</div><div class="db"><div class="dn2">Levothyroxine (Euthyrox، Thyrax) 1.6mcg/kg/day PO صايم</div><div class="dd">ابدأ بجرعة صغيرة في كبار السن وأمراض القلب · Target TSH 0.5-2.5</div></div>
+</div>
+<div class="sec"><div class="sl sn"><span>📞</span>When to Call Senior</div><div class="snb"><div class="snn">Myxedema Coma → ICU + IV T3 (Liothyronine)</div></div>
+</div>
+<div class="sec"><div class="sl ad"><span>🏥</span>Admission Criteria</div><div class="adb"><div class="adn">Myxedema Coma → ICU · Uncomplicated → Outpatient</div></div>
+</div>
+<div class="sec"><div class="sl rx"><span>📝</span>Outpatient Prescription</div><div class="rxb"><div class="rxn">Levothyroxine (Euthyrox) 50mcg OD صايم صباحاً (ابدأ وزيد)</div></div>
+<div class="rxb"><div class="rxn">TSH بعد 6-8 أسابيع للتعديل</div></div>
+</div>
+<div class="sec"><div class="sl dn"><span>⚠️</span>Don't Do</div><div class="dob"><div class="don">❌ جرعة كاملة في كبار السن أو Cardiac disease</div><div class=dd>ابدأ بـ 25mcg وزيد ببطء — خطر Angina وAF</div></div>
+</div>
+</div></div>
+<div class="cc rtn" data-cat="meta" data-n="diabetic neuropathy">
+<div class="ch" onclick="tog(this)"><div class="ci" style="background:var(--gg)">⚡</div><div><div class="cn">Diabetic Neuropathy</div><div class="tgs"><span class="tg tg2">ROUTINE</span><span class="tg tg2">Metabolic</span></div></div><div class="chv">▼</div></div>
+<div class="cb"><div class="sec"><div class="sl "><span>📋</span>Focused History</div><ul class="cl"><li>Burning، Tingling، Numbness في الأرجل (Stocking distribution) · بيتفاقم بالليل</li><li>HbA1c؟ — Control الأهم · Autonomic: Orthostatic hypotension، Gastroparesis</li></ul></div>
+<div class="sec"><div class="sl "><span>💊</span>Treatment</div><div class="db"><div class="dn2">Control Blood Sugar أولاً — HbA1c &lt; 7%</div></div>
+<div class="db"><div class="dn2">Duloxetine (Cymbalta، Duzela) 60mg OD — First line (ADA 2024)</div></div>
+<div class="db"><div class="dn2">Pregabalin (Lyrica، Pregabid) 75mg BD → 150mg BD</div></div>
+<div class="db"><div class="dn2">Amitriptyline (Saroten، Triptizol) 10-25mg ليلاً — Cheaper</div></div>
+</div>
+<div class="sec"><div class="sl sn"><span>📞</span>When to Call Senior</div><div class="snb"><div class="snn">Autonomic Neuropathy (Postural hypotension، Gastroparesis)</div></div>
+</div>
+<div class="sec"><div class="sl ad"><span>🏥</span>Admission Criteria</div><div class="adb"><div class="adn">Uncomplicated Diabetic Neuropathy → Outpatient دائماً</div></div>
+</div>
+<div class="sec"><div class="sl rx"><span>📝</span>Outpatient Prescription</div><div class="rxb"><div class="rxn">Duloxetine (Cymbalta) 30mg OD × أسبوع ثم 60mg OD</div></div>
+<div class="rxb"><div class="rxn">أو Pregabalin (Lyrica) 75mg BD (ينزيد لـ 150mg BD)</div></div>
+<div class="rxb"><div class="rxn">Foot care + Comfortable shoes + HbA1c كل 3 شهور</div></div>
+</div>
+<div class="sec"><div class="sl dn"><span>⚠️</span>Don't Do</div><div class="dob"><div class="don">❌ تعالج الألم بدون تحسين الـ Glycemic control</div><div class=dd>Neuropathy هتتقدم بغض النظر عن الأدوية بدون Control</div></div>
+</div>
+</div></div>
+<div class="cc rtn" data-cat="meta" data-n="diabetes mellitus — type 2">
+<div class="ch" onclick="tog(this)"><div class="ci" style="background:var(--gg)">🩸</div><div><div class="cn">Diabetes Mellitus — Type 2</div><div class="tgs"><span class="tg tg2">ROUTINE</span><span class="tg tg2">Metabolic</span></div></div><div class="chv">▼</div></div>
+<div class="cb"><div class="sec"><div class="sl "><span>📋</span>Focused History</div><ul class="cl"><li>Polyuria، Polydipsia، Weight loss، Fatigue، Recurrent infections</li><li>Diagnosis: FPG ≥ 126 × 2 أو HbA1c ≥ 6.5% أو RBG ≥ 200 + Symptoms</li></ul></div>
+<div class="sec"><div class="sl "><span>💊</span>Treatment — ADA 2024</div><div class="db"><div class="dn2">Metformin (Glucophage، Cidophage) 500mg BD → 1g BD مع الأكل</div><div class="dd">وقف لو eGFR &lt; 30 أو Contrast</div></div>
+<div class="db"><div class="dn2">+ SGLT2i لو CVD/HF/CKD: Empagliflozin (Jardiance) 10mg OD</div></div>
+<div class="db"><div class="dn2">+ GLP-1 RA لو Obesity/CVD: Semaglutide (Ozempic) 0.5mg SC أسبوعياً</div></div>
+<div class="db"><div class="dn2">Insulin لو HbA1c &gt; 10%: Glargine (Lantus) 10u SC ليلاً</div></div>
+</div>
+<div class="sec"><div class="sl sn"><span>📞</span>When to Call Senior</div><div class="snb"><div class="snn">HbA1c &gt; 10% أو Symptomatic Hyperglycemia → Insulin</div></div>
+</div>
+<div class="sec"><div class="sl ad"><span>🏥</span>Admission Criteria</div><div class="adb"><div class="adn">DKA/HHS → Admit · Uncomplicated DM → Outpatient</div></div>
+</div>
+<div class="sec"><div class="sl rx"><span>📝</span>Outpatient Prescription</div><div class="rxb"><div class="rxn">Metformin (Glucophage) 500mg BD مع الأكل (يزيد تدريجياً)</div></div>
+<div class="rxb"><div class="rxn">Empagliflozin (Jardiance) 10mg OD لو CVD/HF</div></div>
+<div class="rxb"><div class="rxn">HbA1c كل 3 شهور · Eye exam سنوياً · Foot exam</div></div>
+</div>
+<div class="sec"><div class="sl dn"><span>⚠️</span>Don't Do</div><div class="dob"><div class="don">❌ Metformin مع eGFR &lt; 30</div><div class=dd>خطر Lactic Acidosis</div></div>
+<div class="dob"><div class="don">❌ SGLT2i في DKA أو Recurrent Genital Infections</div></div>
+</div>
+</div></div>
+<div class="cc rtn" data-cat="gi" data-n="acute gastroenteritis">
+<div class="ch" onclick="tog(this)"><div class="ci" style="background:var(--gg)">🦠</div><div><div class="cn">Acute Gastroenteritis</div><div class="tgs"><span class="tg tg2">ROUTINE</span><span class="tg tb">GI</span></div></div><div class="chv">▼</div></div>
+<div class="cb"><div class="sec"><div class="sl "><span>📋</span>Focused History</div><ul class="cl"><li>Watery ولا Bloody؟ · Fever؟ · بعد أكل معين (Food poisoning &lt; 6h)</li><li>Tenesmus → Dysentery · Antibiotics حديثة → C. diff</li><li>Dehydration: دوخة، عطش شديد، قلة بول</li></ul></div>
+<div class="sec"><div class="sl "><span>🔍</span>Red Flags → Investigate + Admit</div><ul class="cl"><li><span class="hr2">Bloody diarrhea · High fever &gt; 39°C · Severe dehydration</span></li><li><span class="hr2">Immunocompromised · كبار السن &gt; 65 · Symptoms &gt; 7 أيام</span></li></ul></div>
+<div class="sec"><div class="sl "><span>💊</span>Treatment</div><div class="db"><div class="dn2">ORS (Rehydran، Rehidrat) 200ml بعد كل إسهال — الأساس</div></div>
+<div class="db"><div class="dn2">Ondansetron (Zofran، Onsetron) 4-8mg PO/IV كل 8h للقيء</div></div>
+<div class="db"><div class="dn2">Loperamide (Imodium) 4mg ثم 2mg — Max 16mg/day</div><div class="dd"><span class="hr2">ممنوع في Bloody diarrhea أو High fever</span></div></div>
+<div class="db"><div class="dn2">Ciprofloxacin (Ciprobay) 500mg BD × 3-5 أيام</div><div class="dd">Bacterial · Metronidazole (Flagyl) 500mg TDS لو Ameba/Giardia</div></div>
+</div>
+<div class="sec"><div class="sl sn"><span>📞</span>When to Call Senior</div><div class="snb"><div class="snn">Hemodynamic Instability من Dehydration</div></div>
+<div class="snb"><div class="snn">Bloody diarrhea + High fever + Toxic appearance</div></div>
+</div>
+<div class="sec"><div class="sl ad"><span>🏥</span>Admission Criteria</div><div class="adb"><div class="adn">Severe Dehydration + Hemodynamic Instability</div></div>
+<div class="adb"><div class="adn">Immunocompromised · كبار السن · Bloody diarrhea + High fever</div></div>
+<div class="adb"><div class="adn">Mild-Moderate → Outpatient ORS</div></div>
+</div>
+<div class="sec"><div class="sl rx"><span>📝</span>Outpatient Prescription</div><div class="rxb"><div class="rxn">ORS (Rehydran) sachets — علّمه يحلها صح في ماء نظيف</div></div>
+<div class="rxb"><div class="rxn">Ondansetron (Zofran) 4mg كل 8h PRN للقيء</div></div>
+<div class="rxb"><div class="rxn">Loperamide (Imodium) 2mg بعد كل إسهال لو مفيش fever أو دم</div></div>
+<div class="rxb"><div class="rxn">Diet: Banana، Rice، Toast · تجنب Dairy أول يومين</div></div>
+</div>
+<div class="sec"><div class="sl dn"><span>⚠️</span>Don't Do</div><div class="dob"><div class="don">❌ Loperamide في Bloody diarrhea</div><div class=dd>بيمنع خروج الـ Toxin → Toxic Megacolon</div></div>
+<div class="dob"><div class="don">❌ Antibiotics Routine</div><div class=dd>معظمها Viral — فقط لو Bacterial مؤكد أو Red flags</div></div>
+</div>
+</div></div>
+<div class="cc rtn" data-cat="gi" data-n="acute gastritis / pud">
+<div class="ch" onclick="tog(this)"><div class="ci" style="background:var(--gg)">🫃</div><div><div class="cn">Acute Gastritis / PUD</div><div class="tgs"><span class="tg tg2">ROUTINE</span><span class="tg tb">GI</span></div></div><div class="chv">▼</div></div>
+<div class="cb"><div class="sec"><div class="sl "><span>📋</span>Focused History</div><ul class="cl"><li>Epigastric pain · DU بيتحسن بالأكل · GU/Gastritis بيتفاقم</li><li>يشع للضهر؟ → Pancreatitis</li><li>NSAIDs/Aspirin/Steroids/Alcohol؟</li><li><span class="hr2">Red flags: دم في القيء، Melena، فقدان وزن، Dysphagia → Endoscopy فوراً</span></li></ul></div>
+<div class="sec"><div class="sl "><span>💊</span>Treatment</div><div class="db"><div class="dn2">Omeprazole (Losec، Omez) 20-40mg PO صايم × 4-8 أسابيع</div><div class="dd">أو Pantoprazole (Pantoloc، Controloc) 40mg OD</div></div>
+<div class="db"><div class="dn2">Antacids (Maalox، Gaviscon) بعد الأكل وعند النوم PRN</div></div>
+<div class="db"><div class="dn2">H. pylori Triple Therapy × 14 يوم</div><div class="dd">Omeprazole 20mg BD + Amoxicillin (Amoxil) 1g BD + Clarithromycin (Klacid) 500mg BD</div></div>
+</div>
+<div class="sec"><div class="sl sn"><span>📞</span>When to Call Senior</div><div class="snb"><div class="snn">Red flags → GI للـ Urgent Endoscopy</div></div>
+</div>
+<div class="sec"><div class="sl ad"><span>🏥</span>Admission Criteria</div><div class="adb"><div class="adn">GI Bleeding → Admit · Uncomplicated → Outpatient</div></div>
+</div>
+<div class="sec"><div class="sl rx"><span>📝</span>Outpatient Prescription</div><div class="rxb"><div class="rxn">Omeprazole (Losec) 20mg OD صايم قبل الفطار × 4-8 أسابيع</div></div>
+<div class="rxb"><div class="rxn">Gaviscon بعد الأكل وعند النوم PRN</div></div>
+<div class="rxb"><div class="rxn">وقف NSAIDs · لو مستمر → PPI مع كل جرعة NSAIDs</div></div>
+</div>
+<div class="sec"><div class="sl dn"><span>⚠️</span>Don't Do</div><div class="dob"><div class="don">❌ PPI بدون Endoscopy في Red flags</div><div class=dd>فقدان وزن + Dysphagia + دم = Endoscopy مش PPI trial</div></div>
+</div>
+</div></div>
+<div class="cc urg" data-cat="gi" data-n="upper gi bleeding">
+<div class="ch" onclick="tog(this)"><div class="ci" style="background:var(--rg)">🩸</div><div><div class="cn">Upper GI Bleeding</div><div class="tgs"><span class="tg tr">URGENT</span><span class="tg tb">GI</span></div></div><div class="chv">▼</div></div>
+<div class="cb"><div class="al ar"><strong>⚠️ Resuscitate أولاً — Diagnose تانياً</strong>Tachycardia + Hypotension = Shock → IV fluids فوراً</div>
+<div class="sec"><div class="sl "><span>📋</span>Focused History</div><ul class="cl"><li>Hematemesis: دم أحمر = Active · Coffee ground = Slow</li><li>Melena: براز أسود لزج كريه = Upper GI</li><li>Liver disease/Alcohol؟ → Varices (أخطر) · NSAIDs/Aspirin؟</li><li>Pre-syncope؟ → Significant blood loss</li></ul></div>
+<div class="sec"><div class="sl "><span>💊</span>Treatment</div><ul class="st"><li>IV access × 2 + CBC + Coagulation + Blood group + Crossmatch</li><li>IV Fluids: NS 500ml-1L سريع لو Hemodynamic compromise</li><li>NPO + O2</li><li>Omeprazole (Losec IV) 80mg IV bolus → 8mg/hr infusion</li><li>Octreotide (Sandostatin) 50mcg IV → 50mcg/hr لو Varices مشتبه</li><li>Urgent Endoscopy خلال 24h (12h لو High risk)</li></ul></div>
+<div class="sec"><div class="sl sn"><span>📞</span>When to Call Senior</div><div class="snb"><div class="snn">Hemodynamic Instability</div></div>
+<div class="snb"><div class="snn">Suspected Varices → GI فوراً للـ Banding</div></div>
+<div class="snb"><div class="snn">Rebleeding بعد Endoscopy</div></div>
+</div>
+<div class="sec"><div class="sl ad"><span>🏥</span>Admission Criteria</div><div class="adb"><div class="adn">كل Upper GI Bleeding — بدون استثناء · High risk → ICU</div></div>
+</div>
+<div class="sec"><div class="sl rx"><span>📝</span>Outpatient Prescription</div><div class="rxb"><div class="rxn">لا يوجد — يُدخل دائماً</div></div>
+</div>
+<div class="sec"><div class="sl dn"><span>⚠️</span>Don't Do</div><div class="dob"><div class="don">❌ NSAIDs في Active GI Bleeding</div><div class=dd>بيزودوا الـ Bleeding ويمنعوا الـ Platelet aggregation</div></div>
+<div class="dob"><div class="don">❌ NG Tube بالقوة لو Varices مشتبهة</div><div class=dd>ممكن يزود الـ Bleeding</div></div>
+</div>
+</div></div>
+<div class="cc mod" data-cat="gi" data-n="lower gi bleeding">
+<div class="ch" onclick="tog(this)"><div class="ci" style="background:var(--ag2)">🩸</div><div><div class="cn">Lower GI Bleeding</div><div class="tgs"><span class="tg ta">EVALUATE</span><span class="tg tb">GI</span></div></div><div class="chv">▼</div></div>
+<div class="cb"><div class="sec"><div class="sl "><span>📋</span>Focused History</div><ul class="cl"><li>Bright red على سطح البراز → Hemorrhoids، Anal fissure</li><li>Mixed مع البراز → Colonic: Diverticulosis، Ca، IBD</li><li>Painful → Fissure، IBD · Painless → Diverticulosis، Ca</li><li><span class="hr2">Altered bowel habit + Weight loss → Colorectal Ca حتى يثبت العكس</span></li></ul></div>
+<div class="sec"><div class="sl "><span>💊</span>Management</div><ul class="cl"><li>Resuscitate لو Hemodynamically unstable أولاً</li><li>Rectal exam: Mass؟ Hemorrhoids؟ Fresh blood؟</li><li>CBC + Coagulation + Group & Save · Colonoscopy لو Stable</li><li>CT Angiography لو Active massive bleeding</li></ul></div>
+<div class="sec"><div class="sl sn"><span>📞</span>When to Call Senior</div><div class="snb"><div class="snn">Hemodynamic Instability → Resuscitate + Senior</div></div>
+<div class="snb"><div class="snn">Suspected Colorectal Ca → Urgent Colonoscopy referral</div></div>
+</div>
+<div class="sec"><div class="sl ad"><span>🏥</span>Admission Criteria</div><div class="adb"><div class="adn">Hemodynamic Instability أو Massive Bleeding → Admit</div></div>
+<div class="adb"><div class="adn">Mild Hemorrhoids + Stable → Outpatient</div></div>
+</div>
+<div class="sec"><div class="sl rx"><span>📝</span>Outpatient Prescription (Hemorrhoids)</div><div class="rxb"><div class="rxn">Ultraproct ointment 2-3 مرات يومياً موضعي</div></div>
+<div class="rxb"><div class="rxn">Daflon (Micronized Flavonoids) 500mg BD × 3 شهور</div></div>
+<div class="rxb"><div class="rxn">Lactulose (Duphalac) 15ml BD + High fiber diet + Fluids 2.5L/day</div></div>
+</div>
+<div class="sec"><div class="sl dn"><span>⚠️</span>Don't Do</div><div class="dob"><div class="don">❌ تطمّن على Hemorrhoids بدون Rectal exam</div><div class=dd>Colorectal Ca نفس الأعراض — خصوصاً كبار السن</div></div>
+</div>
+</div></div>
+<div class="cc urg" data-cat="gi" data-n="acute abdomen">
+<div class="ch" onclick="tog(this)"><div class="ci" style="background:var(--rg)">🔪</div><div><div class="cn">Acute Abdomen</div><div class="tgs"><span class="tg tr">URGENT</span><span class="tg tb">GI</span></div></div><div class="chv">▼</div></div>
+<div class="cb"><div class="al ar"><strong>⚠️ Peritonism → Surgeon فوراً</strong>Guarding + Rigidity + Rebound tenderness = Surgical Emergency</div>
+<div class="sec"><div class="sl "><span>📋</span>حسب المكان</div><ul class="cl"><li><span class="hb">RUQ:</span> Biliary colic، Cholecystitis، Hepatitis</li><li><span class="hb">Epigastric:</span> PUD، Pancreatitis (يشع للضهر)، ACS (متنساش!)</li><li><span class="hb">RLQ:</span> Appendicitis (McBurney، Rovsing)، Crohn's</li><li><span class="hb">LLQ:</span> Diverticulitis، IBS، Constipation</li><li><span class="hb">Loin:</span> Renal Colic (colicky → groin)، Pyelonephritis (fever+)</li><li><span class="hb">Diffuse:</span> Peritonitis، Mesenteric ischemia، DKA</li></ul></div>
+<div class="sec"><div class="sl "><span>💊</span>General Management</div><ul class="cl"><li>NPO + IV access + Analgesia (مش تمنعها خوفاً من Masking — غلط!)</li><li>CBC + CRP + Amylase/Lipase + LFTs + Urinalysis</li><li>AXR + CT Abdomen لو Surgical cause مشتبه</li><li>Surgical consult لو Peritonism أو Unclear</li></ul></div>
+<div class="sec"><div class="sl sn"><span>📞</span>When to Call Senior</div><div class="snb"><div class="snn">Peritonism (Rigidity + Rebound) → Surgery فوراً</div></div>
+<div class="snb"><div class="snn">Hemodynamic Instability</div></div>
+</div>
+<div class="sec"><div class="sl ad"><span>🏥</span>Admission Criteria</div><div class="adb"><div class="adn">Suspected Surgical Cause → Admit دائماً</div></div>
+</div>
+<div class="sec"><div class="sl rx"><span>📝</span>Outpatient Prescription</div><div class="rxb"><div class="rxn">لا يوجد لو Surgical — Admit</div></div>
+</div>
+<div class="sec"><div class="sl dn"><span>⚠️</span>Don't Do</div><div class="dob"><div class="don">❌ منع Analgesia خوفاً من Masking الـ Peritonism</div><div class=dd>غلط تماماً — Analgesia مش بتخفي الـ Peritonism بل بتريح المريض</div></div>
+</div>
+</div></div>
+<div class="cc urg" data-cat="gi" data-n="appendicitis">
+<div class="ch" onclick="tog(this)"><div class="ci" style="background:var(--rg)">🔴</div><div><div class="cn">Appendicitis</div><div class="tgs"><span class="tg tr">URGENT</span><span class="tg tb">GI</span></div></div><div class="chv">▼</div></div>
+<div class="cb"><div class="al ar"><strong>⚠️ Perforation Risk</strong>Delay = Peritonitis + Sepsis — مش تتأخر</div>
+<div class="sec"><div class="sl "><span>📋</span>Focused History</div><ul class="cl"><li>ألم يبدأ Periumbilical ثم ينزل لـ RIF</li><li>Anorexia + Nausea/Vomiting + Low-grade fever</li><li>McBurney's point tenderness + Rovsing's sign + Psoas sign</li><li>Female؟ → استبعد Ectopic → Beta-hCG أولاً</li></ul></div>
+<div class="sec"><div class="sl "><span>🔬</span>Investigations</div><ul class="cl"><li>CBC: Leukocytosis + Neutrophilia · CRP مرتفع</li><li>Urinalysis: استبعاد UTI/Renal colic · Beta-hCG في الإناث</li><li>Ultrasound أولاً → لو inconclusive → CT Abdomen</li></ul></div>
+<div class="sec"><div class="sl "><span>💊</span>Treatment</div><div class="db"><div class="dn2">NPO + IV Fluids + Analgesia: Diclofenac (Voltaren) 75mg IM</div></div>
+<div class="db"><div class="dn2">Ceftriaxone (Rocephin) 2g IV + Metronidazole (Flagyl IV) 500mg IV</div><div class="dd">Pre-operative prophylaxis</div></div>
+<div class="db"><div class="dn2">Laparoscopic/Open Appendectomy — Definitive</div></div>
+</div>
+<div class="sec"><div class="sl sn"><span>📞</span>When to Call Senior</div><div class="snb"><div class="snn">Suspected Appendicitis → Surgery consult فوراً</div></div>
+<div class="snb"><div class="snn">Peritonitis (Rigidity + Rebound) → Emergency Theatre</div></div>
+</div>
+<div class="sec"><div class="sl ad"><span>🏥</span>Admission Criteria</div><div class="adb"><div class="adn">كل Suspected Appendicitis → Admit للـ Surgery</div></div>
+</div>
+<div class="sec"><div class="sl rx"><span>📝</span>Outpatient Prescription</div><div class="rxb"><div class="rxn">لا يوجد — Surgical Emergency</div></div>
+</div>
+<div class="sec"><div class="sl dn"><span>⚠️</span>Don't Do</div><div class="dob"><div class="don">❌ Laxatives في Suspected Appendicitis</div><div class=dd>خطر Perforation</div></div>
+<div class="dob"><div class="don">❌ منع Analgesia خوفاً من Masking</div><div class=dd>Analgesia مش بتخفي الـ Peritonism</div></div>
+</div>
+</div></div>
+<div class="cc urg" data-cat="gi" data-n="acute pancreatitis">
+<div class="ch" onclick="tog(this)"><div class="ci" style="background:var(--rg)">🫀</div><div><div class="cn">Acute Pancreatitis</div><div class="tgs"><span class="tg tr">URGENT</span><span class="tg tb">GI</span></div></div><div class="chv">▼</div></div>
+<div class="cb"><div class="al ar"><strong>⚠️ Severe Pancreatitis</strong>SIRS + Organ failure → ICU · Mortality تصل 30%</div>
+<div class="sec"><div class="sl "><span>📋</span>Focused History</div><ul class="cl"><li>Epigastric pain شديد يشع للضهر "Band-like" + Nausea/Vomiting</li><li>بيتحسن بالانحناء للأمام</li><li><span class="hb">أشيع causes:</span> Gallstones + Alcohol</li><li>Ranson/BISAP Score للـ Severity</li></ul></div>
+<div class="sec"><div class="sl "><span>🔬</span>Investigations</div><ul class="cl"><li>Amylase/Lipase: &gt; 3× Upper limit · Lipase أكثر Specific</li><li>CRP بعد 48h: &gt; 150 → Severe</li><li>Ultrasound: Gallstones؟ · CT Abdomen بعد 48-72h لو مش بيتحسن</li></ul></div>
+<div class="sec"><div class="sl "><span>💊</span>Treatment</div><ul class="st"><li>IV Fluids Aggressive: Ringer's Lactate 250-500ml/hr (أفضل من NS)</li><li>Analgesia: Pethidine (Dolantin) 75mg IM أو Tramadol (Tramal) 100mg IV</li><li>NPO أولاً → Clear fluids بعد 24-48h لو Mild</li><li>Ondansetron (Zofran) 4-8mg IV/PO للـ Nausea</li><li>Antibiotics فقط لو Infected Necrosis مشتبه</li></ul></div>
+<div class="sec"><div class="sl sn"><span>📞</span>When to Call Senior</div><div class="snb"><div class="snn">Hemodynamic Instability أو SIRS → ICU</div></div>
+<div class="snb"><div class="snn">Gallstone Pancreatitis → GI للـ ERCP</div></div>
+<div class="snb"><div class="snn">Deterioration بعد 48h → CT للـ Necrosis</div></div>
+</div>
+<div class="sec"><div class="sl ad"><span>🏥</span>Admission Criteria</div><div class="adb"><div class="adn">كل حالات Acute Pancreatitis → Admit · Severe → ICU</div></div>
+</div>
+<div class="sec"><div class="sl rx"><span>📝</span>Outpatient Prescription</div><div class="rxb"><div class="rxn">لا يوجد — يُدخل دائماً</div></div>
+</div>
+<div class="sec"><div class="sl dn"><span>⚠️</span>Don't Do</div><div class="dob"><div class="don">❌ NPO المطوّل في Mild Pancreatitis</div><div class=dd>Early enteral feeding يقلل Complications — Clear fluids بعد 24-48h</div></div>
+<div class="dob"><div class="don">❌ Antibiotics Routine</div><div class=dd>فقط لو Infected Necrosis مشتبه</div></div>
+</div>
+</div></div>
+<div class="cc mod" data-cat="gi" data-n="acute cholecystitis">
+<div class="ch" onclick="tog(this)"><div class="ci" style="background:var(--ag2)">🫀</div><div><div class="cn">Acute Cholecystitis</div><div class="tgs"><span class="tg tr">URGENT</span><span class="tg tb">GI</span></div></div><div class="chv">▼</div></div>
+<div class="cb"><div class="sec"><div class="sl "><span>📋</span>Focused History</div><ul class="cl"><li>RUQ pain + Fever + Nausea/Vomiting</li><li>Murphy's sign: ألم عند Palpation RUQ مع الشهيق</li><li>5 F's: Fat، Female، Fertile، Forty، Fair</li><li><span class="hr2">Charcot's Triad: RUQ + Fever + Jaundice = Cholangitis → Emergency ERCP</span></li></ul></div>
+<div class="sec"><div class="sl "><span>🔬</span>Investigations</div><ul class="cl"><li>Ultrasound: Gallstones + Wall thickening + Pericholecystic fluid</li><li>LFTs: ALP/Bilirubin عاليين لو Obstruction · CBC: Leukocytosis</li></ul></div>
+<div class="sec"><div class="sl "><span>💊</span>Treatment</div><div class="db"><div class="dn2">NPO + IV Fluids + Analgesia: Diclofenac (Voltaren) 75mg IM</div></div>
+<div class="db"><div class="dn2">Ceftriaxone (Rocephin) 2g IV + Metronidazole (Flagyl IV) 500mg IV</div><div class="dd">لو Fever + Leukocytosis</div></div>
+<div class="db"><div class="dn2">Laparoscopic Cholecystectomy خلال 72h</div><div class="dd">Early surgery أفضل من Delayed</div></div>
+</div>
+<div class="sec"><div class="sl sn"><span>📞</span>When to Call Senior</div><div class="snb"><div class="snn">Charcot's Triad = Cholangitis → Emergency ERCP</div></div>
+<div class="snb"><div class="snn">Perforation أو Peritonitis → Emergency Surgery</div></div>
+</div>
+<div class="sec"><div class="sl ad"><span>🏥</span>Admission Criteria</div><div class="adb"><div class="adn">Acute Cholecystitis — كل الحالات تُدخل</div></div>
+</div>
+<div class="sec"><div class="sl rx"><span>📝</span>Outpatient Prescription (Biliary Colic فقط)</div><div class="rxb"><div class="rxn">Diclofenac (Voltaren) 50mg TDS مع أكل PRN</div></div>
+<div class="rxb"><div class="rxn">Low fat diet · Surgical referral للـ Elective Cholecystectomy</div></div>
+</div>
+<div class="sec"><div class="sl dn"><span>⚠️</span>Don't Do</div><div class="dob"><div class="don">❌ تفوّت Charcot's Triad</div><div class=dd>RUQ + Fever + Jaundice = Cholangitis = Emergency ERCP أو Surgery</div></div>
+</div>
+</div></div>
+<div class="cc urg" data-cat="msc" data-n="acute urinary retention">
+<div class="ch" onclick="tog(this)"><div class="ci" style="background:var(--ag2)">🚱</div><div><div class="cn">Acute Urinary Retention</div><div class="tgs"><span class="tg tr">URGENT</span><span class="tg tb">Urinary</span></div></div><div class="chv">▼</div></div>
+<div class="cb"><div class="al ar"><strong>⚠️ Catheterize فوراً</strong>ألم + Bladder distension + ما بالش يتبول</div>
+<div class="sec"><div class="sl "><span>📋</span>Focused History</div><ul class="cl"><li>ألم أسفل البطن + Bladder distension + ما بالش يتبول</li><li>ذكور: BPH أشيع · Prostatitis · Stricture · Malignancy</li><li>Medications: Anticholinergics، Opioids، Antidepressants</li><li>Neuro: MS، Spinal cord injury، DM Autonomic</li></ul></div>
+<div class="sec"><div class="sl "><span>💊</span>Treatment</div><div class="db"><div class="dn2">Urethral Foley Catheter 14-16 Fr — فوراً</div><div class="dd">أفرّغ 500ml ثم Clamp 30 دقيقة — Post-obstructive Hematuria!</div></div>
+<div class="db"><div class="dn2">Tamsulosin (Flomax، Prosta) 0.4mg OD</div><div class="dd">يسهّل TWOC (Trial Without Catheter) بعد 24-48h</div></div>
+</div>
+<div class="sec"><div class="sl sn"><span>📞</span>When to Call Senior</div><div class="snb"><div class="snn">Failure of Urethral Catheterization → Urology للـ Suprapubic catheter</div></div>
+<div class="snb"><div class="snn">AKI من Post-renal Obstruction</div></div>
+<div class="snb"><div class="snn">Spinal cord signs (Neuro retention)</div></div>
+</div>
+<div class="sec"><div class="sl ad"><span>🏥</span>Admission Criteria</div><div class="adb"><div class="adn">AKI أو Urosepsis أو Failure of Catheterization</div></div>
+<div class="adb"><div class="adn">Uncomplicated BPH → TWOC بعد 24-48h → Outpatient</div></div>
+</div>
+<div class="sec"><div class="sl rx"><span>📝</span>Outpatient Prescription</div><div class="rxb"><div class="rxn">Tamsulosin (Flomax) 0.4mg OD لمدة أسبوع قبل TWOC</div></div>
+<div class="rxb"><div class="rxn">Finasteride (Proscar، Finas) 5mg OD لو BPH كبيرة (Long-term)</div></div>
+<div class="rxb"><div class="rxn">Urology follow up خلال أسبوع</div></div>
+</div>
+<div class="sec"><div class="sl dn"><span>⚠️</span>Don't Do</div><div class="dob"><div class="don">❌ تفرّغ المثانة كلها دفعة واحدة</div><div class=dd>Post-obstructive Hematuria وHypotension — أفرّغ 500ml ثم Clamp</div></div>
+<div class="dob"><div class="don">❌ PSA في الـ Acute Retention</div><div class=dd>بيكون مرتفع كذباً — اقيسه بعد 6-8 أسابيع</div></div>
+</div>
+</div></div>
+<div class="cc mod" data-cat="msc" data-n="renal colic / ureteric stone">
+<div class="ch" onclick="tog(this)"><div class="ci" style="background:var(--ag2)">🪨</div><div><div class="cn">Renal Colic / Ureteric Stone</div><div class="tgs"><span class="tg ta">EVALUATE</span><span class="tg tb">Urinary</span></div></div><div class="chv">▼</div></div>
+<div class="cb"><div class="sec"><div class="sl "><span>📋</span>Focused History</div><ul class="cl"><li>Severe colicky loin pain يشع للـ Groin/Testis/Labia — مريض متقلقش مكانه</li><li>Hematuria + Nausea/Vomiting مع الألم</li><li><span class="hr2">Fever + Renal Colic = Infected Obstructed Stone = Urology Emergency</span></li><li>تاريخ حصوات · Gout؟ · HTN؟</li></ul></div>
+<div class="sec"><div class="sl "><span>🔬</span>Investigations</div><ul class="cl"><li>Urine dipstick: Hematuria · CT KUB Non-contrast: Gold standard</li><li>Ultrasound: لو Pregnant أو يمنع Radiation</li><li>Creatinine + Urine C&S · CBC لو Fever</li></ul></div>
+<div class="sec"><div class="sl "><span>💊</span>Treatment</div><div class="db"><div class="dn2">Diclofenac (Voltaren) 75mg IM — First line للألم</div><div class="dd">NSAIDs أفضل من Opioids في Renal Colic</div></div>
+<div class="db"><div class="dn2">Pethidine (Dolantin) 50-100mg IM لو NSAIDs Contraindicated</div></div>
+<div class="db"><div class="dn2">Tamsulosin (Flomax) 0.4mg OD — Alpha blocker</div><div class="dd">يوسّع الحالب ويساعد الحصى تنزل (حصوات &lt; 10mm)</div></div>
+</div>
+<div class="sec"><div class="sl sn"><span>📞</span>When to Call Senior</div><div class="snb"><div class="snn">Fever + Renal Colic → Urology فوراً (Obstructed Infected Stone)</div></div>
+<div class="snb"><div class="snn">Single Kidney + Obstruction · Anuria · AKI</div></div>
+</div>
+<div class="sec"><div class="sl ad"><span>🏥</span>Admission Criteria</div><div class="adb"><div class="adn">Fever + Obstruction = Infected stone → Emergency Admission + Urology</div></div>
+<div class="adb"><div class="adn">Pain متحكم فيه + حصى &lt; 6mm → Outpatient Tamsulosin</div></div>
+</div>
+<div class="sec"><div class="sl rx"><span>📝</span>Outpatient Prescription</div><div class="rxb"><div class="rxn">Tamsulosin (Flomax) 0.4mg OD × 4 أسابيع</div></div>
+<div class="rxb"><div class="rxn">Diclofenac (Voltaren) 50mg TDS مع أكل PRN للألم</div></div>
+<div class="rxb"><div class="rxn">Fluids &gt; 2.5L/day · مصفّي البول</div></div>
+</div>
+<div class="sec"><div class="sl dn"><span>⚠️</span>Don't Do</div><div class="dob"><div class="don">❌ تطمّن على Fever في Renal Colic</div><div class=dd>Obstructed Infected Kidney = Urosepsis في ساعات — Emergency Urology</div></div>
+</div>
+</div></div>
+<div class="cc rtn" data-cat="msc" data-n="lower uti — cystitis">
+<div class="ch" onclick="tog(this)"><div class="ci" style="background:var(--gg)">🔴</div><div><div class="cn">Lower UTI — Cystitis</div><div class="tgs"><span class="tg tg2">ROUTINE</span><span class="tg tb">Urinary</span></div></div><div class="chv">▼</div></div>
+<div class="cb"><div class="al aa"><strong>فرّق</strong>Cystitis: بدون fever/loin pain · Pyelonephritis: + Fever + Loin pain → IV Antibiotics</div>
+<div class="sec"><div class="sl "><span>📋</span>Focused History</div><ul class="cl"><li>Classic triad: Dysuria + Frequency + Urgency</li><li>Complicated: DM، Pregnancy، Catheter، Male، Recurrent → Culture مطلوب</li><li>Hematuria؟ ممكن · Painless hematuria → استبعد Bladder Ca</li></ul></div>
+<div class="sec"><div class="sl "><span>💊</span>Treatment</div><div class="db"><div class="dn2">Nitrofurantoin (Macrobid، Furadantin) 100mg BD × 5 أيام</div><div class="dd">First line إناث — ESCMID 2022 · ممنوع GFR &lt; 30</div></div>
+<div class="db"><div class="dn2">Fosfomycin (Monurol) 3g PO — جرعة واحدة</div><div class="dd">Excellent compliance · Safe في الحمل</div></div>
+<div class="db"><div class="dn2">Pyelonephritis → Ceftriaxone (Rocephin) 2g IV OD ثم Ciprofloxacin (Ciprobay) 500mg BD PO × 14 يوم</div></div>
+</div>
+<div class="sec"><div class="sl sn"><span>📞</span>When to Call Senior</div><div class="snb"><div class="snn">Urosepsis (Fever + Tachycardia + Hypotension)</div></div>
+<div class="snb"><div class="snn">Pregnancy + UTI → Treat aggressively</div></div>
+</div>
+<div class="sec"><div class="sl ad"><span>🏥</span>Admission Criteria</div><div class="adb"><div class="adn">Pyelonephritis + Vomiting أو Sepsis أو Pregnancy</div></div>
+<div class="adb"><div class="adn">Uncomplicated Cystitis → Outpatient دائماً</div></div>
+</div>
+<div class="sec"><div class="sl rx"><span>📝</span>Outpatient Prescription</div><div class="rxb"><div class="rxn">Nitrofurantoin (Macrobid) 100mg BD × 5 أيام</div></div>
+<div class="rxb"><div class="rxn">Paracetamol (Panadol) 1g كل 6h PRN للألم</div></div>
+<div class="rxb"><div class="rxn">Fluids 2.5L/day · تجنب الكافيين</div></div>
+</div>
+<div class="sec"><div class="sl dn"><span>⚠️</span>Don't Do</div><div class="dob"><div class="don">❌ Nitrofurantoin في Pyelonephritis</div><div class=dd>مش بيوصل تركيز كافي في الـ Renal tissue</div></div>
+</div>
+</div></div>
+<div class="cc mod" data-cat="msc" data-n="pyelonephritis">
+<div class="ch" onclick="tog(this)"><div class="ci" style="background:var(--ag2)">🫘</div><div><div class="cn">Pyelonephritis</div><div class="tgs"><span class="tg ta">MODERATE</span><span class="tg tb">Urinary</span></div></div><div class="chv">▼</div></div>
+<div class="cb"><div class="al aa"><strong>فرق عن Cystitis</strong>Pyelonephritis = Dysuria + Frequency + Fever عالية + CVA Tenderness ± Rigors</div>
+<div class="sec"><div class="sl "><span>📋</span>Focused History</div><ul class="cl"><li>Dysuria + Frequency + Fever + Loin/Flank pain + CVA tenderness</li><li>Rigors؟ → Bacteremia → Blood cultures فوراً</li><li>Complicated: DM، Pregnancy، Male، Stone، Immunocompromised</li><li>Vomiting؟ → Oral antibiotics مش هينفعوا → IV</li><li><span class="hr2">Stone + Fever = Obstructed Infected Kidney = Urology Emergency</span></li></ul></div>
+<div class="sec"><div class="sl "><span>🔬</span>Investigations</div><ul class="cl"><li>Urine C&S قبل Antibiotics — مهم جداً لتحديد Sensitivity</li><li>Blood cultures × 2 لو Fever + Rigors</li><li>CBC + CRP + Creatinine · Ultrasound KUB لو Stone مشتبه</li></ul></div>
+<div class="sec"><div class="sl "><span>💊</span>Treatment</div><div class="db"><div class="dn2">Mild + Oral → Ciprofloxacin (Ciprobay) 500mg BD × 7-14 يوم</div></div>
+<div class="db"><div class="dn2">Moderate/Severe → Ceftriaxone (Rocephin) 2g IV OD</div><div class="dd">حتى يتحسن 48-72h ثم Oral × Total 14 يوم</div></div>
+<div class="db"><div class="dn2">Complicated → Piperacillin-Tazobactam (Tazocin) 4.5g IV TDS</div></div>
+<div class="db"><div class="dn2">Paracetamol (Panadol) 1g كل 6h + IV Fluids لو Vomiting</div></div>
+</div>
+<div class="sec"><div class="sl sn"><span>📞</span>When to Call Senior</div><div class="snb"><div class="snn">Urosepsis — Fever + Tachycardia + Hypotension → ICU</div></div>
+<div class="snb"><div class="snn">Stone + Fever → Emergency Urology للـ JJ Stent أو Nephrostomy</div></div>
+<div class="snb"><div class="snn">مش بيرد على Antibiotics بعد 72h → Imaging + Culture Review</div></div>
+</div>
+<div class="sec"><div class="sl ad"><span>🏥</span>Admission Criteria</div><div class="adb"><div class="adn">Vomiting + مش قادر يبلع · Sepsis · Obstruction</div></div>
+<div class="adb"><div class="adn">Pregnancy · Immunocompromised · AKI</div></div>
+<div class="adb"><div class="adn">Mild Uncomplicated Female → Outpatient</div></div>
+</div>
+<div class="sec"><div class="sl rx"><span>📝</span>Outpatient Prescription</div><div class="rxb"><div class="rxn">Ciprofloxacin (Ciprobay) 500mg BD × 7 أيام</div></div>
+<div class="rxb"><div class="rxn">Paracetamol (Panadol) 1g كل 6h PRN</div></div>
+<div class="rxb"><div class="rxn">Fluids 2.5L/day · Follow up Urine C&S بعد 7 أيام من انتهاء العلاج</div></div>
+</div>
+<div class="sec"><div class="sl dn"><span>⚠️</span>Don't Do</div><div class="dob"><div class="don">❌ Nitrofurantoin في Pyelonephritis</div><div class=dd>مش بيوصل تركيز كافي في الـ Renal tissue</div></div>
+<div class="dob"><div class="don">❌ Antibiotics بدون Urine C&S</div><div class=dd>خد العينة أولاً ثم ابدأ Empirical وعدّل حسب الـ Sensitivity</div></div>
+<div class="dob"><div class="don">❌ تطمّن على Stone + Fever</div><div class=dd>Obstructed Infected Kidney = Emergency</div></div>
+</div>
+</div></div>
+<div class="cc urg" data-cat="msc" data-n="acute angle closure glaucoma">
+<div class="ch" onclick="tog(this)"><div class="ci" style="background:var(--rg)">👁️</div><div><div class="cn">Acute Angle Closure Glaucoma</div><div class="tgs"><span class="tg tr">URGENT</span><span class="tg tb">Misc</span></div></div><div class="chv">▼</div></div>
+<div class="cb"><div class="al ar"><strong>⚠️ Ophthalmology فوراً</strong>بتضيع الـ Vision في ساعات — Emergency</div>
+<div class="sec"><div class="sl "><span>📋</span>Focused History</div><ul class="cl"><li>Severe eye pain + Headache + Nausea/Vomiting (بيبان زي Neuro!)</li><li>Blurred vision + Halos حول الأضواء</li><li>Red eye + Fixed mid-dilated pupil + Corneal haziness</li><li>Triggers: Dark room، Mydriatics، Anticholinergics</li></ul></div>
+<div class="sec"><div class="sl "><span>💊</span>Treatment</div><div class="db"><div class="dn2">Acetazolamide (Diamox) 500mg IV/PO فوراً</div><div class="dd">بيقلل IOP بسرعة</div></div>
+<div class="db"><div class="dn2">Timolol 0.5% Eye drops</div><div class="dd">Beta-blocker topical</div></div>
+<div class="db"><div class="dn2">Pilocarpine 2% Eye drops</div><div class="dd">Constricts pupil ويفتح Drainage angle</div></div>
+<div class="db"><div class="dn2">Mannitol 1-2g/kg IV لو IOP مش بينزل</div></div>
+</div>
+<div class="sec"><div class="sl sn"><span>📞</span>When to Call Senior</div><div class="snb"><div class="snn">كل حالات Acute Glaucoma → Ophthalmology فوراً</div></div>
+<div class="snb"><div class="snn">Definitive treatment: Laser Peripheral Iridotomy</div></div>
+</div>
+<div class="sec"><div class="sl ad"><span>🏥</span>Admission Criteria</div><div class="adb"><div class="adn">كل Acute Angle Closure → Ophthalmology Admission</div></div>
+</div>
+<div class="sec"><div class="sl rx"><span>📝</span>Outpatient Prescription</div><div class="rxb"><div class="rxn">لا يوجد — Ophthalmology يكمل العلاج</div></div>
+</div>
+<div class="sec"><div class="sl dn"><span>⚠️</span>Don't Do</div><div class="dob"><div class="don">❌ Mydriatics (Atropine) في Suspected Glaucoma</div><div class=dd>بيوسّع البؤبؤ ويزود IOP → خطر فقدان البصر الدائم</div></div>
+<div class="dob"><div class="don">❌ تطمّن على Headache + Vomiting كـ Migraine</div><div class=dd>Red eye + Fixed pupil = Glaucoma حتى يثبت العكس</div></div>
+</div>
+</div></div>
+<div class="cc mod" data-cat="neuro" data-n="vasovagal syncope">
+<div class="ch" onclick="tog(this)"><div class="ci" style="background:var(--ag2)">😵</div><div><div class="cn">Vasovagal Syncope</div><div class="tgs"><span class="tg ta">EVALUATE</span><span class="tg tb">Neuro</span></div></div><div class="chv">▼</div></div>
+<div class="cb"><div class="al aa"><strong>Diagnosis of Exclusion</strong>استبعد Cardiac أولاً — ECG فوري</div>
+<div class="sec"><div class="sl "><span>📋</span>Focused History</div><ul class="cl"><li>Prodrome: دوخة، تعرق، عتمة قبل الإغماء → Vasovagal</li><li>Trigger: وقوف طويل، رؤية دم، ألم، حرارة</li><li>Exertional → Cardiac حتى يثبت العكس</li><li>Palpitations قبليه؟ → Arrhythmia · Recovery سريع = Vasovagal</li></ul></div>
+<div class="sec"><div class="sl "><span>💊</span>Management</div><ul class="cl"><li>Vasovagal: Reassurance + Hydration + Avoid triggers + Leg crossing/tensing</li><li>Orthostatic: وقوف تدريجي + Compression stockings + Fluids 2.5L/day + Salt</li></ul></div>
+<div class="sec"><div class="sl sn"><span>📞</span>When to Call Senior</div><div class="snb"><div class="snn">ECG Abnormal أو Cardiac cause مشتبه</div></div>
+<div class="snb"><div class="snn">Recurrent بدون Trigger واضح</div></div>
+</div>
+<div class="sec"><div class="sl ad"><span>🏥</span>Admission Criteria</div><div class="adb"><div class="adn">ECG abnormal أو Cardiac cause → Admit</div></div>
+<div class="adb"><div class="adn">Classic Vasovagal + Back to baseline → Outpatient</div></div>
+</div>
+<div class="sec"><div class="sl rx"><span>📝</span>Outpatient Prescription</div><div class="rxb"><div class="rxn">Fluids 2.5L/day + Salt intake زيادة (لو مفيش HTN)</div></div>
+<div class="rxb"><div class="rxn">Compression stockings Class I</div></div>
+<div class="rxb"><div class="rxn">Fludrocortisone (Florinef) 0.1mg OD لو Recurrent Orthostatic</div></div>
+</div>
+<div class="sec"><div class="sl dn"><span>⚠️</span>Don't Do</div><div class="dob"><div class="don">❌ تفترض Vasovagal بدون ECG</div><div class=dd>Arrhythmia وHCM وAS نفس الصورة — ECG أولاً</div></div>
+</div>
+</div></div>
+<div class="cc urg" data-cat="emerg" data-n="hypotension / shock">
+<div class="ch" onclick="tog(this)"><div class="ci" style="background:var(--rg)">📉</div><div><div class="cn">Hypotension / Shock</div><div class="tgs"><span class="tg tr">LIFE-THREATENING</span><span class="tg tb">Emergency</span></div></div><div class="chv">▼</div></div>
+<div class="cb"><div class="al ar"><strong>⚠️ SBP &lt; 90 أو MAP &lt; 65 + Signs of hypoperfusion</strong></div>
+<div class="sec"><div class="sl "><span>📋</span>Type أولاً</div><div class="g2"><div class="mc"><div class="ml">Hypovolemic</div><div class="mv" style="font-size:.7rem">Bleeding، GI، Burns → Fluids</div></div><div class="mc"><div class="ml">Cardiogenic</div><div class="mv" style="font-size:.7rem">ACS، Arrhythmia → Inotropes</div></div><div class="mc"><div class="ml">Distributive</div><div class="mv" style="font-size:.7rem">Sepsis، Anaphylaxis → Cause</div></div><div class="mc"><div class="ml">Obstructive</div><div class="mv" style="font-size:.7rem">PE، PTX، Tamponade → Relieve</div></div></div></div>
+<div class="sec"><div class="sl "><span>💊</span>Treatment — Hypovolemic</div><ul class="st"><li>IV access × 2 + Blood group + Crossmatch</li><li>Normal Saline أو Ringer's Lactate 500ml سريع — كرر حسب Response</li><li>قيّم بعد كل 500ml: BP، HR، Urine output</li><li>Bleeding → RBCs + FFP + Platelets</li><li>مش بيرد → Norepinephrine (Levophed) + ICU</li></ul></div>
+<div class="sec"><div class="sl sn"><span>📞</span>When to Call Senior</div><div class="snb"><div class="snn">كل حالات Shock من أول لحظة</div></div>
+<div class="snb"><div class="snn">مش بيرد على 2L Fluids → Vasopressors</div></div>
+</div>
+<div class="sec"><div class="sl ad"><span>🏥</span>Admission Criteria</div><div class="adb"><div class="adn">كل حالات Shock → ICU</div></div>
+</div>
+<div class="sec"><div class="sl rx"><span>📝</span>Outpatient Prescription</div><div class="rxb"><div class="rxn">لا يوجد — يُدخل دائماً</div></div>
+</div>
+<div class="sec"><div class="sl dn"><span>⚠️</span>Don't Do</div><div class="dob"><div class="don">❌ Fluids كثيرة في Cardiogenic Shock</div><div class=dd>بيزودوا Pulmonary Edema — يحتاج Dobutamine مش Fluids</div></div>
+</div>
+</div></div>
+<div class="cc urg" data-cat="emerg" data-n="organophosphate poisoning">
+<div class="ch" onclick="tog(this)"><div class="ci" style="background:var(--rg)">☠️</div><div><div class="cn">Organophosphate Poisoning</div><div class="tgs"><span class="tg tr">URGENT</span><span class="tg tb">Emergency</span></div></div><div class="chv">▼</div></div>
+<div class="cb"><div class="al ar"><strong>⚠️ DUMBELS</strong>Diarrhea · Urination · Miosis · Bradycardia · Emesis · Lacrimation · Salivation</div>
+<div class="sec"><div class="sl "><span>📋</span>Focused History</div><ul class="cl"><li>Exposure مبيد حشري — جلدي أو بلع</li><li>Pinpoint pupils + Hypersalivation + Bronchospasm + Muscle fasciculations</li></ul></div>
+<div class="sec"><div class="sl "><span>💊</span>Treatment بالترتيب</div><ul class="st"><li>Decontamination: أزل ملابسه + غسيل الجلد (PPE مطلوب!)</li><li>Airway + O2 + IV access</li><li>Atropine 2-4mg IV كل 5-10 دقايق حتى تجف الإفرازات</li><li>Pralidoxime (2-PAM) 1-2g IV over 15-30 min — خلال 24-48h</li><li>Diazepam (Valium) 10mg IV لو Seizures</li></ul></div>
+<div class="sec"><div class="sl sn"><span>📞</span>When to Call Senior</div><div class="snb"><div class="snn">كل حالات Organophosphate → ICU</div></div>
+<div class="snb"><div class="snn">Respiratory failure → Intubation</div></div>
+</div>
+<div class="sec"><div class="sl ad"><span>🏥</span>Admission Criteria</div><div class="adb"><div class="adn">كل الحالات → ICU</div></div>
+</div>
+<div class="sec"><div class="sl rx"><span>📝</span>Outpatient Prescription</div><div class="rxb"><div class="rxn">لا يوجد — يُدخل دائماً</div></div>
+</div>
+<div class="sec"><div class="sl dn"><span>⚠️</span>Don't Do</div><div class="dob"><div class="don">❌ دخول مكان التعرض بدون PPE</div><div class=dd>أنت هتتسمم كمان</div></div>
+<div class="dob"><div class="don">❌ Morphine أو Succinylcholine في Organophosphate</div><div class=dd>بيزودوا Bronchospasm والـ Cholinergic effects</div></div>
+</div>
+</div></div>
+<div class="cc mod" data-cat="emerg" data-n="general intoxication — approach">
+<div class="ch" onclick="tog(this)"><div class="ci" style="background:var(--ag2)">💊</div><div><div class="cn">General Intoxication — Approach</div><div class="tgs"><span class="tg ta">EVALUATE</span><span class="tg tb">Emergency</span></div></div><div class="chv">▼</div></div>
+<div class="cb"><div class="sec"><div class="sl "><span>📋</span>Toxidrome Approach</div><div class="g2"><div class="mc"><div class="ml">Cholinergic</div><div class="mv" style="font-size:.7rem">Miosis + Salivation + Bradycardia → Organophosphate → Atropine</div></div><div class="mc"><div class="ml">Anticholinergic</div><div class="mv" style="font-size:.7rem">Mydriasis + Dry + Tachycardia → TCA → Supportive</div></div><div class="mc"><div class="ml">Opioid</div><div class="mv" style="font-size:.7rem">Miosis + CNS depression + Bradypnea → Naloxone (Narcan) 0.4mg IV</div></div><div class="mc"><div class="ml">Sympathomimetic</div><div class="mv" style="font-size:.7rem">Mydriasis + HTN + Tachycardia → Cocaine → Benzos</div></div></div></div>
+<div class="sec"><div class="sl "><span>💊</span>General Management</div><ul class="st"><li>Airway + O2 + IV access + Monitor + ECG</li><li>Blood glucose فوري</li><li>Activated Charcoal (Carbomix) 1g/kg PO — لو &lt; 1h من Ingestion + Airway intact</li><li>Specific Antidote لو موجود</li></ul></div>
+<div class="sec"><div class="sl sn"><span>📞</span>When to Call Senior</div><div class="snb"><div class="snn">كل Significant Overdose → Senior + ICU</div></div>
+<div class="snb"><div class="snn">Unknown Toxidrome → Toxicology consultation</div></div>
+</div>
+<div class="sec"><div class="sl ad"><span>🏥</span>Admission Criteria</div><div class="adb"><div class="adn">كل Significant Intoxication → Admit minimum 24h</div></div>
+</div>
+<div class="sec"><div class="sl rx"><span>📝</span>Outpatient Prescription</div><div class="rxb"><div class="rxn">لا يوجد — يُدخل دائماً</div></div>
+</div>
+<div class="sec"><div class="sl dn"><span>⚠️</span>Don't Do</div><div class="dob"><div class="don">❌ Activated Charcoal لو Airway مش محمي</div><div class=dd>Aspiration Pneumonitis أخطر من الـ Toxin</div></div>
+<div class="dob"><div class="don">❌ Gastric Lavage Routine</div><div class=dd>نادراً مفيد — ممكن يعمل Aspiration وEsophageal injury</div></div>
+</div>
+</div></div>
+<div class="cc urg" data-cat="emerg" data-n="choking — adult">
+<div class="ch" onclick="tog(this)"><div class="ci" style="background:var(--rg)">😮</div><div><div class="cn">Choking — Adult</div><div class="tgs"><span class="tg tr">LIFE-THREATENING</span><span class="tg tb">Emergency</span></div></div><div class="chv">▼</div></div>
+<div class="cb"><div class="al ar"><strong>Mild vs Severe</strong>Mild: يتكلم/يكحّ → Encourage coughing · Severe: مش قادر → Act فوراً</div>
+<div class="sec"><div class="sl "><span>💊</span>Severe Obstruction</div><ul class="st"><li>5 Back blows قوية بين Scapulae</li><li>5 Abdominal thrusts (Heimlich): يدك تحت Xiphoid + Inward-Upward</li><li>كرر حتى ينزل الجسم أو يفقد الوعي</li><li>فقد الوعي → CPR فوراً + ابحث عن الجسم قبل Ventilation</li></ul></div>
+<div class="sec"><div class="sl sn"><span>📞</span>When to Call Senior</div><div class="snb"><div class="snn">جسم مرئي في الفم مش قادر تطلعه → Laryngoscopy</div></div>
+<div class="snb"><div class="snn">Cardiac Arrest → CPR + Anaesthesia</div></div>
+</div>
+<div class="sec"><div class="sl ad"><span>🏥</span>Admission Criteria</div><div class="adb"><div class="adn">Resolved → CXR لو Aspiration مشتبه · Admit لو Complications</div></div>
+</div>
+<div class="sec"><div class="sl rx"><span>📝</span>Outpatient Prescription</div><div class="rxb"><div class="rxn">لا يوجد لو Resolved تماماً</div></div>
+</div>
+<div class="sec"><div class="sl dn"><span>⚠️</span>Don't Do</div><div class="dob"><div class="don">❌ Blind finger sweep في الفم</div><div class=dd>ممكن تدفع الجسم أعمق</div></div>
+</div>
+</div></div>
+<div class="cc rtn" data-cat="infect" data-n="influenza / common cold (urti)">
+<div class="ch" onclick="tog(this)"><div class="ci" style="background:var(--gg)">🤧</div><div><div class="cn">Influenza / Common Cold (URTI)</div><div class="tgs"><span class="tg tg2">ROUTINE</span><span class="tg tb">Infectious</span></div></div><div class="chv">▼</div></div>
+<div class="cb"><div class="sec"><div class="sl "><span>📋</span>Focused History</div><ul class="cl"><li>Flu: Sudden، High fever، Myalgia شديد، Headache · Cold: Gradual، Nasal symptoms أشيع</li><li>High risk: كبار السن، Pregnant، DM، Cardiac، Immunocompromised</li><li>Red flags: Dyspnea، Chest pain، Confusion → Complications</li></ul></div>
+<div class="sec"><div class="sl "><span>💊</span>Treatment</div><div class="db"><div class="dn2">Paracetamol (Panadol، Adol) 500-1000mg كل 6h PRN</div><div class="dd">للحرارة والألم</div></div>
+<div class="db"><div class="dn2">Ibuprofen (Brufen، Advil) 400mg كل 8h مع أكل PRN</div><div class="dd">للـ Myalgia والحرارة</div></div>
+<div class="db"><div class="dn2">Nasal Congestion → Xylometazoline (Otrivin) 0.1% Spray 2-3 مرات يومياً × Max 5 أيام</div><div class="dd">أو Pseudoephedrine (Sudafed) 60mg كل 6h PO (لو مفيش HTN)</div></div>
+<div class="db"><div class="dn2">Runny Nose/Sneezing → Cetirizine (Zyrtec) 10mg OD ليلاً</div><div class="dd">أو Chlorphenamine (Piriton) 4mg كل 6h (أكثر Sedation)</div></div>
+<div class="db"><div class="dn2">Sore Throat → Benzydamine (Tantum Verde) Spray + Warm Saline Gargle</div><div class="dd">أو Strepsils lozenges PRN</div></div>
+<div class="db"><div class="dn2">Cough → Dextromethorphan (Robitussin DM) للـ Dry cough PRN</div><div class="dd">أو Bromhexine (Bisolvon) 8mg TDS لو Sputum كثيف</div></div>
+<div class="db"><div class="dn2">Oseltamivir (Tamiflu) 75mg BD × 5 أيام</div><div class="dd">لو Confirmed Flu + High risk أو Symptoms &lt; 48h</div></div>
+</div>
+<div class="sec"><div class="sl sn"><span>📞</span>When to Call Senior</div><div class="snb"><div class="snn">Dyspnea أو SpO2 منخفض → Pneumonia</div></div>
+</div>
+<div class="sec"><div class="sl ad"><span>🏥</span>Admission Criteria</div><div class="adb"><div class="adn">Complications: Pneumonia، Encephalitis · Uncomplicated → Outpatient</div></div>
+</div>
+<div class="sec"><div class="sl rx"><span>📝</span>Outpatient Prescription (Comprehensive)</div><div class="rxb"><div class="rxn">Paracetamol (Panadol) 500mg كل 6h PRN للحرارة والألم</div></div>
+<div class="rxb"><div class="rxn">Ibuprofen (Brufen) 400mg كل 8h مع أكل PRN</div></div>
+<div class="rxb"><div class="rxn">Otrivin 0.1% Spray — 2 مرات في كل منخار × Max 5 أيام</div></div>
+<div class="rxb"><div class="rxn">Cetirizine (Zyrtec) 10mg OD ليلاً (Runny nose، Sneezing)</div></div>
+<div class="rxb"><div class="rxn">Tantum Verde Spray أو Strepsils PRN (Sore throat)</div></div>
+<div class="rxb"><div class="rxn">Bisolvon 8mg TDS أو Robitussin DM PRN (Cough)</div></div>
+<div class="rxb"><div class="rxn">Fluids 2.5L/day · Rest · Honey + Lemon للـ Sore throat</div></div>
+</div>
+<div class="sec"><div class="sl dn"><span>⚠️</span>Don't Do</div><div class="dob"><div class="don">❌ Antibiotics في Viral URTI</div><div class=dd>مش مفيدة + بتزود Resistance</div></div>
+<div class="dob"><div class="don">❌ Otrivin أكتر من 5 أيام</div><div class=dd>Rhinitis Medicamentosa (Rebound Congestion) — أسوأ من الأصل</div></div>
+</div>
+</div></div>
+<div class="cc mod" data-cat="infect" data-n="bacterial pneumonia">
+<div class="ch" onclick="tog(this)"><div class="ci" style="background:var(--ag2)">🫁</div><div><div class="cn">Bacterial Pneumonia</div><div class="tgs"><span class="tg ta">MODERATE</span><span class="tg tb">Infectious</span></div></div><div class="chv">▼</div></div>
+<div class="cb"><div class="sec"><div class="sl "><span>📋</span>Focused History</div><ul class="cl"><li>Fever + Productive cough (Rust-colored → Pneumococcal) + Pleuritic pain</li><li>Atypical: Dry cough + Mild fever + Myalgia → Mycoplasma، Legionella</li><li>CURB-65: Confusion + Urea &gt;7 + RR &gt;30 + BP &lt;90/60 + Age &gt;65 → Score ≥ 2 = Admit</li></ul></div>
+<div class="sec"><div class="sl "><span>🔬</span>Investigations</div><ul class="cl"><li>CXR: Consolidation · CBC + CRP + Procalcitonin · Sputum C&S · Blood cultures لو Severe</li></ul></div>
+<div class="sec"><div class="sl "><span>💊</span>Treatment</div><div class="db"><div class="dn2">Outpatient CURB 0-1: Amoxicillin (Amoxil، Flemoxin) 1g TDS × 5-7 أيام</div><div class="dd">أو Doxycycline (Vibramycin) 100mg BD لو Atypical</div></div>
+<div class="db"><div class="dn2">Inpatient CURB ≥ 2: Co-amoxiclav (Augmentin IV) 1.2g TDS + Clarithromycin (Klacid) 500mg BD</div></div>
+<div class="db"><div class="dn2">Severe/ICU: Piperacillin-Tazobactam (Tazocin) 4.5g TDS + Levofloxacin (Tavanic) 500mg OD IV</div></div>
+</div>
+<div class="sec"><div class="sl sn"><span>📞</span>When to Call Senior</div><div class="snb"><div class="snn">CURB-65 ≥ 3 أو SpO2 &lt; 92%</div></div>
+<div class="snb"><div class="snn">Sepsis features</div></div>
+</div>
+<div class="sec"><div class="sl ad"><span>🏥</span>Admission Criteria</div><div class="adb"><div class="adn">CURB-65 ≥ 2 → Admit · ≥ 3 → ICU consider · 0-1 → Outpatient</div></div>
+</div>
+<div class="sec"><div class="sl rx"><span>📝</span>Outpatient Prescription</div><div class="rxb"><div class="rxn">Amoxicillin (Amoxil) 1g TDS × 5 أيام</div></div>
+<div class="rxb"><div class="rxn">Paracetamol (Panadol) 1g كل 6h PRN للحرارة</div></div>
+<div class="rxb"><div class="rxn">Follow up CXR بعد 6 أسابيع (Smokers &gt; 50 سنة)</div></div>
+</div>
+<div class="sec"><div class="sl dn"><span>⚠️</span>Don't Do</div><div class="dob"><div class="don">❌ Discharge CURB-65 ≥ 2 بدون Observation</div></div>
+</div>
+</div></div>
+<div class="cc rtn" data-cat="resp" data-n="acute bronchitis">
+<div class="ch" onclick="tog(this)"><div class="ci" style="background:var(--gg)">😮‍💨</div><div><div class="cn">Acute Bronchitis</div><div class="tgs"><span class="tg tg2">ROUTINE</span><span class="tg tb">Respiratory</span></div></div><div class="chv">▼</div></div>
+<div class="cb"><div class="al ab"><strong>معظمه Viral — Antibiotics مش مفيدة</strong></div>
+<div class="sec"><div class="sl "><span>📋</span>Focused History</div><ul class="cl"><li>Cough ± Sputum بعد URTI · Low-grade fever · بدون Consolidation</li><li>Red flags للـ Pneumonia: High fever + Focal chest signs + SpO2 &lt; 94% → CXR</li></ul></div>
+<div class="sec"><div class="sl "><span>💊</span>Treatment</div><div class="db"><div class="dn2">Paracetamol (Panadol) 1g كل 6h PRN + Rest + Fluids 2L/day</div></div>
+<div class="db"><div class="dn2">Bromhexine (Bisolvon) 8mg TDS لو Sputum كثيف</div></div>
+<div class="db"><div class="dn2">Salbutamol (Ventolin) Inhaler 2 puffs كل 6h لو Wheeze</div></div>
+<div class="db"><div class="dn2">Antibiotics فقط لو Symptoms &gt; 10 أيام + Purulent + Fever مرتفع</div><div class="dd">Amoxicillin (Amoxil) 500mg TDS × 5 أيام</div></div>
+</div>
+<div class="sec"><div class="sl sn"><span>📞</span>When to Call Senior</div><div class="snb"><div class="snn">SpO2 &lt; 94% أو Consolidation في CXR → Pneumonia</div></div>
+</div>
+<div class="sec"><div class="sl ad"><span>🏥</span>Admission Criteria</div><div class="adb"><div class="adn">Uncomplicated → Outpatient دائماً</div></div>
+</div>
+<div class="sec"><div class="sl rx"><span>📝</span>Outpatient Prescription</div><div class="rxb"><div class="rxn">Paracetamol (Panadol) 1g كل 6h PRN</div></div>
+<div class="rxb"><div class="rxn">Bisolvon 8mg TDS لو Sputum كثيف</div></div>
+<div class="rxb"><div class="rxn">Ventolin Inhaler 2 puffs كل 6h PRN لو Wheeze</div></div>
+</div>
+<div class="sec"><div class="sl dn"><span>⚠️</span>Don't Do</div><div class="dob"><div class="don">❌ Antibiotics Routine في Acute Bronchitis</div><div class=dd>معظمه Viral — Antibiotics بتزود Resistance</div></div>
+</div>
+</div></div>
+<div class="cc mod" data-cat="infect" data-n="typhoid fever">
+<div class="ch" onclick="tog(this)"><div class="ci" style="background:var(--ag2)">🦠</div><div><div class="cn">Typhoid Fever</div><div class="tgs"><span class="tg ta">MODERATE</span><span class="tg tb">Infectious</span></div></div><div class="chv">▼</div></div>
+<div class="cb"><div class="sec"><div class="sl "><span>📋</span>Focused History</div><ul class="cl"><li>Stepladder fever لأسبوع+ + Relative bradycardia + Headache</li><li>Constipation أشيع من Diarrhea! · Rose spots · Splenomegaly</li><li><span class="hr2">Complication: Intestinal Perforation → ألم بطن مفاجئ + Peritonism → Surgery فوراً</span></li></ul></div>
+<div class="sec"><div class="sl "><span>🔬</span>Investigations</div><ul class="cl"><li>Blood culture: Gold standard في الأسبوع الأول</li><li>Widal test: تيتر &gt; 1:160 معتبر</li><li>CBC: Leukopenia نسبياً</li></ul></div>
+<div class="sec"><div class="sl "><span>💊</span>Treatment</div><div class="db"><div class="dn2">Ceftriaxone (Rocephin) 2g IV OD × 10-14 يوم — Severe</div></div>
+<div class="db"><div class="dn2">Azithromycin (Zithromax) 1g OD × 5 أيام — Oral option</div></div>
+<div class="db"><div class="dn2">Ciprofloxacin (Ciprobay) 500mg BD × 10-14 يوم — لو Sensitive</div></div>
+</div>
+<div class="sec"><div class="sl sn"><span>📞</span>When to Call Senior</div><div class="snb"><div class="snn">Intestinal Perforation → Surgery فوراً</div></div>
+<div class="snb"><div class="snn">Neurological complications</div></div>
+</div>
+<div class="sec"><div class="sl ad"><span>🏥</span>Admission Criteria</div><div class="adb"><div class="adn">Confirmed/Suspected Typhoid → Admit للـ IV Antibiotics</div></div>
+</div>
+<div class="sec"><div class="sl rx"><span>📝</span>Outpatient Prescription (Mild)</div><div class="rxb"><div class="rxn">Azithromycin (Zithromax) 1g OD × 5 أيام</div></div>
+<div class="rxb"><div class="rxn">Paracetamol (Panadol) 1g كل 6h PRN</div></div>
+</div>
+<div class="sec"><div class="sl dn"><span>⚠️</span>Don't Do</div><div class="dob"><div class="don">❌ NSAIDs في Typhoid</div><div class=dd>بيزودوا خطر GI Bleeding والـ Perforation</div></div>
+</div>
+</div></div>
+<div class="cc rtn" data-cat="infect" data-n="oral candidiasis (thrush)">
+<div class="ch" onclick="tog(this)"><div class="ci" style="background:var(--gg)">👄</div><div><div class="cn">Oral Candidiasis (Thrush)</div><div class="tgs"><span class="tg tg2">ROUTINE</span><span class="tg tb">Infectious</span></div></div><div class="chv">▼</div></div>
+<div class="cb"><div class="sec"><div class="sl "><span>📋</span>Focused History</div><ul class="cl"><li>White plaques في الفم/اللسان تتشال بـ Spatula</li><li>Risk: Inhaled steroids، DM، Immunocompromised، Antibiotics</li></ul></div>
+<div class="sec"><div class="sl "><span>💊</span>Treatment</div><div class="db"><div class="dn2">Nystatin suspension 1ml (100,000u) QID × 7-14 يوم</div><div class="dd">Swish and swallow · 5 دقايق في الفم قبل البلع</div></div>
+<div class="db"><div class="dn2">Fluconazole (Diflucan) 150mg PO — جرعة واحدة لو Severe</div><div class="dd">أو 50mg OD × 7-14 يوم</div></div>
+</div>
+<div class="sec"><div class="sl sn"><span>📞</span>When to Call Senior</div><div class="snb"><div class="snn">Dysphagia + Candidiasis → Esophageal involvement → IV Fluconazole</div></div>
+</div>
+<div class="sec"><div class="sl ad"><span>🏥</span>Admission Criteria</div><div class="adb"><div class="adn">Oral → Outpatient · Esophageal أو Disseminated → Admit</div></div>
+</div>
+<div class="sec"><div class="sl rx"><span>📝</span>Outpatient Prescription</div><div class="rxb"><div class="rxn">Nystatin suspension 1ml QID × 14 يوم (Swish and swallow)</div></div>
+<div class="rxb"><div class="rxn">Control DM + تمضمض بماء بعد Inhaled steroids</div></div>
+</div>
+<div class="sec"><div class="sl dn"><span>⚠️</span>Don't Do</div><div class="dob"><div class="don">❌ تجاهل Dysphagia مع Oral Candidiasis</div><div class=dd>Esophageal Candidiasis → IV Fluconazole</div></div>
+</div>
+</div></div>
+<div class="cc rtn" data-cat="infect" data-n="parasitic infestation">
+<div class="ch" onclick="tog(this)"><div class="ci" style="background:var(--gg)">🦟</div><div><div class="cn">Parasitic Infestation</div><div class="tgs"><span class="tg tg2">ROUTINE</span><span class="tg tb">Infectious</span></div></div><div class="chv">▼</div></div>
+<div class="cb"><div class="sec"><div class="sl "><span>📋</span>Common Types</div><ul class="cl"><li>Giardia: Bloating + Fatty diarrhea + Sulfur burps + بدون fever</li><li>Ameba: Bloody diarrhea + Tenesmus + RUQ (Liver abscess)</li><li>Ascariasis: ممكن بدون أعراض أو Cough في Larval stage</li><li>Enterobius (Pinworm): Perianal itching بالليل</li></ul></div>
+<div class="sec"><div class="sl "><span>💊</span>Treatment</div><div class="db"><div class="dn2">Metronidazole (Flagyl) 500mg TDS × 7-10 أيام</div><div class="dd">Giardia + Ameba · وقف Alcohol تماماً</div></div>
+<div class="db"><div class="dn2">Albendazole (Zentel) 400mg PO — جرعة واحدة</div><div class="dd">Ascariasis + Hookworm + Enterobius · كرر بعد 2 أسبوع</div></div>
+<div class="db"><div class="dn2">Mebendazole (Vermox) 100mg BD × 3 أيام</div><div class="dd">بديل لـ Albendazole</div></div>
+</div>
+<div class="sec"><div class="sl sn"><span>📞</span>When to Call Senior</div><div class="snb"><div class="snn">Amoebic Liver Abscess → IV Metronidazole + Drainage</div></div>
+</div>
+<div class="sec"><div class="sl ad"><span>🏥</span>Admission Criteria</div><div class="adb"><div class="adn">Simple Intestinal → Outpatient · Liver Abscess → Admit</div></div>
+</div>
+<div class="sec"><div class="sl rx"><span>📝</span>Outpatient Prescription</div><div class="rxb"><div class="rxn">Metronidazole (Flagyl) 500mg TDS × 7 أيام (Giardia/Ameba)</div></div>
+<div class="rxb"><div class="rxn">Albendazole (Zentel) 400mg جرعة واحدة (Worms) · كرر بعد 2 أسبوع</div></div>
+<div class="rxb"><div class="rxn">علاج باقي أفراد الأسرة</div></div>
+</div>
+<div class="sec"><div class="sl dn"><span>⚠️</span>Don't Do</div><div class="dob"><div class="don">❌ Metronidazole مع Alcohol</div><div class=dd>Disulfiram-like reaction شديد — وجع وتقيؤ وتعرق</div></div>
+</div>
+</div></div>
+<div class="cc rtn" data-cat="gi" data-n="gerd — heartburn">
+<div class="ch" onclick="tog(this)"><div class="ci" style="background:var(--gg)">🔥</div><div><div class="cn">GERD — Heartburn</div><div class="tgs"><span class="tg tg2">ROUTINE</span><span class="tg tb">GI</span></div></div><div class="chv">▼</div></div>
+<div class="cb"><div class="sec"><div class="sl "><span>📋</span>Focused History</div><ul class="cl"><li>Burning epigastric/retrosternal بعد الأكل، اتكاء، نوم · بيتحسن بـ Antacids</li><li>Red flags: فقدان وزن، Dysphagia، دم → Endoscopy فوراً</li><li>Asthma worse؟ → Silent GERD</li></ul></div>
+<div class="sec"><div class="sl "><span>💊</span>Treatment</div><div class="db"><div class="dn2">Lifestyle: رفع رأس السرير 15cm + مش أكل قبل النوم بـ 3h + تجنب Fatty/Spicy/Coffee/Alcohol</div></div>
+<div class="db"><div class="dn2">Omeprazole (Losec، Omez) 20mg OD قبل الفطار × 4-8 أسابيع</div></div>
+<div class="db"><div class="dn2">Gaviscon Advance بعد الأكل وعند النوم PRN</div></div>
+</div>
+<div class="sec"><div class="sl sn"><span>📞</span>When to Call Senior</div><div class="snb"><div class="snn">Red flags → Endoscopy urgently</div></div>
+</div>
+<div class="sec"><div class="sl ad"><span>🏥</span>Admission Criteria</div><div class="adb"><div class="adn">Uncomplicated GERD → Outpatient دائماً</div></div>
+</div>
+<div class="sec"><div class="sl rx"><span>📝</span>Outpatient Prescription</div><div class="rxb"><div class="rxn">Omeprazole (Losec) 20mg OD صايم قبل الفطار × 4-8 أسابيع</div></div>
+<div class="rxb"><div class="rxn">Gaviscon Advance بعد كل وجبة وعند النوم PRN</div></div>
+<div class="rxb"><div class="rxn">Metoclopramide (Primperan) 10mg TDS قبل الأكل لو Regurgitation شديد</div></div>
+</div>
+<div class="sec"><div class="sl dn"><span>⚠️</span>Don't Do</div><div class="dob"><div class="don">❌ PPI بدون Red flag assessment في كبار السن</div><div class=dd>Barrett's وEsophageal Ca ممكن يبدأوا بـ GERD-like symptoms</div></div>
+</div>
+</div></div>
+<div class="cc rtn" data-cat="gi" data-n="irritable bowel syndrome (ibs)">
+<div class="ch" onclick="tog(this)"><div class="ci" style="background:var(--gg)">🌀</div><div><div class="cn">Irritable Bowel Syndrome (IBS)</div><div class="tgs"><span class="tg tg2">ROUTINE</span><span class="tg tb">GI</span></div></div><div class="chv">▼</div></div>
+<div class="cb"><div class="sec"><div class="sl "><span>📋</span>Rome IV Criteria</div><ul class="cl"><li>ألم بطن متكرر ≥ 1 أيام/أسبوع في آخر 3 شهور + تغيير في Stool</li><li><span class="hr2">Red flags: دم، فقدان وزن، Nocturnal symptoms، Family history CRC → Colonoscopy</span></li></ul></div>
+<div class="sec"><div class="sl "><span>💊</span>Treatment</div><div class="db"><div class="dn2">IBS-D: Loperamide (Imodium) PRN + Mebeverine (Duspatalin) 135mg TDS قبل الأكل</div></div>
+<div class="db"><div class="dn2">IBS-C: Lactulose (Duphalac) 15ml BD + Ispaghula husk (Fybogel)</div></div>
+<div class="db"><div class="dn2">Hyoscine (Buscopan) 20mg TDS للألم التشنجي</div></div>
+</div>
+<div class="sec"><div class="sl sn"><span>📞</span>When to Call Senior</div><div class="snb"><div class="snn">Red flags → Colonoscopy referral</div></div>
+</div>
+<div class="sec"><div class="sl ad"><span>🏥</span>Admission Criteria</div><div class="adb"><div class="adn">IBS → Outpatient دائماً</div></div>
+</div>
+<div class="sec"><div class="sl rx"><span>📝</span>Outpatient Prescription</div><div class="rxb"><div class="rxn">Mebeverine (Duspatalin) 135mg TDS قبل الأكل بـ 20 دقيقة</div></div>
+<div class="rxb"><div class="rxn">Buscopan 20mg TDS PRN للألم</div></div>
+<div class="rxb"><div class="rxn">Low FODMAP diet + Stress management + Probiotics (Lacteol)</div></div>
+</div>
+<div class="sec"><div class="sl dn"><span>⚠️</span>Don't Do</div><div class="dob"><div class="don">❌ تشخيص IBS بدون Red flag assessment</div><div class=dd>Colorectal Ca وIBD نفس الـ Symptoms</div></div>
+</div>
+</div></div>
+<div class="cc mod" data-cat="gi" data-n="acute hepatitis">
+<div class="ch" onclick="tog(this)"><div class="ci" style="background:var(--ag2)">🫀</div><div><div class="cn">Acute Hepatitis</div><div class="tgs"><span class="tg ta">EVALUATE</span><span class="tg tb">GI</span></div></div><div class="chv">▼</div></div>
+<div class="cb"><div class="sec"><div class="sl "><span>📋</span>Focused History</div><ul class="cl"><li>Jaundice + RUQ pain + Fever + Dark urine + Pale stools</li><li>Exposure: Food/Water (Hep A/E) · Blood/Sexual (Hep B/C)</li><li>Drugs/Alcohol · <span class="hr2">Acute liver failure: Confusion + Coagulopathy → Urgent</span></li></ul></div>
+<div class="sec"><div class="sl "><span>🔬</span>Investigations</div><ul class="cl"><li>LFTs: ALT/AST عالي · Bilirubin · Hepatitis serology</li><li>PT/INR: Liver synthetic function · Ultrasound: استبعاد Obstruction</li></ul></div>
+<div class="sec"><div class="sl "><span>💊</span>Treatment</div><ul class="cl"><li>Viral A/E: Supportive — Rest + Hydration + No Alcohol + وقف Hepatotoxic drugs</li><li>Hep B Acute Severe: Tenofovir (Viread) · Acute Liver Failure → ICU</li></ul></div>
+<div class="sec"><div class="sl sn"><span>📞</span>When to Call Senior</div><div class="snb"><div class="snn">Confusion + Coagulopathy = Acute Liver Failure → ICU</div></div>
+</div>
+<div class="sec"><div class="sl ad"><span>🏥</span>Admission Criteria</div><div class="adb"><div class="adn">Acute Liver Failure → ICU · Mild Viral → Outpatient</div></div>
+</div>
+<div class="sec"><div class="sl rx"><span>📝</span>Outpatient Prescription</div><div class="rxb"><div class="rxn">No Alcohol · No Hepatotoxic drugs · No Paracetamol</div></div>
+<div class="rxb"><div class="rxn">LFTs بعد 4-6 أسابيع للمتابعة</div></div>
+</div>
+<div class="sec"><div class="sl dn"><span>⚠️</span>Don't Do</div><div class="dob"><div class="don">❌ Paracetamol في Active Hepatitis</div><div class=dd>Hepatotoxic بجرعات أقل من المعتادة في Liver disease</div></div>
+</div>
+</div></div>
+<div class="cc rtn" data-cat="gi" data-n="constipation">
+<div class="ch" onclick="tog(this)"><div class="ci" style="background:var(--gg)">🚽</div><div><div class="cn">Constipation</div><div class="tgs"><span class="tg tg2">ROUTINE</span><span class="tg tb">GI</span></div></div><div class="chv">▼</div></div>
+<div class="cb"><div class="sec"><div class="sl "><span>📋</span>Focused History</div><ul class="cl"><li>Acute + كبار السن → Obstruction؟ Malignancy؟ Red flag</li><li>Medications: Opioids، Antacids (Calcium)، Iron، CCBs، Anticholinergics</li><li><span class="hr2">Red flags: Rectal bleeding، Weight loss، Family history CRC، New onset &gt; 50 → Colonoscopy</span></li></ul></div>
+<div class="sec"><div class="sl "><span>💊</span>Treatment</div><div class="db"><div class="dn2">Lifestyle: Fluids 2L/day + Fibre 25-30g/day + Exercise</div></div>
+<div class="db"><div class="dn2">Macrogol (Movicol، Forlax) 1-3 sachets/day</div><div class="dd">مع كوب ماء كامل</div></div>
+<div class="db"><div class="dn2">Lactulose (Duphalac) 15ml BD</div><div class="dd">Osmotic · بيأخد يومين للتأثير</div></div>
+<div class="db"><div class="dn2">Bisacodyl (Dulcolax) 5-10mg PO ليلاً</div><div class="dd">Stimulant · للاستخدام القصير فقط</div></div>
+</div>
+<div class="sec"><div class="sl sn"><span>📞</span>When to Call Senior</div><div class="snb"><div class="snn">Acute Obstruction (Absolute constipation + Distension) → Surgical</div></div>
+<div class="snb"><div class="snn">Red flags → Colonoscopy referral</div></div>
+</div>
+<div class="sec"><div class="sl ad"><span>🏥</span>Admission Criteria</div><div class="adb"><div class="adn">Acute Obstruction أو Volvulus → Admit + Surgery</div></div>
+<div class="adb"><div class="adn">Chronic Simple → Outpatient</div></div>
+</div>
+<div class="sec"><div class="sl rx"><span>📝</span>Outpatient Prescription</div><div class="rxb"><div class="rxn">Movicol sachet يومياً مع كوب ماء كامل</div></div>
+<div class="rxb"><div class="rxn">Lactulose (Duphalac) 15ml BD لو مش كافي</div></div>
+<div class="rxb"><div class="rxn">High fiber diet + 2.5L fluids/day + Exercise</div></div>
+</div>
+<div class="sec"><div class="sl dn"><span>⚠️</span>Don't Do</div><div class="dob"><div class="don">❌ تطمّن على New onset constipation في كبار السن</div><div class=dd>Colorectal Ca وObstruction → Red flags assessment مطلوب</div></div>
+<div class="dob"><div class="don">❌ Stimulant Laxatives طويل الأمد</div><div class=dd>Laxative dependency</div></div>
+</div>
+</div></div>
+<div class="cc rtn" data-cat="gi" data-n="chronic gastritis / h. pylori">
+<div class="ch" onclick="tog(this)"><div class="ci" style="background:var(--gg)">🔬</div><div><div class="cn">Chronic Gastritis / H. Pylori</div><div class="tgs"><span class="tg tg2">ROUTINE</span><span class="tg tb">GI</span></div></div><div class="chv">▼</div></div>
+<div class="cb"><div class="sec"><div class="sl "><span>📋</span>Focused History</div><ul class="cl"><li>Epigastric discomfort + Nausea + Bloating + Early satiety</li><li>H. Pylori: أشيع سبب في مصر — Test: Urea Breath Test أو Stool Antigen</li><li>Autoimmune (Type A): Pernicious anemia + B12 deficiency</li></ul></div>
+<div class="sec"><div class="sl "><span>💊</span>Treatment</div><div class="db"><div class="dn2">H. Pylori Triple Therapy × 14 يوم</div><div class="dd">Omeprazole (Losec) 20mg BD + Amoxicillin (Amoxil) 1g BD + Clarithromycin (Klacid) 500mg BD</div></div>
+<div class="db"><div class="dn2">Quadruple لو Resistance</div><div class="dd">Omeprazole + Bismuth (De-Nol) + Tetracycline + Metronidazole (Flagyl) × 14 يوم</div></div>
+</div>
+<div class="sec"><div class="sl sn"><span>📞</span>When to Call Senior</div><div class="snb"><div class="snn">Red flags → GI للـ Urgent Endoscopy</div></div>
+</div>
+<div class="sec"><div class="sl ad"><span>🏥</span>Admission Criteria</div><div class="adb"><div class="adn">Uncomplicated → Outpatient دائماً</div></div>
+</div>
+<div class="sec"><div class="sl rx"><span>📝</span>Outpatient Prescription</div><div class="rxb"><div class="rxn">Omeprazole (Losec) 20mg BD + Amoxicillin (Amoxil) 1g BD + Klacid 500mg BD × 14 يوم</div></div>
+<div class="rxb"><div class="rxn">Test of Cure: Urea Breath Test بعد 4 أسابيع من آخر Antibiotic</div></div>
+</div>
+<div class="sec"><div class="sl dn"><span>⚠️</span>Don't Do</div><div class="dob"><div class="don">❌ Triple Therapy أقل من 14 يوم</div><div class=dd>Eradication rates بتنزل بشكل كبير</div></div>
+</div>
+</div></div>
+<div class="cc rtn" data-cat="neuro" data-n="migraine">
+<div class="ch" onclick="tog(this)"><div class="ci" style="background:var(--gg)">🤕</div><div><div class="cn">Migraine</div><div class="tgs"><span class="tg tg2">ROUTINE</span><span class="tg tb">Neuro</span></div></div><div class="chv">▼</div></div>
+<div class="cb"><div class="al aa"><strong>استبعد أولاً</strong>Thunderclap / Fever + Neck stiffness / Focal deficits → مش Migraine</div>
+<div class="sec"><div class="sl "><span>📋</span>Focused History — ICHD-3</div><ul class="cl"><li>4-72h · Unilateral · Pulsating · Moderate-Severe · + Nausea/Photophobia</li><li>Aura: Visual zigzag، Tingling · Triggers: Stress، Hormones، Food</li></ul></div>
+<div class="sec"><div class="sl "><span>💊</span>Treatment</div><div class="db"><div class="dn2">Ibuprofen (Brufen) 400-600mg + Metoclopramide (Primperan) 10mg PO</div><div class="dd">Metoclopramide يزود Absorption وبيعالج Nausea</div></div>
+<div class="db"><div class="dn2">Sumatriptan (Imigran) 50-100mg PO أو 6mg SC</div><div class="dd">لو NSAIDs مش كافية · Specific للـ Migraine</div></div>
+<div class="db"><div class="dn2">Prevention لو ≥ 4 attacks/شهر: Propranolol (Inderal) 40-80mg BD</div></div>
+</div>
+<div class="sec"><div class="sl sn"><span>📞</span>When to Call Senior</div><div class="snb"><div class="snn">Thunderclap = "Worst ever" → SAH حتى يثبت العكس → CT فوراً</div></div>
+</div>
+<div class="sec"><div class="sl ad"><span>🏥</span>Admission Criteria</div><div class="adb"><div class="adn">Status Migrainosus (&gt; 72h) → IV treatment + Admit</div></div>
+<div class="adb"><div class="adn">Uncomplicated → Outpatient دائماً</div></div>
+</div>
+<div class="sec"><div class="sl rx"><span>📝</span>Outpatient Prescription</div><div class="rxb"><div class="rxn">Sumatriptan (Imigran) 50mg عند الـ Attack</div></div>
+<div class="rxb"><div class="rxn">Ibuprofen (Brufen) 400mg + Primperan 10mg عند الـ Attack</div></div>
+<div class="rxb"><div class="rxn">Propranolol (Inderal) 40mg BD للـ Prevention (لو ≥ 4/شهر)</div></div>
+</div>
+<div class="sec"><div class="sl dn"><span>⚠️</span>Don't Do</div><div class="dob"><div class="don">❌ Triptans في Uncontrolled HTN أو Ischemic heart disease</div><div class=dd>Vasoconstrictors — بيزودوا Risk</div></div>
+</div>
+</div></div>
+<div class="cc mod" data-cat="neuro" data-n="headache — approach">
+<div class="ch" onclick="tog(this)"><div class="ci" style="background:var(--ag2)">💆</div><div><div class="cn">Headache — Approach</div><div class="tgs"><span class="tg ta">EVALUATE</span><span class="tg tb">Neuro</span></div></div><div class="chv">▼</div></div>
+<div class="cb"><div class="al ar"><strong>⚠️ Red Flags — SNOOP4</strong>Systemic · Neurological signs · Onset sudden (Thunderclap) · Older &gt;50 · Progressive · Positional · Papilledema</div>
+<div class="sec"><div class="sl "><span>📋</span>Types</div><ul class="cl"><li>Tension: Bilateral · Band-like · بدون Nausea/Photophobia</li><li>Migraine: Unilateral · Pulsating · + Nausea/Photo</li><li>Cluster: Orbital Severe · + Lacrimation، Ptosis، Rhinorrhea</li><li>SAH: Thunderclap "Worst ever" → CT فوراً</li><li>Meningitis: Fever + Neck stiffness + Photophobia → LP</li></ul></div>
+<div class="sec"><div class="sl "><span>💊</span>Treatment</div><div class="db"><div class="dn2">Tension → Paracetamol (Panadol) 1g أو Ibuprofen (Brufen) 400mg</div><div class="dd">تجنب أكتر من 10 أيام/شهر → Medication Overuse Headache</div></div>
+<div class="db"><div class="dn2">Cluster → O2 100% 12L/min × 15 دقيقة + Sumatriptan (Imigran) 6mg SC</div></div>
+</div>
+<div class="sec"><div class="sl sn"><span>📞</span>When to Call Senior</div><div class="snb"><div class="snn">Thunderclap → CT Brain فوراً → SAH</div></div>
+<div class="snb"><div class="snn">Fever + Neck stiffness → Meningitis → Ceftriaxone قبل LP</div></div>
+</div>
+<div class="sec"><div class="sl ad"><span>🏥</span>Admission Criteria</div><div class="adb"><div class="adn">SAH أو Meningitis أو HTN Emergency → Admit فوراً</div></div>
+<div class="adb"><div class="adn">Primary headache + Stable → Outpatient</div></div>
+</div>
+<div class="sec"><div class="sl rx"><span>📝</span>Outpatient Prescription</div><div class="rxb"><div class="rxn">Tension: Paracetamol (Panadol) 1g كل 6h PRN</div></div>
+<div class="rxb"><div class="rxn">Prevention Tension: Amitriptyline (Saroten) 10-25mg ليلاً</div></div>
+</div>
+<div class="sec"><div class="sl dn"><span>⚠️</span>Don't Do</div><div class="dob"><div class="don">❌ Analgesics يومياً للـ Headache</div><div class=dd>Medication Overuse Headache (MOH) — أسوأ من الأصل</div></div>
+<div class="dob"><div class="don">❌ تطمّن على New headache &gt; 50 سنة بدون تقييم</div><div class=dd>Secondary cause حتى يثبت العكس</div></div>
+</div>
+</div></div>
+<div class="cc rtn" data-cat="msc" data-n="sciatica / lumbar radiculopathy">
+<div class="ch" onclick="tog(this)"><div class="ci" style="background:var(--gg)">🦴</div><div><div class="cn">Sciatica / Lumbar Radiculopathy</div><div class="tgs"><span class="tg tg2">ROUTINE</span><span class="tg tb">Misc</span></div></div><div class="chv">▼</div></div>
+<div class="cb"><div class="al ar"><strong>⚠️ Cauda Equina</strong>Bladder/Bowel dysfunction + Saddle anesthesia → Emergency MRI + Surgery فوراً</div>
+<div class="sec"><div class="sl "><span>📋</span>Focused History</div><ul class="cl"><li>ألم ينزل من الضهر → Buttock → Leg (Dermatomal)</li><li>L4: Knee · L5: Foot dorsum · S1: Lateral foot/Heel</li><li>SLR (Straight Leg Raise): Positive لو ألم عند &lt; 60°</li><li>Bladder/Bowel dysfunction؟ → Cauda Equina Emergency</li></ul></div>
+<div class="sec"><div class="sl "><span>💊</span>Treatment</div><div class="db"><div class="dn2">NSAIDs: Naproxen (Naprosyn) 500mg BD أو Ibuprofen (Brufen) 600mg TDS مع أكل</div></div>
+<div class="db"><div class="dn2">Amitriptyline (Saroten) 10-25mg ليلاً أو Gabapentin (Neurontin) 300mg TDS</div><div class="dd">لو Neuropathic component</div></div>
+</div>
+<div class="sec"><div class="sl sn"><span>📞</span>When to Call Senior</div><div class="snb"><div class="snn">Cauda Equina Syndrome → Emergency MRI + Surgery</div></div>
+</div>
+<div class="sec"><div class="sl ad"><span>🏥</span>Admission Criteria</div><div class="adb"><div class="adn">Cauda Equina → Emergency Admission</div></div>
+<div class="adb"><div class="adn">Uncomplicated → Outpatient Physiotherapy + Analgesia</div></div>
+</div>
+<div class="sec"><div class="sl rx"><span>📝</span>Outpatient Prescription</div><div class="rxb"><div class="rxn">Naproxen (Naprosyn) 500mg BD مع أكل × 7-14 يوم</div></div>
+<div class="rxb"><div class="rxn">Amitriptyline (Saroten) 10mg ليلاً (يزيد تدريجياً)</div></div>
+<div class="rxb"><div class="rxn">Physiotherapy referral</div></div>
+</div>
+<div class="sec"><div class="sl dn"><span>⚠️</span>Don't Do</div><div class="dob"><div class="don">❌ تفوّت Cauda Equina</div><div class=dd>سؤال واحد: Bladder/Bowel control؟ — اسأله في كل حالة Sciatica</div></div>
+</div>
+</div></div>
+<div class="cc mod" data-cat="msc" data-n="gout — acute gouty arthritis">
+<div class="ch" onclick="tog(this)"><div class="ci" style="background:var(--ag2)">🦵</div><div><div class="cn">Gout — Acute Gouty Arthritis</div><div class="tgs"><span class="tg ta">MODERATE</span><span class="tg tb">Misc</span></div></div><div class="chv">▼</div></div>
+<div class="cb"><div class="sec"><div class="sl "><span>📋</span>Focused History</div><ul class="cl"><li>Sudden severe pain + Red + Hot + Swollen — Big toe، Ankle، Knee</li><li>Trigger: Alcohol، Red meat، Seafood، Diuretics، Dehydration</li><li>Uric acid ممكن Normal أثناء Acute attack</li></ul></div>
+<div class="sec"><div class="sl "><span>💊</span>Treatment</div><div class="db"><div class="dn2">Naproxen (Naprosyn) 500mg BD أو Ibuprofen (Brufen) 600mg TDS × 5-7 أيام + PPI</div></div>
+<div class="db"><div class="dn2">Colchicine (Colchicum-Dispert) 1mg ثم 0.5mg بعد ساعة → 0.5mg BD × 5-7 أيام</div><div class="dd">ACR 2020</div></div>
+<div class="db"><div class="dn2">Prednisolone (Deltacortril) 30-40mg OD × 3-5 أيام</div><div class="dd">لو Contraindication للباقي</div></div>
+</div>
+<div class="sec"><div class="sl sn"><span>📞</span>When to Call Senior</div><div class="snb"><div class="snn">Septic Arthritis لا يمكن استبعاده → Joint aspiration للـ Diagnosis</div></div>
+</div>
+<div class="sec"><div class="sl ad"><span>🏥</span>Admission Criteria</div><div class="adb"><div class="adn">Uncomplicated → Outpatient دائماً</div></div>
+<div class="adb"><div class="adn">Septic Arthritis مشتبه → Admit</div></div>
+</div>
+<div class="sec"><div class="sl rx"><span>📝</span>Outpatient Prescription</div><div class="rxb"><div class="rxn">Naproxen (Naprosyn) 500mg BD مع أكل × 7 أيام</div></div>
+<div class="rxb"><div class="rxn">Pantoprazole (Pantoloc) 40mg OD (Gastroprotection)</div></div>
+<div class="rxb"><div class="rxn">Allopurinol (Zyloric، Uricol) 100mg OD (Prevention — ابدأ بعد Acute attack)</div></div>
+</div>
+<div class="sec"><div class="sl dn"><span>⚠️</span>Don't Do</div><div class="dob"><div class="don">❌ Allopurinol في الـ Acute Attack</div><div class=dd>بيطوّل الـ Attack ويزوده — ابدأه بعد 4-6 أسابيع</div></div>
+</div>
+</div></div>
+<div class="cc rtn" data-cat="msc" data-n="iron deficiency anemia">
+<div class="ch" onclick="tog(this)"><div class="ci" style="background:var(--gg)">💊</div><div><div class="cn">Iron Deficiency Anemia</div><div class="tgs"><span class="tg tg2">ROUTINE</span><span class="tg tb">Misc</span></div></div><div class="chv">▼</div></div>
+<div class="cb"><div class="sec"><div class="sl "><span>📋</span>Focused History</div><ul class="cl"><li>Fatigue + Pallor + Dyspnea on exertion + Palpitations + Pica</li><li>Source of blood loss: Heavy periods، GI bleeding، Hematuria</li><li><span class="hr2">لو مفيش Source في رجل أو Post-menopausal → Colorectal Ca → Colonoscopy</span></li></ul></div>
+<div class="sec"><div class="sl "><span>🔬</span>Investigations</div><ul class="cl"><li>CBC: Microcytic (MCV &lt; 80) + Hypochromic</li><li>Serum Ferritin: &lt; 30 ng/ml = IDA · Serum Iron ↓ + TIBC ↑</li></ul></div>
+<div class="sec"><div class="sl "><span>💊</span>Treatment</div><div class="db"><div class="dn2">Ferrous Sulfate 200mg TDS صايم + Vitamin C</div><div class="dd">× 3 شهور بعد تطبيع Hb</div></div>
+<div class="db"><div class="dn2">IV Ferric Carboxymaltose (Ferinject) لو</div><div class="dd">مش بيتحمل PO · Malabsorption · CKD · Pre-op urgent</div></div>
+</div>
+<div class="sec"><div class="sl sn"><span>📞</span>When to Call Senior</div><div class="snb"><div class="snn">Hb &lt; 7 + Symptoms → Transfusion decision</div></div>
+<div class="snb"><div class="snn">Source غير واضح → GI للـ Endoscopy/Colonoscopy</div></div>
+</div>
+<div class="sec"><div class="sl ad"><span>🏥</span>Admission Criteria</div><div class="adb"><div class="adn">Hb &lt; 7 + Hemodynamic instability أو Cardiac symptoms</div></div>
+<div class="adb"><div class="adn">Mild-Moderate → Outpatient Oral Iron</div></div>
+</div>
+<div class="sec"><div class="sl rx"><span>📝</span>Outpatient Prescription</div><div class="rxb"><div class="rxn">Ferrous Sulfate 200mg TDS صايم</div></div>
+<div class="rxb"><div class="rxn">Vitamin C 500mg مع كل جرعة (يزود Absorption)</div></div>
+<div class="rxb"><div class="rxn">CBC + Ferritin بعد 4 أسابيع للمتابعة</div></div>
+</div>
+<div class="sec"><div class="sl dn"><span>⚠️</span>Don't Do</div><div class="dob"><div class="don">❌ تعالج IDA بدون البحث عن السبب</div><div class=dd>Iron Deficiency في رجل أو Post-menopausal = GI Malignancy حتى يثبت العكس</div></div>
+</div>
+</div></div>
+<div class="cc rtn" data-cat="cardiac" data-n="systemic hypertension — chronic">
+<div class="ch" onclick="tog(this)"><div class="ci" style="background:var(--gg)">💊</div><div><div class="cn">Systemic Hypertension — Chronic</div><div class="tgs"><span class="tg tg2">ROUTINE</span><span class="tg tb">Cardiac</span></div></div><div class="chv">▼</div></div>
+<div class="cb"><div class="sec"><div class="sl "><span>📋</span>Focused History</div><ul class="cl"><li>Compliance بالأدوية؟ · Secondary causes: Renal disease، Sleep apnea، Thyroid</li><li>End organ damage: Headache، Chest pain، SOB، Visual changes، Oliguria</li><li>لقياس صح: 5 دقايق راحة · الإتنين إيدين · 2 قراءات</li></ul></div>
+<div class="sec"><div class="sl "><span>💊</span>Treatment — NICE 2023 Stepwise</div><div class="db"><div class="dn2">Step 1 &lt; 55 سنة → ACEi: Ramipril (Tritace) 5mg OD</div><div class="dd">أو Perindopril (Coversyl) 4mg OD</div></div>
+<div class="db"><div class="dn2">Step 1 &gt; 55 سنة أو Black → CCB: Amlodipine (Norvasc) 5-10mg OD</div></div>
+<div class="db"><div class="dn2">Step 2 → ACEi + CCB</div></div>
+<div class="db"><div class="dn2">Step 3 → ACEi + CCB + Thiazide: Indapamide (Natrilix) 1.5mg OD</div><div class="dd">Target: &lt; 130/80 (ESH 2023)</div></div>
+</div>
+<div class="sec"><div class="sl sn"><span>📞</span>When to Call Senior</div><div class="snb"><div class="snn">Resistant HTN (BP مش متحكم فيه على 3 أدوية)</div><div class=dd>Aldosterone assay + Secondary causes workup</div></div>
+</div>
+<div class="sec"><div class="sl ad"><span>🏥</span>Admission Criteria</div><div class="adb"><div class="adn">Hypertensive Emergency فقط · Urgency → Outpatient</div></div>
+</div>
+<div class="sec"><div class="sl rx"><span>📝</span>Outpatient Prescription</div><div class="rxb"><div class="rxn">Amlodipine (Norvasc) 5mg OD (زيد لـ 10mg لو مش كافي)</div></div>
+<div class="rxb"><div class="rxn">Ramipril (Tritace) 5mg OD (راقب Creatinine + K+ بعد أسبوعين)</div></div>
+<div class="rxb"><div class="rxn">Follow up BP بعد 4 أسابيع</div></div>
+</div>
+<div class="sec"><div class="sl dn"><span>⚠️</span>Don't Do</div><div class="dob"><div class="don">❌ ACEi + ARB مع بعض</div><div class=dd>بيضاعف خطر AKI وHyperkalemia</div></div>
+</div>
+</div></div>
+<div class="cc mod" data-cat="neuro" data-n="trigeminal neuralgia">
+<div class="ch" onclick="tog(this)"><div class="ci" style="background:var(--ag2)">⚡</div><div><div class="cn">Trigeminal Neuralgia</div><div class="tgs"><span class="tg ta">EVALUATE</span><span class="tg tb">Neuro</span></div></div><div class="chv">▼</div></div>
+<div class="cb"><div class="sec"><div class="sl "><span>📋</span>Focused History</div><ul class="cl"><li>Electric shock-like pain شديد جداً × ثوانٍ · Unilateral · V2 أو V3 أشيع</li><li><span class="hb">Triggers:</span> Chewing، Talking، Touching face، Cold air · Refractory period بعد كل نوبة</li><li><span class="hb">Secondary:</span> MS، Tumor → MRI في الشباب &lt; 50</li></ul></div>
+<div class="sec"><div class="sl "><span>💊</span>Treatment</div><div class="db"><div class="dn2">Carbamazepine (Tegretol، Carbazin) 100-200mg BD</div><div class="dd">First line · يزيد تدريجياً · فعّال في 70-80%</div></div>
+<div class="db"><div class="dn2">Oxcarbazepine (Trileptal) 300mg BD</div><div class="dd">أقل side effects من Carbamazepine</div></div>
+</div>
+<div class="sec"><div class="sl sn"><span>📞</span>When to Call Senior</div><div class="snb"><div class="snn">Atypical features أو Bilateral → MRI للـ Secondary cause</div></div>
+<div class="snb"><div class="snn">Refractory → Neurosurgery للـ MVD</div></div>
+</div>
+<div class="sec"><div class="sl ad"><span>🏥</span>Admission Criteria</div><div class="adb"><div class="adn">Trigeminal Neuralgia → Outpatient دائماً</div></div>
+</div>
+<div class="sec"><div class="sl rx"><span>📝</span>Outpatient Prescription</div><div class="rxb"><div class="rxn">Carbamazepine (Tegretol) 100mg BD ← يزيد تدريجياً حتى Control</div></div>
+<div class="rxb"><div class="rxn">Neurology follow up</div></div>
+</div>
+<div class="sec"><div class="sl dn"><span>⚠️</span>Don't Do</div><div class="dob"><div class="don">❌ Carbamazepine بدون مراقبة CBC</div><div class=dd>Aplastic anemia نادر لكن fatal — CBC كل 3 شهور</div></div>
+</div>
+</div></div>
+<div class="cc rtn" data-cat="neuro" data-n="facial pain — approach">
+<div class="ch" onclick="tog(this)"><div class="ci" style="background:var(--gg)">😣</div><div><div class="cn">Facial Pain — Approach</div><div class="tgs"><span class="tg tg2">ROUTINE</span><span class="tg tb">Neuro</span></div></div><div class="chv">▼</div></div>
+<div class="cb"><div class="sec"><div class="sl "><span>📋</span>Differentials</div><ul class="cl"><li><span class="hb">Sinusitis:</span> Dull pressure + بيتفاقم بالانحناء + Nasal discharge + Fever</li><li><span class="hb">Dental:</span> موضعي + بيتفاقم بالتدفئة والبرودة</li><li><span class="hb">TMJ:</span> Jaw pain + Click + عند المضغ</li><li><span class="hb">Trigeminal Neuralgia:</span> Electric shock + Trigger + ثوانٍ</li><li><span class="hb">Cluster Headache:</span> Orbital + Autonomic features</li></ul></div>
+<div class="sec"><div class="sl "><span>💊</span>Treatment حسب السبب</div><div class="db"><div class="dn2">Sinusitis: Xylometazoline (Otrivin) Spray + Saline irrigation</div><div class="dd">Amoxicillin (Amoxil) 500mg TDS × 7 أيام لو Bacterial (&gt; 10 أيام + Purulent)</div></div>
+<div class="db"><div class="dn2">TMJ: Ibuprofen (Brufen) 400mg TDS + Physiotherapy + Splint</div></div>
+<div class="db"><div class="dn2">Dental: Refer Dentist فوراً</div></div>
+</div>
+<div class="sec"><div class="sl sn"><span>📞</span>When to Call Senior</div><div class="snb"><div class="snn">Facial pain + Fever + Periorbital swelling → Orbital Cellulitis</div></div>
+</div>
+<div class="sec"><div class="sl ad"><span>🏥</span>Admission Criteria</div><div class="adb"><div class="adn">Uncomplicated Facial pain → Outpatient</div></div>
+<div class="adb"><div class="adn">Orbital Cellulitis → Admit فوراً</div></div>
+</div>
+<div class="sec"><div class="sl rx"><span>📝</span>Outpatient Prescription</div><div class="rxb"><div class="rxn">Sinusitis: Otrivin Spray + Saline irrigation</div></div>
+<div class="rxb"><div class="rxn">Amoxicillin (Amoxil) 500mg TDS × 7 أيام لو Bacterial</div></div>
+<div class="rxb"><div class="rxn">TMJ: Ibuprofen (Brufen) 400mg TDS مع أكل</div></div>
+</div>
+<div class="sec"><div class="sl dn"><span>⚠️</span>Don't Do</div><div class="dob"><div class="don">❌ Antibiotics في كل Sinusitis</div><div class=dd>معظمها Viral — فقط لو Symptoms &gt; 10 أيام + Bacterial features</div></div>
+</div>
+</div></div>
+<div class="cc rtn" data-cat="msc" data-n="obesity — management">
+<div class="ch" onclick="tog(this)"><div class="ci" style="background:var(--gg)">⚖️</div><div><div class="cn">Obesity — Management</div><div class="tgs"><span class="tg tg2">ROUTINE</span><span class="tg tb">Misc</span></div></div><div class="chv">▼</div></div>
+<div class="cb"><div class="sec"><div class="sl "><span>📋</span>Assessment</div><ul class="cl"><li>BMI: 25-29.9 = Overweight · 30-34.9 = Obese I · ≥ 35 = Obese II · ≥ 40 = Morbid</li><li>Waist: ♂ &gt; 94cm · ♀ &gt; 80cm = Increased CV Risk</li><li>Secondary: Hypothyroidism، Cushing's، Medications</li></ul></div>
+<div class="sec"><div class="sl "><span>💊</span>Management</div><div class="db"><div class="dn2">Lifestyle — الأساس</div><div class="dd">Caloric deficit 500-750 kcal/day · Exercise 150 min/week · Behavioral support</div></div>
+<div class="db"><div class="dn2">Semaglutide (Ozempic/Wegovy) 0.25mg SC أسبوعياً → يزيد تدريجياً</div><div class="dd">أفضل pharmacotherapy متاح · 15-20% weight loss · NICE 2023</div></div>
+<div class="db"><div class="dn2">Orlistat (Alli، Xenical) 120mg TDS مع الأكل</div><div class="dd">يمنع Fat absorption · GI side effects</div></div>
+</div>
+<div class="sec"><div class="sl sn"><span>📞</span>When to Call Senior</div><div class="snb"><div class="snn">BMI ≥ 40 أو ≥ 35 + Comorbidity → Bariatric Surgery assessment</div></div>
+</div>
+<div class="sec"><div class="sl ad"><span>🏥</span>Admission Criteria</div><div class="adb"><div class="adn">Obesity → Outpatient دائماً · Bariatric surgery → Elective Admission</div></div>
+</div>
+<div class="sec"><div class="sl rx"><span>📝</span>Outpatient Prescription</div><div class="rxb"><div class="rxn">Orlistat (Alli) 120mg TDS مع كل وجبة دسمة</div></div>
+<div class="rxb"><div class="rxn">أو Semaglutide (Ozempic) 0.25mg SC أسبوعياً — يزيد كل 4 أسابيع</div></div>
+<div class="rxb"><div class="rxn">Dietary referral + Exercise plan</div></div>
+</div>
+<div class="sec"><div class="sl dn"><span>⚠️</span>Don't Do</div><div class="dob"><div class="don">❌ Medications بدون Lifestyle changes</div><div class=dd>Medications تضاف على Lifestyle — مش بديل عنه</div></div>
+</div>
+</div></div>
+<div class="cc rtn" data-cat="resp" data-n="bronchial asthma — chronic management">
+<div class="ch" onclick="tog(this)"><div class="ci" style="background:var(--gg)">💨</div><div><div class="cn">Bronchial Asthma — Chronic Management</div><div class="tgs"><span class="tg tg2">ROUTINE</span><span class="tg tb">Respiratory</span></div></div><div class="chv">▼</div></div>
+<div class="cb"><div class="sec"><div class="sl "><span>💊</span>Stepwise — GINA 2024</div><div class="db"><div class="dn2">Step 1 — Intermittent: Salbutamol (Ventolin) PRN</div><div class="dd">أو Formoterol/Budesonide (Symbicort) Low dose PRN</div></div>
+<div class="db"><div class="dn2">Step 2 — Mild Persistent: ICS Low dose يومياً</div><div class="dd">Budesonide (Pulmicort) 200mcg BD + Salbutamol (Ventolin) PRN</div></div>
+<div class="db"><div class="dn2">Step 3 — Moderate: ICS/LABA يومياً</div><div class="dd">Budesonide/Formoterol (Symbicort) أو Fluticasone/Salmeterol (Seretide) BD</div></div>
+<div class="db"><div class="dn2">Step 4-5 — Severe: High dose ICS/LABA + Add-on</div><div class="dd">LAMA: Tiotropium (Spiriva) OD · أو Biological: Omalizumab (Xolair)</div></div>
+</div>
+<div class="sec"><div class="sl sn"><span>📞</span>When to Call Senior</div><div class="snb"><div class="snn">Uncontrolled على Step 3 → Pulmonology</div></div>
+<div class="snb"><div class="snn">Suspected Severe/Difficult Asthma → Biological assessment</div></div>
+</div>
+<div class="sec"><div class="sl ad"><span>🏥</span>Admission Criteria</div><div class="adb"><div class="adn">Stable Chronic Asthma → Outpatient دائماً</div></div>
+<div class="adb"><div class="adn">Acute Exacerbation → راجع Acute Asthma section</div></div>
+</div>
+<div class="sec"><div class="sl rx"><span>📝</span>Outpatient Prescription</div><div class="rxb"><div class="rxn">Salbutamol (Ventolin) Inhaler 100mcg — 2 puffs PRN</div></div>
+<div class="rxb"><div class="rxn">Budesonide/Formoterol (Symbicort) 160/4.5mcg — 1 puff BD</div></div>
+<div class="rxb"><div class="rxn">Written Action Plan + Inhaler technique education</div></div>
+</div>
+<div class="sec"><div class="sl dn"><span>⚠️</span>Don't Do</div><div class="dob"><div class="don">❌ LABA بدون ICS في Asthma</div><div class=dd>LABA alone يزود Asthma mortality</div></div>
+<div class="dob"><div class="don">❌ تجاهل Inhaler Technique</div><div class=dd>80% من الـ Asthma Uncontrolled سببه Wrong technique</div></div>
+</div>
+</div></div>
+<div class="cc rtn" data-cat="resp" data-n="cough — approach">
+<div class="ch" onclick="tog(this)"><div class="ci" style="background:var(--gg)">😮‍💨</div><div><div class="cn">Cough — Approach</div><div class="tgs"><span class="tg tg2">ROUTINE</span><span class="tg tb">Respiratory</span></div></div><div class="chv">▼</div></div>
+<div class="cb"><div class="sec"><div class="sl "><span>📋</span>Duration يحدد الـ Approach</div><ul class="cl"><li><span class="hb">Acute &lt; 3 أسابيع:</span> URTI، Pneumonia، COPD/Asthma exacerbation</li><li><span class="hb">Subacute 3-8 أسابيع:</span> Post-infectious، Pertussis</li><li><span class="hb">Chronic &gt; 8 أسابيع (الـ 4 أشيع):</span> ACEi · UACS (Post-nasal drip) · Asthma · GERD</li><li><span class="hr2">Red flags: Hemoptysis · Weight loss · Night sweats · Smoker → CT Chest</span></li></ul></div>
+<div class="sec"><div class="sl "><span>💊</span>Chronic Cough Treatment</div><div class="db"><div class="dn2">ACEi Cough → غير لـ ARB: Losartan (Cozaar، Lorista) 50mg OD</div></div>
+<div class="db"><div class="dn2">UACS → Fluticasone (Flixonase) Nasal Spray BD + Cetirizine (Zyrtec) 10mg OD</div></div>
+<div class="db"><div class="dn2">Asthma → Salbutamol (Ventolin) Inhaler + Budesonide (Pulmicort) BD</div></div>
+<div class="db"><div class="dn2">GERD → Omeprazole (Losec) 20mg OD + Lifestyle</div></div>
+</div>
+<div class="sec"><div class="sl sn"><span>📞</span>When to Call Senior</div><div class="snb"><div class="snn">Red flags → Pulmonology + CT Chest</div></div>
+</div>
+<div class="sec"><div class="sl ad"><span>🏥</span>Admission Criteria</div><div class="adb"><div class="adn">Isolated Cough → Outpatient دائماً</div></div>
+</div>
+<div class="sec"><div class="sl rx"><span>📝</span>Outpatient Prescription</div><div class="rxb"><div class="rxn">ACEi cough: وقف الـ ACEi وحوّل لـ Losartan (Cozaar) 50mg OD</div></div>
+<div class="rxb"><div class="rxn">UACS: Flixonase Spray BD + Zyrtec 10mg OD</div></div>
+<div class="rxb"><div class="rxn">Symptom relief: Dextromethorphan (Robitussin DM) للـ Dry cough PRN</div></div>
+</div>
+<div class="sec"><div class="sl dn"><span>⚠️</span>Don't Do</div><div class="dob"><div class="don">❌ Codeine في كل Chronic cough</div><div class=dd>بتعالج الـ Symptom وبتخبّي الـ Cause</div></div>
+</div>
+</div></div>
+<div class="cc urg" data-cat="resp" data-n="acute dyspnea — approach">
+<div class="ch" onclick="tog(this)"><div class="ci" style="background:var(--rg)">😤</div><div><div class="cn">Acute Dyspnea — Approach</div><div class="tgs"><span class="tg tr">URGENT</span><span class="tg tb">Respiratory</span></div></div><div class="chv">▼</div></div>
+<div class="cb"><div class="al ar"><strong>⚠️ Stabilize أول — Diagnose بعدين</strong>O2 + Position + IV access فوراً</div>
+<div class="sec"><div class="sl "><span>📋</span>Differentials حسب الفحص</div><ul class="cl"><li><span class="hb">Wheeze:</span> Asthma، COPD، Anaphylaxis</li><li><span class="hb">Crackles Bilateral + Orthopnea:</span> Pulmonary Edema</li><li><span class="hb">Absent Breath Sounds Unilateral:</span> Pneumothorax</li><li><span class="hb">Pleuritic Pain + Risk factors:</span> PE</li><li><span class="hb">Fever + Productive cough:</span> Pneumonia</li><li><span class="hb">Stridor:</span> Upper Airway — Anaphylaxis؟ Foreign body؟</li></ul></div>
+<div class="sec"><div class="sl "><span>💊</span>Immediate</div><ul class="st"><li>O2: Target 94-98% (88-92% لو COPD)</li><li>Sitting upright</li><li>Vitals + SpO2 + ECG + CXR + ABG</li></ul></div>
+<div class="sec"><div class="sl sn"><span>📞</span>When to Call Senior</div><div class="snb"><div class="snn">SpO2 &lt; 90% مش بيرد على O2</div></div>
+<div class="snb"><div class="snn">GCS ينزل أو Hemodynamic Instability</div></div>
+</div>
+<div class="sec"><div class="sl ad"><span>🏥</span>Admission Criteria</div><div class="adb"><div class="adn">كل Acute Dyspnea بدون Cause واضحة → Admit</div></div>
+</div>
+<div class="sec"><div class="sl rx"><span>📝</span>Outpatient Prescription</div><div class="rxb"><div class="rxn">حسب الـ Cause بعد Diagnosis</div></div>
+</div>
+<div class="sec"><div class="sl dn"><span>⚠️</span>Don't Do</div><div class="dob"><div class="don">❌ تشخيص قبل ما تستقر الـ Airway</div><div class=dd>Stabilize أولاً — Diagnose ثانياً</div></div>
+</div>
+</div></div>
+<div class="cc mod" data-cat="neuro" data-n="collapse / syncope — approach">
+<div class="ch" onclick="tog(this)"><div class="ci" style="background:var(--ag2)">⬇️</div><div><div class="cn">Collapse / Syncope — Approach</div><div class="tgs"><span class="tg ta">EVALUATE</span><span class="tg tb">Neuro</span></div></div><div class="chv">▼</div></div>
+<div class="cb"><div class="sec"><div class="sl "><span>📋</span>3 أسئلة مهمة</div><ul class="cl"><li>هل كان فاقد وعي؟ كام وقت؟ كيف صحى؟</li><li>Prodrome؟ (دوخة، تعرق → Vasovagal · Palpitations → Cardiac)</li><li>Exertional؟ → Cardiac حتى يثبت العكس</li></ul></div>
+<div class="sec"><div class="sl "><span>📋</span>Differentials</div><ul class="cl"><li><span class="hb">Reflex:</span> Vasovagal (أشيع) · Carotid sinus · Situational</li><li><span class="hb">Cardiac:</span> Arrhythmia · Structural · Obstructive (HCM، Stenosis)</li><li><span class="hb">Orthostatic:</span> Dehydration · Medications · Autonomic</li><li><span class="hb">Neurological:</span> Seizure · TIA (مش syncope حقيقية)</li></ul></div>
+<div class="sec"><div class="sl "><span>🔬</span>Investigations</div><ul class="cl"><li>ECG فوري: Arrhythmia؟ QT؟ WPW؟ Heart block؟</li><li>BP lying + standing</li><li>Blood glucose + CBC + BMP</li><li>Echo لو Cardiac مشتبه · Holter لو Arrhythmia</li></ul></div>
+<div class="sec"><div class="sl sn"><span>📞</span>When to Call Senior</div><div class="snb"><div class="snn">ECG abnormal أو Cardiac cause مشتبه</div></div>
+<div class="snb"><div class="snn">Recurrent syncope بدون Trigger</div></div>
+</div>
+<div class="sec"><div class="sl ad"><span>🏥</span>Admission Criteria</div><div class="adb"><div class="adn">ECG abnormal أو Cardiac cause → Admit</div></div>
+<div class="adb"><div class="adn">Classic Vasovagal + Back to baseline → Outpatient</div></div>
+</div>
+<div class="sec"><div class="sl rx"><span>📝</span>Outpatient Prescription</div><div class="rxb"><div class="rxn">حسب الـ Cause بعد Workup</div></div>
+</div>
+<div class="sec"><div class="sl dn"><span>⚠️</span>Don't Do</div><div class="dob"><div class="don">❌ تفترض Vasovagal بدون ECG</div><div class=dd>Arrhythmia وHCM وAS نفس الصورة</div></div>
+</div>
+</div></div>
+<div class="cc rtn" data-cat="gi" data-n="vomiting / nausea — approach">
+<div class="ch" onclick="tog(this)"><div class="ci" style="background:var(--gg)">🤮</div><div><div class="cn">Vomiting / Nausea — Approach</div><div class="tgs"><span class="tg tg2">ROUTINE</span><span class="tg tb">GI</span></div></div><div class="chv">▼</div></div>
+<div class="cb"><div class="al ar"><strong>⚠️ Hematemesis</strong>دم في القيء → Upper GI Bleed → Resuscitate فوراً</div>
+<div class="sec"><div class="sl "><span>📋</span>Differentials حسب السياق</div><ul class="cl"><li><span class="hb">+ ألم بطن + Fever:</span> Gastroenteritis، Appendicitis، Cholecystitis، Pancreatitis</li><li><span class="hb">+ Headache:</span> Migraine، Meningitis، Raised ICP</li><li><span class="hb">+ Polyuria + Drowsiness:</span> DKA → Glucose فوري</li><li><span class="hb">+ Vertigo:</span> Labyrinthitis، BPPV، Central</li><li><span class="hb">Projectile بدون nausea:</span> Raised ICP</li><li><span class="hb">Morning + حمل:</span> NVP/Hyperemesis Gravidarum</li></ul></div>
+<div class="sec"><div class="sl "><span>💊</span>Antiemetics</div><div class="db"><div class="dn2">Ondansetron (Zofran، Onsetron) 4-8mg PO/IV/IM</div><div class="dd">Best option · أقل side effects</div></div>
+<div class="db"><div class="dn2">Metoclopramide (Primperan، Plasil) 10mg PO/IV/IM</div><div class="dd">كل 8h · Prokinetic · بحذر &lt; 20 سنة (Dystonia)</div></div>
+</div>
+<div class="sec"><div class="sl sn"><span>📞</span>When to Call Senior</div><div class="snb"><div class="snn">Hematemesis → Upper GI Bleed</div></div>
+<div class="snb"><div class="snn">Vomiting + Confusion + Polyuria → DKA</div></div>
+</div>
+<div class="sec"><div class="sl ad"><span>🏥</span>Admission Criteria</div><div class="adb"><div class="adn">Vomiting مع Dehydration Severe أو Underlying Cause خطير</div></div>
+</div>
+<div class="sec"><div class="sl rx"><span>📝</span>Outpatient Prescription</div><div class="rxb"><div class="rxn">Ondansetron (Zofran) 4mg كل 8h PRN</div></div>
+<div class="rxb"><div class="rxn">ORS (Rehydran) لو Dehydration بسيطة</div></div>
+</div>
+<div class="sec"><div class="sl dn"><span>⚠️</span>Don't Do</div><div class="dob"><div class="don">❌ Metoclopramide في شباب &lt; 20 سنة بدون احتياط</div><div class=dd>Acute Dystonic reaction — بتكسف قدام المريض</div></div>
+</div>
+</div></div>
+<div class="cc mod" data-cat="resp" data-n="hemoptysis">
+<div class="ch" onclick="tog(this)"><div class="ci" style="background:var(--ag2)">🩸</div><div><div class="cn">Hemoptysis</div><div class="tgs"><span class="tg ta">EVALUATE</span><span class="tg tb">Respiratory</span></div></div><div class="chv">▼</div></div>
+<div class="cb"><div class="al aa"><strong>فرق أول</strong>Hemoptysis (من الرئة: Bright red، Frothy، مع Cough) vs Hematemesis (من المعدة: Dark، Acidic، مع Nausea)</div>
+<div class="sec"><div class="sl "><span>📋</span>Focused History</div><ul class="cl"><li><span class="hb">كمية:</span> Massive &gt; 200ml/24h → Life-threatening</li><li><span class="hb">Fever + Productive cough؟</span> → Pneumonia، TB، Abscess</li><li><span class="hb">Weight loss + Night sweats؟</span> → TB، Malignancy</li><li><span class="hb">Smoker &gt; 40 سنة؟</span> → Malignancy حتى يثبت العكس</li></ul></div>
+<div class="sec"><div class="sl "><span>💊</span>Management</div><ul class="cl"><li>CXR + CT Chest + Sputum AFB × 3 + Bronchoscopy لو Massive</li><li>Massive: Lateral decubitus (affected side down) + O2 + Senior فوراً</li><li>Treat Cause: TB → Anti-TB · Pneumonia → Antibiotics</li></ul></div>
+<div class="sec"><div class="sl sn"><span>📞</span>When to Call Senior</div><div class="snb"><div class="snn">Massive Hemoptysis (&gt; 200ml/24h) → Bronchoscopy + ICU</div></div>
+<div class="snb"><div class="snn">SpO2 تنزل أو Hemodynamic Instability</div></div>
+<div class="snb"><div class="snn">Suspected Malignancy أو TB</div></div>
+</div>
+<div class="sec"><div class="sl ad"><span>🏥</span>Admission Criteria</div><div class="adb"><div class="adn">Massive Hemoptysis أو SpO2 منخفض → Admit فوراً</div></div>
+<div class="adb"><div class="adn">Blood-streaked sputum فقط + Stable → Outpatient Workup</div></div>
+</div>
+<div class="sec"><div class="sl rx"><span>📝</span>Outpatient Prescription</div><div class="rxb"><div class="rxn">Tranexamic acid (Kapron) 500mg TDS × 5 أيام لو Minor</div></div>
+<div class="rxb"><div class="rxn">Treat underlying cause بعد Investigations</div></div>
+</div>
+<div class="sec"><div class="sl dn"><span>⚠️</span>Don't Do</div><div class="dob"><div class="don">❌ Antitussives في Hemoptysis</div><div class=dd>الـ Cough بيخلي الدم يطلع برا — منعه ممكن يخنقه</div></div>
+<div class="dob"><div class="don">❌ تطمّن على Blood-streaked sputum في Smoker كبير</div><div class=dd>Malignancy حتى يثبت العكس → CT Chest</div></div>
+</div>
+</div></div>
+<div class="cc rtn" data-cat="msc" data-n="recurrent aphthous ulcer">
+<div class="ch" onclick="tog(this)"><div class="ci" style="background:var(--gg)">🔵</div><div><div class="cn">Recurrent Aphthous Ulcer</div><div class="tgs"><span class="tg tg2">ROUTINE</span><span class="tg tb">Misc</span></div></div><div class="chv">▼</div></div>
+<div class="cb"><div class="sec"><div class="sl "><span>📋</span>Focused History</div><ul class="cl"><li>Painful round/oval ulcers مع Erythematous halo · Heals خلال 1-2 أسبوع</li><li><span class="hb">Triggers:</span> Stress، Trauma، Certain foods (Tomato، Nuts)، Hormonal</li><li><span class="hb">Rule out:</span> Behcet's (+ Genital ulcers + Eye) · Celiac · IBD · Nutritional deficiency</li></ul></div>
+<div class="sec"><div class="sl "><span>💊</span>Treatment</div><div class="db"><div class="dn2">Topical Triamcinolone in Orabase (Kenacort Orabase)</div><div class="dd">على الـ Ulcer 2-3 مرات يومياً · يخفف الألم ويسرع الشفاء</div></div>
+<div class="db"><div class="dn2">Chlorhexidine (Corsodyl، Hexitol) Mouthwash BD</div><div class="dd">يمنع Secondary infection</div></div>
+<div class="db"><div class="dn2">Colchicine (Colchicum-Dispert) 0.5mg BD</div><div class="dd">لو Frequent recurrent</div></div>
+</div>
+<div class="sec"><div class="sl sn"><span>📞</span>When to Call Senior</div><div class="snb"><div class="snn">Behcet's Disease مشتبه (Genital + Eye involvement)</div></div>
+<div class="snb"><div class="snn">Ulcers مش بتتحسن بعد أسبوعين → Biopsy</div></div>
+</div>
+<div class="sec"><div class="sl ad"><span>🏥</span>Admission Criteria</div><div class="adb"><div class="adn">Aphthous Ulcer → Outpatient دائماً</div></div>
+</div>
+<div class="sec"><div class="sl rx"><span>📝</span>Outpatient Prescription</div><div class="rxb"><div class="rxn">Kenacort Orabase على الـ Ulcer 3 مرات يومياً</div></div>
+<div class="rxb"><div class="rxn">Corsodyl Mouthwash BD</div></div>
+<div class="rxb"><div class="rxn">Vitamin B12 + Iron + Folate لو Deficiency مشتبه</div></div>
+</div>
+<div class="sec"><div class="sl dn"><span>⚠️</span>Don't Do</div><div class="dob"><div class="don">❌ تجاهل Genital Ulcers مع Aphthous</div><div class=dd>Behcet's Syndrome يحتاج Rheumatology</div></div>
+</div>
+</div></div>
+<div class="cc urg" data-cat="cardiac" data-n="acute chest pain — approach">
+<div class="ch" onclick="tog(this)"><div class="ci" style="background:var(--rg)">💔</div><div><div class="cn">Acute Chest Pain — Approach</div><div class="tgs"><span class="tg tr">URGENT</span><span class="tg tb">Cardiac</span></div></div><div class="chv">▼</div></div>
+<div class="cb"><div class="al ar"><strong>⚠️ الـ 5 Killers أول</strong>ACS · Aortic Dissection · PE · Tension Pneumothorax · Esophageal Rupture</div>
+<div class="sec"><div class="sl "><span>📋</span>Character يحدد الـ Diagnosis</div><ul class="cl"><li><span class="hb">Crushing/Pressure يشع لإيد/فك:</span> ACS</li><li><span class="hb">Tearing يشع للضهر + BP الإيدين مختلف:</span> Aortic Dissection</li><li><span class="hb">Pleuritic + SOB مفاجئ + Risk factors:</span> PE أو Pneumothorax</li><li><span class="hb">Sharp بيتحسن بالميل للأمام:</span> Pericarditis</li><li><span class="hb">Burning بعد الأكل/اتكاء:</span> GERD</li><li><span class="hb">Reproducible بالضغط على الصدر:</span> MSK</li></ul></div>
+<div class="sec"><div class="sl "><span>💊</span>Immediate Steps</div><ul class="st"><li>ECG في أول 10 دقايق — أهم خطوة</li><li>O2 لو SpO2 &lt; 94%</li><li>IV access + Vitals كاملة</li><li>Troponin + D-dimer + CXR حسب Clinical suspicion</li></ul></div>
+<div class="sec"><div class="sl sn"><span>📞</span>When to Call Senior</div><div class="snb"><div class="snn">STEMI في ECG → فوراً</div></div>
+<div class="snb"><div class="snn">Suspected Dissection → Surgery فوراً</div></div>
+<div class="snb"><div class="snn">Hemodynamic Instability</div></div>
+</div>
+<div class="sec"><div class="sl ad"><span>🏥</span>Admission Criteria</div><div class="adb"><div class="adn">أي Cardiac أو Vascular Cause → Admit</div></div>
+<div class="adb"><div class="adn">MSK أو GERD + Stable + Normal ECG → Outpatient</div></div>
+</div>
+<div class="sec"><div class="sl rx"><span>📝</span>Outpatient Prescription</div><div class="rxb"><div class="rxn">MSK: Ibuprofen (Brufen) 400mg TDS + Paracetamol (Panadol) 1g كل 6h</div></div>
+<div class="rxb"><div class="rxn">GERD: Omeprazole (Losec) 20mg OD قبل الفطار</div></div>
+</div>
+<div class="sec"><div class="sl dn"><span>⚠️</span>Don't Do</div><div class="dob"><div class="don">❌ Nitrates في Aortic Dissection المشتبه</div><div class=dd>يحتاج Beta-blocker أولاً</div></div>
+<div class="dob"><div class="don">❌ تطمّن على MSK بدون ECG</div><div class=dd>ECG أولاً دائماً في كل Chest pain</div></div>
+</div>
+</div></div>
+<div class="cc rtn" data-cat="msc" data-n="diagnosis of death">
+<div class="ch" onclick="tog(this)"><div class="ci" style="background:var(--gg)">📋</div><div><div class="cn">Diagnosis of Death</div><div class="tgs"><span class="tg tg2">PROTOCOL</span><span class="tg tb">Misc</span></div></div><div class="chv">▼</div></div>
+<div class="cb"><div class="sec"><div class="sl "><span>📋</span>Clinical Criteria</div><ul class="cl"><li>Absent pulse × 1 دقيقة (Carotid أو Femoral)</li><li>Absent heart sounds × 1 دقيقة</li><li>Absent respiratory effort × 1 دقيقة</li><li>Fixed dilated pupils — لا يستجيب للضوء</li><li>No response to painful stimuli (Supra-orbital pressure)</li><li>Corneal reflex غائب</li></ul></div>
+<div class="sec"><div class="sl "><span>📋</span>Documentation</div><ul class="cl"><li>وقت ومكان الفحص + اسم الطبيب + توقيعه</li><li>Unnatural cause → مش تلمس + أبلغ Authorities</li></ul></div>
+<div class="sec"><div class="sl sn"><span>📞</span>When to Call Senior</div><div class="snb"><div class="snn">Unnatural أو Suspicious cause of death</div></div>
+<div class="snb"><div class="snn">Brain death criteria (Different protocol)</div></div>
+</div>
+<div class="sec"><div class="sl ad"><span>🏥</span>Admission Criteria</div><div class="adb"><div class="adn">N/A</div></div>
+</div>
+<div class="sec"><div class="sl rx"><span>📝</span>Outpatient Prescription</div><div class="rxb"><div class="rxn">N/A</div></div>
+</div>
+<div class="sec"><div class="sl dn"><span>⚠️</span>Don't Do</div><div class="dob"><div class="don">❌ تكتب وقت الوفاة قبل الفحص الكامل</div></div>
+<div class="dob"><div class="don">❌ تلمس أي شيء في Suspicious death</div><div class=dd>Crime scene — Forensics يتعاملوا معاه</div></div>
+</div>
+</div></div>
+</div>
+<footer>
+  Guidelines: ESC 2023 · GINA 2024 · ADA 2024 · ESCMID 2022 · ACR 2020 · NICE 2023 · Surviving Sepsis 2021<br>
+  للمراجعة الشخصية فقط · دايماً استشر Senior في الحالات الصعبة · Dr. Amr Makhlouf
+</footer>
+<script>
+function tog(h){h.parentElement.classList.toggle('open')}
+function doSearch(q){
+  q=q.toLowerCase().trim();
+  document.querySelectorAll('.cc').forEach(c=>{
+    c.classList.toggle('hide',q.length>0&&!c.dataset.n.includes(q));
+  });
+}
+function doCat(cat,btn){
+  document.querySelectorAll('.ct').forEach(t=>t.classList.remove('on'));
+  btn.classList.add('on');
+  document.querySelectorAll('.cc').forEach(c=>{
+    c.classList.toggle('hide',cat!=='all'&&c.dataset.cat!==cat);
+  });
+}
+</script>
+</body>
+</html>
